@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 // Runs the bundled G2 the way G2Engine does, in a Node vm context without code generation from strings or
 // WebAssembly. Text widths come from a fixed stand-in for CoreText, so this checks the scripts, the bundle and
-// the post-processing, not the final text layout. The gallery is shared with the Swift tests.
+// the post-processing, not the final text layout. The gallery is shared with the Swift tests; the example
+// catalogue in Examples/Catalog is rendered too, in the light and the dark theme.
 //   node Tests/Engine/engine-test.mjs [output directory for the SVGs]
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -40,11 +41,11 @@ async function render(context, spec, options = {}) {
   return state.result;
 }
 
-const gallery = JSON.parse(fs.readFileSync(path.join(here, 'gallery.json'), 'utf8'));
-const engine = createEngine();
-const results = {};
-for (const [name, spec] of Object.entries(gallery)) {
-  const result = await render(engine, spec);
+// Errors that G2 raises after its render promise settles reach no caller; they still mean a mark is missing.
+const lateErrors = [];
+process.on('unhandledRejection', (error) => lateErrors.push(String(error?.message ?? error)));
+
+function check(name, result) {
   assert.equal(typeof result.svg, 'string', `${name}: ${result.failure}`);
   const svg = result.svg;
   assert.ok(svg.startsWith('<svg'), `${name}: no root element`);
@@ -55,13 +56,46 @@ for (const [name, spec] of Object.entries(gallery)) {
   for (const match of svg.matchAll(/href="([^"]*)"/g)) assert.ok(match[1].startsWith('#c-'), `${name}: external href ${match[1]}`);
   for (const match of svg.matchAll(/url\(([^)]*)\)/g)) assert.ok(match[1].startsWith('#c-'), `${name}: external url ${match[1]}`);
   assert.ok((svg.match(/<path|<rect|<line|<circle/g) || []).length > 3, `${name}: nearly empty`);
+  return svg;
+}
+
+function save(name, svg) {
+  if (!outputDirectory) return;
+  const file = path.join(outputDirectory, `${name}.svg`);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, svg);
+}
+
+const gallery = JSON.parse(fs.readFileSync(path.join(here, 'gallery.json'), 'utf8'));
+const engine = createEngine();
+const results = {};
+for (const [name, spec] of Object.entries(gallery)) {
+  const svg = check(name, await render(engine, spec));
   results[name] = svg;
-  if (outputDirectory) {
-    fs.mkdirSync(outputDirectory, { recursive: true });
-    fs.writeFileSync(path.join(outputDirectory, `${name}.svg`), svg);
-  }
+  save(name, svg);
   console.log(`ok ${name} (${svg.length} bytes)`);
 }
+
+// The example catalogue: every listed file, at its size, in the light and the dark theme.
+const catalogue = path.join(here, '../../Examples/Catalog');
+const manifest = JSON.parse(fs.readFileSync(path.join(catalogue, 'catalog.json'), 'utf8'));
+let examples = 0;
+for (const kind of manifest.types) {
+  assert.deepEqual(kind.examples.map((example) => example.tier), manifest.tiers, `${kind.id}: one example per tier`);
+  for (const example of kind.examples) {
+    const [width, height] = example.size ?? [760, 480];
+    const spec = JSON.parse(fs.readFileSync(path.join(catalogue, example.file), 'utf8'));
+    for (const theme of [null, 'dark']) {
+      const name = `${example.file.replace(/\.json$/, '')}${theme ? '-dark' : ''}`;
+      const svg = check(name, await render(engine, spec, { width, height, theme }));
+      for (let i = 0; i < 20; i++) await new Promise((resolve) => setImmediate(resolve));
+      assert.deepEqual(lateErrors, [], `${name}: errors after rendering`);
+      save(`catalog/${name}`, svg);
+    }
+    examples++;
+  }
+}
+console.log(`ok ${examples} catalogue examples in the light and the dark theme`);
 
 assert.ok(results.bar.includes('Games sold'), 'the title is missing');
 assert.ok(/<tspan x="0"/.test(results.pack), 'wrapped labels lost their lines');

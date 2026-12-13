@@ -64,7 +64,6 @@
   },
   "style": {
     "fontSize": 13,
-    "textAlign": "center",
-    "fill": "#64748B"
+    "textAlign": "center"
   }
 }

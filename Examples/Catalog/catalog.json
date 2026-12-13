@@ -802,6 +802,54 @@
       ]
     },
     {
+      "id": "connector",
+      "title": "Connector",
+      "symbol": "arrow.turn.right.down",
+      "summary": "Connector marks draw a bracket with an arrow between two positions, to call out a change or a difference.",
+      "examples": [
+        {
+          "file": "connector/simple-seedling-trays.json",
+          "tier": "simple",
+          "title": "Seedlings sprouted in a tray",
+          "summary": "Two columns and one connector labelled with the growth between them, in the default theme.",
+          "features": [
+            "connector mark",
+            "x and y pairs",
+            "connector label"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "connector/advanced-lido-seasons.json",
+          "tier": "advanced",
+          "title": "Visitors at the lakeside lido",
+          "summary": "A connector between each pair of seasons, coloured and labelled by the change from the season before.",
+          "features": [
+            "several connectors",
+            "colour by direction",
+            "source and target offsets",
+            "labels with expressions",
+            "inside labels"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "connector/showcase-marathon-block.json",
+          "tier": "showcase",
+          "title": "Ten weeks to a first marathon",
+          "summary": "Gradient columns by training phase with two long connectors that call out the build to the peak and the taper.",
+          "features": [
+            "classic theme",
+            "long-span connectors",
+            "gradient fills by expression",
+            "rounded columns",
+            "palette"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
       "id": "vector",
       "title": "Vector field",
       "symbol": "arrow.up.right",
@@ -1406,7 +1454,7 @@
             "small multiples",
             "shared scales"
           ],
-          "darkSafe": false
+          "darkSafe": true
         },
         {
           "file": "facet/advanced-penguin-measurements.json",
@@ -1420,7 +1468,7 @@
             "palette",
             "shared legend"
           ],
-          "darkSafe": false,
+          "darkSafe": true,
           "size": [
             720,
             620
@@ -1461,7 +1509,7 @@
             "spaceFlex",
             "side by side"
           ],
-          "darkSafe": false
+          "darkSafe": true
         },
         {
           "file": "composition/advanced-cafe-week.json",

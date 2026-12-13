@@ -45,9 +45,9 @@ Add the product `AntV` to your target.
 
 ## Examples
 
-[Examples/Catalog](Examples/Catalog) holds 87 original chart specifications:
-a simple, an advanced and a showcase example for each of 29 mark and chart
-families, from bars, lines and pies to violins, vector fields, sankeys, chords,
+[Examples/Catalog](Examples/Catalog) holds 90 original chart specifications:
+a simple, an advanced and a showcase example for each of 30 mark and chart
+families, from bars, lines and pies to violins, connectors, vector fields, sankeys, chords,
 force graphs, gauges, facets and dashboards. They show G2's themes, the
 expression syntax and how to keep a chart readable in the dark theme, and the
 tests render all of them.

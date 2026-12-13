@@ -350,12 +350,10 @@
   "paddingBottom": 36,
   "axis": {
     "y": {
-      "title": false,
-      "labelFill": "#64748B"
+      "title": false
     },
     "x": {
-      "title": false,
-      "labelFill": "#64748B"
+      "title": false
     }
   },
   "children": [
@@ -400,23 +398,11 @@
       },
       "axis": {
         "x": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false,
           "tickCount": 6
         },
         "y": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false
         }
@@ -448,23 +434,11 @@
       },
       "axis": {
         "x": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false,
           "tickCount": 6
         },
         "y": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false
         }

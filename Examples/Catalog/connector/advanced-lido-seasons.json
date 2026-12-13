@@ -1,0 +1,152 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Visitors at the lakeside lido",
+    "subtitle": "Thousands of entries per summer season, with the change from the season before"
+  },
+  "data": [
+    {
+      "season": "2021",
+      "visitors": 18.4
+    },
+    {
+      "season": "2022",
+      "visitors": 24.1
+    },
+    {
+      "season": "2023",
+      "visitors": 22.7
+    },
+    {
+      "season": "2024",
+      "visitors": 27.9
+    },
+    {
+      "season": "2025",
+      "visitors": 31.2
+    },
+    {
+      "season": "2026",
+      "visitors": 29.8
+    }
+  ],
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        40
+      ]
+    },
+    "color": {
+      "domain": [
+        "up",
+        "down"
+      ],
+      "range": [
+        "#0D9488",
+        "#F97362"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Visitors (thousands)"
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "season",
+        "y": "visitors"
+      },
+      "style": {
+        "fill": "#4F46E5",
+        "fillOpacity": 0.85,
+        "maxWidth": 64
+      },
+      "labels": [
+        {
+          "text": "visitors",
+          "position": "inside",
+          "fill": "#fff",
+          "fontSize": 11
+        }
+      ]
+    },
+    {
+      "type": "connector",
+      "data": [
+        {
+          "from": "2021",
+          "to": "2022",
+          "top": 24.1,
+          "change": "+31%",
+          "direction": "up"
+        },
+        {
+          "from": "2022",
+          "to": "2023",
+          "top": 24.1,
+          "change": "−6%",
+          "direction": "down"
+        },
+        {
+          "from": "2023",
+          "to": "2024",
+          "top": 27.9,
+          "change": "+23%",
+          "direction": "up"
+        },
+        {
+          "from": "2024",
+          "to": "2025",
+          "top": 31.2,
+          "change": "+12%",
+          "direction": "up"
+        },
+        {
+          "from": "2025",
+          "to": "2026",
+          "top": 31.2,
+          "change": "−4%",
+          "direction": "down"
+        }
+      ],
+      "encode": {
+        "x": [
+          "from",
+          "to"
+        ],
+        "y": [
+          "top",
+          "top"
+        ],
+        "color": "direction"
+      },
+      "style": {
+        "offsetY": 6,
+        "connectLength1": 14,
+        "sourceOffsetX": -12,
+        "targetOffsetX": 12,
+        "lineWidth": 1.5,
+        "strokeOpacity": 0.9
+      },
+      "legend": false,
+      "labels": [
+        {
+          "text": "change",
+          "textBaseline": "bottom",
+          "dy": -3,
+          "fontSize": 11,
+          "fontWeight": "bold",
+          "fillOpacity": 1,
+          "fill": "{a.direction === 'up' ? '#0D9488' : '#F97362'}"
+        }
+      ]
+    }
+  ]
+}

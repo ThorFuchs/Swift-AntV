@@ -149,8 +149,7 @@
       "style": {
         "textAlign": "end",
         "dx": -12,
-        "fontSize": 11,
-        "fill": "#64748B"
+        "fontSize": 11
       }
     },
     {
@@ -164,7 +163,6 @@
         "textAlign": "start",
         "dx": 12,
         "fontSize": 11,
-        "fill": "#64748B",
         "fontWeight": "bold"
       }
     }

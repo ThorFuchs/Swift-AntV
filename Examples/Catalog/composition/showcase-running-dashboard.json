@@ -13,9 +13,7 @@
           "type": "rect",
           "title": {
             "title": "Kilometres per day, March",
-            "titleFill": "#64748B",
-            "subtitle": "182 km in 23 runs",
-            "subtitleFill": "#64748B"
+            "subtitle": "182 km in 23 runs"
           },
           "data": [
             {
@@ -243,23 +241,11 @@
           },
           "axis": {
             "x": {
-              "labelFill": "#64748B",
-              "labelFillOpacity": 1,
-              "titleFill": "#64748B",
-              "lineStroke": "#64748B",
-              "tickStroke": "#64748B",
-              "gridStroke": "#64748B",
               "gridStrokeOpacity": 0.25,
               "title": "Day",
               "tickCount": 6
             },
             "y": {
-              "labelFill": "#64748B",
-              "labelFillOpacity": 1,
-              "titleFill": "#64748B",
-              "lineStroke": "#64748B",
-              "tickStroke": "#64748B",
-              "gridStroke": "#64748B",
               "gridStrokeOpacity": 0.25,
               "title": false
             }
@@ -267,8 +253,7 @@
           "legend": {
             "color": {
               "position": "top",
-              "title": false,
-              "itemLabelFill": "#64748B"
+              "title": false
             }
           },
           "style": {
@@ -362,8 +347,7 @@
         {
           "type": "view",
           "title": {
-            "title": "Average pace (min/km)",
-            "titleFill": "#64748B"
+            "title": "Average pace (min/km)"
           },
           "data": [
             {
@@ -389,22 +373,10 @@
           ],
           "axis": {
             "x": {
-              "labelFill": "#64748B",
-              "labelFillOpacity": 1,
-              "titleFill": "#64748B",
-              "lineStroke": "#64748B",
-              "tickStroke": "#64748B",
-              "gridStroke": "#64748B",
               "gridStrokeOpacity": 0.25,
               "title": false
             },
             "y": {
-              "labelFill": "#64748B",
-              "labelFillOpacity": 1,
-              "titleFill": "#64748B",
-              "lineStroke": "#64748B",
-              "tickStroke": "#64748B",
-              "gridStroke": "#64748B",
               "gridStrokeOpacity": 0.25,
               "title": false
             }
@@ -447,8 +419,7 @@
         {
           "type": "interval",
           "title": {
-            "title": "Sleep before runs (h)",
-            "titleFill": "#64748B"
+            "title": "Sleep before runs (h)"
           },
           "data": [
             {
@@ -486,22 +457,10 @@
           },
           "axis": {
             "x": {
-              "labelFill": "#64748B",
-              "labelFillOpacity": 1,
-              "titleFill": "#64748B",
-              "lineStroke": "#64748B",
-              "tickStroke": "#64748B",
-              "gridStroke": "#64748B",
               "gridStrokeOpacity": 0.25,
               "title": false
             },
             "y": {
-              "labelFill": "#64748B",
-              "labelFillOpacity": 1,
-              "titleFill": "#64748B",
-              "lineStroke": "#64748B",
-              "tickStroke": "#64748B",
-              "gridStroke": "#64748B",
               "gridStrokeOpacity": 0.25,
               "title": false
             }

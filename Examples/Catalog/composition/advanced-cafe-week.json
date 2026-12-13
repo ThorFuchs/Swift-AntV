@@ -9,9 +9,7 @@
       "type": "view",
       "title": {
         "title": "Customers per hour",
-        "titleFill": "#64748B",
-        "subtitle": "Average weekday",
-        "subtitleFill": "#64748B"
+        "subtitle": "Average weekday"
       },
       "data": [
         {
@@ -65,23 +63,11 @@
       ],
       "axis": {
         "x": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false,
           "labelAutoHide": true
         },
         "y": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false
         }
@@ -117,9 +103,7 @@
       "type": "interval",
       "title": {
         "title": "Orders by type",
-        "titleFill": "#64748B",
-        "subtitle": "Share of the week",
-        "subtitleFill": "#64748B"
+        "subtitle": "Share of the week"
       },
       "data": [
         {
@@ -156,22 +140,10 @@
       },
       "axis": {
         "x": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false
         },
         "y": {
-          "labelFill": "#64748B",
-          "labelFillOpacity": 1,
-          "titleFill": "#64748B",
-          "lineStroke": "#64748B",
-          "tickStroke": "#64748B",
-          "gridStroke": "#64748B",
           "gridStrokeOpacity": 0.25,
           "title": false,
           "labelFormatter": "~d"

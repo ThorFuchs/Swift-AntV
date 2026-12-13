@@ -1,7 +1,7 @@
 # Example catalogue
 
-The official examples of Swift-AntV: 87 original G2 chart specifications, one
-**simple**, one **advanced** and one **showcase** example for each of the 29
+The official examples of Swift-AntV: 90 original G2 chart specifications, one
+**simple**, one **advanced** and one **showcase** example for each of the 30
 mark and chart families that the package renders. They are the starting point
 for people new to G2 and a test bed for the package: the Swift tests and the
 Node engine test render every one of them.
@@ -61,10 +61,11 @@ you would pass to G2's `chart.options`, pretty-printed with two spaces.
 - `features` names the options an example demonstrates (two to six), so a
   reader can find "how do I do X".
 - `darkSafe` is `true` when the example reads well with `G2Options(theme: .dark)`.
-  G2 keeps some colours when the theme changes (text marks and axes inside
-  `spaceFlex`, `spaceLayer`, `repeatMatrix` and facet panels stay dark), so
-  examples give such text a mid-tone colour; the three examples that keep G2's
-  defaults there are marked `false`.
+  The package passes the theme to the children of composite nodes and gives
+  text marks a light default in the dark themes, so G2's default text colours
+  follow the theme; a colour an example sets itself stays as it is in both
+  themes, so pick one that reads on both backgrounds (the slate `#64748B` for
+  secondary text, for example). Every example is dark-safe.
 - `size` is the `[width, height]` in points that the example is designed for;
   without it the example is designed for 760 × 480. Pass it as
   `G2Options(width:height:)`.

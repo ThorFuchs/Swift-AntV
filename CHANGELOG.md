@@ -33,7 +33,7 @@
   elements are renumbered, and references point to the first.
 - [Documentation/KNOWN-UPSTREAM-ISSUES.md](Documentation/KNOWN-UPSTREAM-ISSUES.md)
   lists G2 and @antv/expr bugs with reproductions and workarounds.
-- An example catalogue in `Examples/Catalog`: 87 original charts, one simple,
-  advanced and showcase example for each of 29 mark and chart families, with a
+- An example catalogue in `Examples/Catalog`: 90 original charts, one simple,
+  advanced and showcase example for each of 30 mark and chart families, with a
   `catalog.json` manifest that Swift-Diagram-Gallery copies. The Swift tests
   and the Node engine test render every example in the light and dark themes.

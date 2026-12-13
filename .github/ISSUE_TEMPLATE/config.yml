@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/ThorFuchs/Swift-AntV/security/advisories/new
+    about: Please keep security-sensitive details out of public issues.
+  - name: G2 specifications and chart features
+    url: https://g2.antv.antgroup.com
+    about: Questions about G2's own options belong to the AntV project.

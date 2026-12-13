@@ -2107,5 +2107,52 @@
     "thresholds": 10
    }
   ]
+ },
+ "pack": {
+  "type": "pack",
+  "data": {
+   "value": {
+    "name": "Company",
+    "children": [
+     {
+      "name": "Product",
+      "children": [
+       {
+        "name": "Product management",
+        "value": 9
+       },
+       {
+        "name": "Design",
+        "value": 14
+       }
+      ]
+     },
+     {
+      "name": "Engineering",
+      "children": [
+       {
+        "name": "Platform",
+        "value": 32
+       },
+       {
+        "name": "Partnerships and alliances",
+        "value": 7
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "encode": {
+   "value": "value",
+   "color": "depth"
+  },
+  "legend": false,
+  "style": {
+   "labelText": "{a.depth === 2 ? a.data.name : ''}",
+   "labelFontSize": 10,
+   "labelWordWrap": true,
+   "labelMaxLines": 2
+  }
  }
 }

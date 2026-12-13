@@ -12,6 +12,9 @@
   rejected with their position; the SVG is checked to contain only drawing
   elements.
 - Output is deterministic: fixed clock, seeded randomness, renumbered IDs.
+- Wrapped labels (`labelWordWrap`) keep their lines: the `<tspan>`s that G's
+  SVG renderer writes as HTML with unquoted attributes are quoted, so the SVG
+  stays well-formed XML for VectorKit.
 - Themes (`light`, `dark`, `classic`, `classicDark`, `academy`), size options,
   caching, an `ArtworkStore`, batches and a SwiftUI view follow the engine
   package contract.

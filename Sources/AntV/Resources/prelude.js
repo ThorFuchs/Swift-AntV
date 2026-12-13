@@ -168,9 +168,14 @@
     set textContent(value) { this.data = String(value); }
   }
 
-  // Markup set through innerHTML; the SVG renderer only writes escaped text and gradient stops this way.
+  // Markup set through innerHTML; the SVG renderer writes escaped text, gradient stops and the
+  // <tspan>s of wrapped labels this way. It writes some attribute values without quotes
+  // (`<tspan x=0 dy="11">`), which HTML allows and XML doesn't, so they are quoted here.
+  const quoteAttributes = (markup) => markup.replace(/<[A-Za-z][^<>]*>/g,
+    (tag) => tag.replace(/(\s[A-Za-z_:][\w:.-]*)=([^\s"'=<>`]+)/g, '$1="$2"'));
+
   class Raw extends Node {
-    constructor(document, markup) { super(document, -1); this.markup = markup; }
+    constructor(document, markup) { super(document, -1); this.markup = quoteAttributes(markup); }
     get textContent() { return this.markup.replace(/<[^>]*>/g, ''); }
   }
 

@@ -50,6 +50,7 @@ for (const [name, spec] of Object.entries(gallery)) {
   assert.ok(svg.startsWith('<svg'), `${name}: no root element`);
   assert.ok(!/<script|<foreignObject|\son[a-z]+=/i.test(svg), `${name}: script content`);
   assert.ok(!/\sstyle="/.test(svg), `${name}: CSS left in the SVG`);
+  assert.ok(!/<[A-Za-z][^<>]*\s[\w:-]+=[^"'\s>]/.test(svg), `${name}: an attribute value without quotes`);
   for (const match of svg.matchAll(/\sid="([^"]*)"/g)) assert.ok(match[1].startsWith('c-'), `${name}: unprefixed id ${match[1]}`);
   for (const match of svg.matchAll(/href="([^"]*)"/g)) assert.ok(match[1].startsWith('#c-'), `${name}: external href ${match[1]}`);
   for (const match of svg.matchAll(/url\(([^)]*)\)/g)) assert.ok(match[1].startsWith('#c-'), `${name}: external url ${match[1]}`);
@@ -63,6 +64,7 @@ for (const [name, spec] of Object.entries(gallery)) {
 }
 
 assert.ok(results.bar.includes('Games sold'), 'the title is missing');
+assert.ok(/<tspan x="0"/.test(results.pack), 'wrapped labels lost their lines');
 assert.ok(results.expression.includes('3 units') && results.expression.includes('5 units'), 'expressions were not evaluated');
 
 // Determinism: a second engine, renders in reverse order.

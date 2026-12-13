@@ -1,0 +1,187 @@
+{
+  "type": "spaceFlex",
+  "ratio": [
+    2,
+    1
+  ],
+  "children": [
+    {
+      "type": "view",
+      "title": {
+        "title": "Customers per hour",
+        "titleFill": "#64748B",
+        "subtitle": "Average weekday",
+        "subtitleFill": "#64748B"
+      },
+      "data": [
+        {
+          "hour": "7:00",
+          "customers": 8
+        },
+        {
+          "hour": "8:00",
+          "customers": 26
+        },
+        {
+          "hour": "9:00",
+          "customers": 31
+        },
+        {
+          "hour": "10:00",
+          "customers": 18
+        },
+        {
+          "hour": "11:00",
+          "customers": 15
+        },
+        {
+          "hour": "12:00",
+          "customers": 34
+        },
+        {
+          "hour": "13:00",
+          "customers": 29
+        },
+        {
+          "hour": "14:00",
+          "customers": 14
+        },
+        {
+          "hour": "15:00",
+          "customers": 12
+        },
+        {
+          "hour": "16:00",
+          "customers": 19
+        },
+        {
+          "hour": "17:00",
+          "customers": 22
+        },
+        {
+          "hour": "18:00",
+          "customers": 9
+        }
+      ],
+      "axis": {
+        "x": {
+          "labelFill": "#64748B",
+          "labelFillOpacity": 1,
+          "titleFill": "#64748B",
+          "lineStroke": "#64748B",
+          "tickStroke": "#64748B",
+          "gridStroke": "#64748B",
+          "gridStrokeOpacity": 0.25,
+          "title": false,
+          "labelAutoHide": true
+        },
+        "y": {
+          "labelFill": "#64748B",
+          "labelFillOpacity": 1,
+          "titleFill": "#64748B",
+          "lineStroke": "#64748B",
+          "tickStroke": "#64748B",
+          "gridStroke": "#64748B",
+          "gridStrokeOpacity": 0.25,
+          "title": false
+        }
+      },
+      "children": [
+        {
+          "type": "area",
+          "encode": {
+            "x": "hour",
+            "y": "customers",
+            "shape": "smooth"
+          },
+          "style": {
+            "fill": "#4F46E5",
+            "fillOpacity": 0.15
+          }
+        },
+        {
+          "type": "line",
+          "encode": {
+            "x": "hour",
+            "y": "customers",
+            "shape": "smooth"
+          },
+          "style": {
+            "stroke": "#4F46E5",
+            "lineWidth": 2
+          }
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "title": {
+        "title": "Orders by type",
+        "titleFill": "#64748B",
+        "subtitle": "Share of the week",
+        "subtitleFill": "#64748B"
+      },
+      "data": [
+        {
+          "item": "Coffee",
+          "share": 54
+        },
+        {
+          "item": "Tea",
+          "share": 14
+        },
+        {
+          "item": "Pastry",
+          "share": 21
+        },
+        {
+          "item": "Lunch",
+          "share": 11
+        }
+      ],
+      "encode": {
+        "x": "item",
+        "y": "share",
+        "color": "item"
+      },
+      "scale": {
+        "color": {
+          "range": [
+            "#F97362",
+            "#0D9488",
+            "#F59E0B",
+            "#8B5CF6"
+          ]
+        }
+      },
+      "axis": {
+        "x": {
+          "labelFill": "#64748B",
+          "labelFillOpacity": 1,
+          "titleFill": "#64748B",
+          "lineStroke": "#64748B",
+          "tickStroke": "#64748B",
+          "gridStroke": "#64748B",
+          "gridStrokeOpacity": 0.25,
+          "title": false
+        },
+        "y": {
+          "labelFill": "#64748B",
+          "labelFillOpacity": 1,
+          "titleFill": "#64748B",
+          "lineStroke": "#64748B",
+          "tickStroke": "#64748B",
+          "gridStroke": "#64748B",
+          "gridStrokeOpacity": 0.25,
+          "title": false,
+          "labelFormatter": "~d"
+        }
+      },
+      "legend": false,
+      "style": {
+        "radiusTopLeft": 4,
+        "radiusTopRight": 4
+      }
+    }
+  ]
+}

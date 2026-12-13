@@ -1,0 +1,219 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Open Source Summit, day one",
+    "subtitle": "Minutes of talks per track and session"
+  },
+  "children": [
+    {
+      "type": "partition",
+      "coordinate": {
+        "type": "polar",
+        "innerRadius": 0.3
+      },
+      "data": [
+        {
+          "name": "Day one",
+          "value": 460,
+          "children": [
+            {
+              "name": "Web",
+              "value": 125,
+              "children": [
+                {
+                  "name": "Morning",
+                  "value": 75,
+                  "children": [
+                    {
+                      "name": "Signals",
+                      "value": 30
+                    },
+                    {
+                      "name": "Edge",
+                      "value": 25
+                    },
+                    {
+                      "name": "A11y",
+                      "value": 20
+                    }
+                  ]
+                },
+                {
+                  "name": "Afternoon",
+                  "value": 50,
+                  "children": [
+                    {
+                      "name": "CSS",
+                      "value": 30
+                    },
+                    {
+                      "name": "Forms",
+                      "value": 20
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Data",
+              "value": 135,
+              "children": [
+                {
+                  "name": "Morning",
+                  "value": 60,
+                  "children": [
+                    {
+                      "name": "Streams",
+                      "value": 35
+                    },
+                    {
+                      "name": "Lakes",
+                      "value": 25
+                    }
+                  ]
+                },
+                {
+                  "name": "Afternoon",
+                  "value": 75,
+                  "children": [
+                    {
+                      "name": "Vectors",
+                      "value": 30
+                    },
+                    {
+                      "name": "Charts",
+                      "value": 25
+                    },
+                    {
+                      "name": "Ethics",
+                      "value": 20
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Systems",
+              "value": 120,
+              "children": [
+                {
+                  "name": "Morning",
+                  "value": 65,
+                  "children": [
+                    {
+                      "name": "Kernels",
+                      "value": 40
+                    },
+                    {
+                      "name": "eBPF",
+                      "value": 25
+                    }
+                  ]
+                },
+                {
+                  "name": "Afternoon",
+                  "value": 55,
+                  "children": [
+                    {
+                      "name": "Rust",
+                      "value": 35
+                    },
+                    {
+                      "name": "Builds",
+                      "value": 20
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Community",
+              "value": 80,
+              "children": [
+                {
+                  "name": "All day",
+                  "value": 80,
+                  "children": [
+                    {
+                      "name": "Mentoring",
+                      "value": 30
+                    },
+                    {
+                      "name": "Docs",
+                      "value": 25
+                    },
+                    {
+                      "name": "Funding",
+                      "value": 25
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "encode": {
+        "value": "value",
+        "name": "name"
+      },
+      "axis": false,
+      "legend": false,
+      "scale": {
+        "color": {
+          "range": [
+            "#4F46E5",
+            "#0D9488",
+            "#F97362",
+            "#8B5CF6"
+          ]
+        }
+      },
+      "labels": [
+        {
+          "text": "name",
+          "position": "inside",
+          "fontSize": 10,
+          "fill": "#ffffff",
+          "fontWeight": "bold",
+          "transform": [
+            {
+              "type": "overflowHide"
+            }
+          ]
+        }
+      ],
+      "style": {
+        "inset": 1,
+        "radius": 4,
+        "fillOpacity": 0.92
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "18 talks",
+        "x": "50%",
+        "y": "50%",
+        "fontSize": 22,
+        "fontWeight": "bold",
+        "fill": "#6366F1",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "10:00-17:30",
+        "x": "50%",
+        "y": "50%",
+        "dy": 4,
+        "fontSize": 11,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top"
+      }
+    }
+  ]
+}

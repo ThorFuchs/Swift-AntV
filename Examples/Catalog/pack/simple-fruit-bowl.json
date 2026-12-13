@@ -1,0 +1,56 @@
+{
+  "type": "pack",
+  "title": "Fruit in stock (kg)",
+  "data": {
+    "value": {
+      "name": "Stall",
+      "children": [
+        {
+          "name": "Apples",
+          "value": 40
+        },
+        {
+          "name": "Pears",
+          "value": 22
+        },
+        {
+          "name": "Plums",
+          "value": 15
+        },
+        {
+          "name": "Cherries",
+          "value": 8
+        },
+        {
+          "name": "Grapes",
+          "value": 18
+        },
+        {
+          "name": "Figs",
+          "value": 6
+        }
+      ]
+    }
+  },
+  "encode": {
+    "value": "value",
+    "color": "depth"
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        0,
+        1
+      ],
+      "range": [
+        "rgba(13,148,136,0.12)",
+        "#0D9488"
+      ]
+    }
+  },
+  "legend": false,
+  "style": {
+    "labelText": "{a.depth === 1 ? a.data.name : ''}",
+    "labelFill": "#ffffff"
+  }
+}

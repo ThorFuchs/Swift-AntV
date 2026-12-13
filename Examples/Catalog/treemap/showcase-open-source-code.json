@@ -1,0 +1,115 @@
+{
+  "type": "treemap",
+  "title": {
+    "title": "Inside the Lattice project",
+    "subtitle": "Thousand lines of code per module, grouped by layer"
+  },
+  "data": {
+    "value": {
+      "name": "Lattice",
+      "children": [
+        {
+          "name": "Core",
+          "children": [
+            {
+              "name": "Parser",
+              "value": 42
+            },
+            {
+              "name": "Scheduler",
+              "value": 31
+            },
+            {
+              "name": "Storage",
+              "value": 38
+            },
+            {
+              "name": "Cache",
+              "value": 14
+            }
+          ]
+        },
+        {
+          "name": "Interface",
+          "children": [
+            {
+              "name": "Widgets",
+              "value": 36
+            },
+            {
+              "name": "Layout",
+              "value": 22
+            },
+            {
+              "name": "Themes",
+              "value": 13
+            }
+          ]
+        },
+        {
+          "name": "Network",
+          "children": [
+            {
+              "name": "HTTP client",
+              "value": 19
+            },
+            {
+              "name": "Sync",
+              "value": 24
+            },
+            {
+              "name": "Auth",
+              "value": 11
+            }
+          ]
+        },
+        {
+          "name": "Tooling",
+          "children": [
+            {
+              "name": "CLI",
+              "value": 16
+            },
+            {
+              "name": "Test kit",
+              "value": 21
+            },
+            {
+              "name": "Docs",
+              "value": 10
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "layout": {
+    "tile": "treemapBinary",
+    "paddingInner": 4,
+    "paddingOuter": 4
+  },
+  "encode": {
+    "value": "value"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#8B5CF6"
+      ]
+    }
+  },
+  "legend": false,
+  "style": {
+    "labelText": "{a.data.name + ' ' + a.value + 'k'}",
+    "labelFill": "#ffffff",
+    "labelFontSize": 12,
+    "labelFontWeight": "bold",
+    "labelDx": 6,
+    "labelDy": 6,
+    "radius": 6,
+    "fillOpacity": 0.92
+  }
+}

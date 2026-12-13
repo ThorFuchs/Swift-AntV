@@ -1,0 +1,278 @@
+{
+  "type": "forceGraph",
+  "title": {
+    "title": "Who has played with whom",
+    "subtitle": "Colour shows the main genre: jazz indigo, folk teal, rock coral, electronic violet; size shows collaborators"
+  },
+  "data": {
+    "value": {
+      "nodes": [
+        {
+          "id": "Ava",
+          "genre": "Jazz",
+          "collaborations": 4
+        },
+        {
+          "id": "Bo",
+          "genre": "Jazz",
+          "collaborations": 3
+        },
+        {
+          "id": "Cy",
+          "genre": "Jazz",
+          "collaborations": 3
+        },
+        {
+          "id": "Dee",
+          "genre": "Jazz",
+          "collaborations": 3
+        },
+        {
+          "id": "Eli",
+          "genre": "Folk",
+          "collaborations": 4
+        },
+        {
+          "id": "Fay",
+          "genre": "Folk",
+          "collaborations": 2
+        },
+        {
+          "id": "Gus",
+          "genre": "Folk",
+          "collaborations": 3
+        },
+        {
+          "id": "Hal",
+          "genre": "Folk",
+          "collaborations": 4
+        },
+        {
+          "id": "Ivy",
+          "genre": "Rock",
+          "collaborations": 3
+        },
+        {
+          "id": "Jem",
+          "genre": "Rock",
+          "collaborations": 3
+        },
+        {
+          "id": "Kit",
+          "genre": "Rock",
+          "collaborations": 3
+        },
+        {
+          "id": "Lou",
+          "genre": "Rock",
+          "collaborations": 3
+        },
+        {
+          "id": "Max",
+          "genre": "Rock",
+          "collaborations": 3
+        },
+        {
+          "id": "Nia",
+          "genre": "Electronic",
+          "collaborations": 3
+        },
+        {
+          "id": "Oz",
+          "genre": "Electronic",
+          "collaborations": 4
+        },
+        {
+          "id": "Pia",
+          "genre": "Electronic",
+          "collaborations": 2
+        },
+        {
+          "id": "Quin",
+          "genre": "Electronic",
+          "collaborations": 3
+        },
+        {
+          "id": "Rae",
+          "genre": "Folk",
+          "collaborations": 2
+        },
+        {
+          "id": "Sol",
+          "genre": "Jazz",
+          "collaborations": 3
+        },
+        {
+          "id": "Tam",
+          "genre": "Rock",
+          "collaborations": 2
+        }
+      ],
+      "links": [
+        {
+          "source": "Ava",
+          "target": "Bo"
+        },
+        {
+          "source": "Ava",
+          "target": "Cy"
+        },
+        {
+          "source": "Bo",
+          "target": "Dee"
+        },
+        {
+          "source": "Cy",
+          "target": "Sol"
+        },
+        {
+          "source": "Dee",
+          "target": "Sol"
+        },
+        {
+          "source": "Ava",
+          "target": "Eli"
+        },
+        {
+          "source": "Eli",
+          "target": "Fay"
+        },
+        {
+          "source": "Fay",
+          "target": "Gus"
+        },
+        {
+          "source": "Gus",
+          "target": "Hal"
+        },
+        {
+          "source": "Hal",
+          "target": "Rae"
+        },
+        {
+          "source": "Eli",
+          "target": "Rae"
+        },
+        {
+          "source": "Ivy",
+          "target": "Jem"
+        },
+        {
+          "source": "Jem",
+          "target": "Kit"
+        },
+        {
+          "source": "Kit",
+          "target": "Lou"
+        },
+        {
+          "source": "Lou",
+          "target": "Max"
+        },
+        {
+          "source": "Max",
+          "target": "Tam"
+        },
+        {
+          "source": "Ivy",
+          "target": "Tam"
+        },
+        {
+          "source": "Hal",
+          "target": "Ivy"
+        },
+        {
+          "source": "Nia",
+          "target": "Oz"
+        },
+        {
+          "source": "Oz",
+          "target": "Pia"
+        },
+        {
+          "source": "Pia",
+          "target": "Quin"
+        },
+        {
+          "source": "Quin",
+          "target": "Nia"
+        },
+        {
+          "source": "Max",
+          "target": "Nia"
+        },
+        {
+          "source": "Dee",
+          "target": "Oz"
+        },
+        {
+          "source": "Kit",
+          "target": "Gus"
+        },
+        {
+          "source": "Ava",
+          "target": "Sol"
+        },
+        {
+          "source": "Bo",
+          "target": "Cy"
+        },
+        {
+          "source": "Jem",
+          "target": "Lou"
+        },
+        {
+          "source": "Eli",
+          "target": "Hal"
+        },
+        {
+          "source": "Oz",
+          "target": "Quin"
+        }
+      ]
+    }
+  },
+  "encode": {
+    "nodeColor": "genre",
+    "nodeSize": "collaborations"
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        "Jazz",
+        "Folk",
+        "Rock",
+        "Electronic"
+      ],
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#8B5CF6"
+      ]
+    },
+    "size": {
+      "range": [
+        8,
+        20
+      ]
+    }
+  },
+  "insetTop": 30,
+  "insetBottom": 20,
+  "insetLeft": 20,
+  "insetRight": 20,
+  "style": {
+    "linkStroke": "#64748B",
+    "linkStrokeOpacity": 0.5,
+    "nodeLineWidth": 0
+  },
+  "nodeLabels": [
+    {
+      "text": "id",
+      "fontSize": 10,
+      "dy": -14,
+      "textAlign": "center"
+    }
+  ]
+}

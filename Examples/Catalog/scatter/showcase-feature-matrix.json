@@ -1,0 +1,236 @@
+{
+  "type": "view",
+  "theme": {
+    "type": "classic"
+  },
+  "title": {
+    "title": "Which roadmap ideas to pick next",
+    "subtitle": "Estimated effort and expected impact; bubble size is the number of requests"
+  },
+  "data": [
+    {
+      "idea": "Offline mode",
+      "team": "Mobile",
+      "effort": 8,
+      "impact": 9,
+      "requests": 120
+    },
+    {
+      "idea": "Dark theme",
+      "team": "Design",
+      "effort": 3,
+      "impact": 7,
+      "requests": 260
+    },
+    {
+      "idea": "CSV export",
+      "team": "Data",
+      "effort": 2,
+      "impact": 6,
+      "requests": 90
+    },
+    {
+      "idea": "Shared boards",
+      "team": "Platform",
+      "effort": 7,
+      "impact": 8,
+      "requests": 180
+    },
+    {
+      "idea": "Keyboard shortcuts",
+      "team": "Design",
+      "effort": 2,
+      "impact": 4,
+      "requests": 70
+    },
+    {
+      "idea": "Audit log",
+      "team": "Platform",
+      "effort": 6,
+      "impact": 5,
+      "requests": 40
+    },
+    {
+      "idea": "Smart search",
+      "team": "Data",
+      "effort": 7,
+      "impact": 6,
+      "requests": 150
+    },
+    {
+      "idea": "Widget kit",
+      "team": "Mobile",
+      "effort": 5,
+      "impact": 3,
+      "requests": 30
+    },
+    {
+      "idea": "Calendar sync",
+      "team": "Platform",
+      "effort": 4,
+      "impact": 8,
+      "requests": 210
+    },
+    {
+      "idea": "Custom fields",
+      "team": "Data",
+      "effort": 5,
+      "impact": 7,
+      "requests": 110
+    },
+    {
+      "idea": "Onboarding tour",
+      "team": "Design",
+      "effort": 3,
+      "impact": 3,
+      "requests": 50
+    },
+    {
+      "idea": "Push digests",
+      "team": "Mobile",
+      "effort": 4,
+      "impact": 5,
+      "requests": 80
+    }
+  ],
+  "scale": {
+    "x": {
+      "domain": [
+        0,
+        10
+      ]
+    },
+    "y": {
+      "domain": [
+        0,
+        10
+      ]
+    },
+    "size": {
+      "type": "sqrt",
+      "range": [
+        6,
+        24
+      ]
+    },
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#8B5CF6"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Effort (person-weeks, scaled 0-10)"
+    },
+    "y": {
+      "title": "Impact (0-10)"
+    }
+  },
+  "legend": {
+    "size": false,
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "lineX",
+      "data": [
+        5
+      ],
+      "style": {
+        "lineDash": [
+          4,
+          4
+        ],
+        "strokeOpacity": 0.5
+      }
+    },
+    {
+      "type": "lineY",
+      "data": [
+        5
+      ],
+      "style": {
+        "lineDash": [
+          4,
+          4
+        ],
+        "strokeOpacity": 0.5
+      }
+    },
+    {
+      "type": "text",
+      "data": [
+        {
+          "x": 0.3,
+          "y": 9.7,
+          "t": "Quick wins",
+          "a": "start"
+        },
+        {
+          "x": 9.7,
+          "y": 9.7,
+          "t": "Big bets",
+          "a": "end"
+        },
+        {
+          "x": 0.3,
+          "y": 0.4,
+          "t": "Fill-ins",
+          "a": "start"
+        },
+        {
+          "x": 9.7,
+          "y": 0.4,
+          "t": "Money pits",
+          "a": "end"
+        }
+      ],
+      "encode": {
+        "x": "x",
+        "y": "y",
+        "text": "t"
+      },
+      "style": {
+        "fontSize": 13,
+        "fontWeight": "bold",
+        "fill": "#94A3B8",
+        "textAlign": "{a.a}"
+      },
+      "tooltip": false
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "effort",
+        "y": "impact",
+        "size": "requests",
+        "color": "team",
+        "shape": "point"
+      },
+      "style": {
+        "fillOpacity": 0.75,
+        "lineWidth": 1.5
+      },
+      "labels": [
+        {
+          "text": "idea",
+          "position": "bottom",
+          "dy": 4,
+          "fontSize": 10,
+          "transform": [
+            {
+              "type": "overlapDodgeY"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

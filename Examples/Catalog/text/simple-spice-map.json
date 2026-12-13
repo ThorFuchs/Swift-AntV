@@ -1,0 +1,70 @@
+{
+  "type": "text",
+  "title": "Spices by heat and aroma",
+  "data": [
+    {
+      "spice": "Cumin",
+      "heat": 2,
+      "aroma": 7
+    },
+    {
+      "spice": "Paprika",
+      "heat": 3,
+      "aroma": 4
+    },
+    {
+      "spice": "Cayenne",
+      "heat": 8,
+      "aroma": 3
+    },
+    {
+      "spice": "Cinnamon",
+      "heat": 1,
+      "aroma": 8
+    },
+    {
+      "spice": "Black pepper",
+      "heat": 5,
+      "aroma": 5
+    },
+    {
+      "spice": "Sumac",
+      "heat": 1,
+      "aroma": 3
+    },
+    {
+      "spice": "Ginger",
+      "heat": 4,
+      "aroma": 6
+    },
+    {
+      "spice": "Chipotle",
+      "heat": 7,
+      "aroma": 7
+    }
+  ],
+  "encode": {
+    "x": "heat",
+    "y": "aroma",
+    "text": "spice"
+  },
+  "scale": {
+    "x": {
+      "domain": [
+        0,
+        9
+      ]
+    },
+    "y": {
+      "domain": [
+        2,
+        9
+      ]
+    }
+  },
+  "style": {
+    "fontSize": 13,
+    "textAlign": "center",
+    "fill": "#64748B"
+  }
+}

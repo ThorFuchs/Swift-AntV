@@ -1,0 +1,12 @@
+{
+  "type": "gauge",
+  "title": "Books read towards a yearly goal of 40",
+  "data": {
+    "value": {
+      "target": 27,
+      "total": 40,
+      "name": "Books"
+    }
+  },
+  "legend": false
+}

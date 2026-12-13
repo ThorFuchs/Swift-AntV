@@ -1,0 +1,244 @@
+{
+  "type": "view",
+  "title": {
+    "title": "A year in a mountain village",
+    "subtitle": "Average daily low to high per month, °C, with the mean and the comfortable range"
+  },
+  "data": [
+    {
+      "month": "Jan",
+      "low": -7,
+      "high": 2,
+      "mean": -2.5
+    },
+    {
+      "month": "Feb",
+      "low": -6,
+      "high": 4,
+      "mean": -1
+    },
+    {
+      "month": "Mar",
+      "low": -2,
+      "high": 8,
+      "mean": 3
+    },
+    {
+      "month": "Apr",
+      "low": 2,
+      "high": 12,
+      "mean": 7
+    },
+    {
+      "month": "May",
+      "low": 6,
+      "high": 17,
+      "mean": 11.5
+    },
+    {
+      "month": "Jun",
+      "low": 10,
+      "high": 21,
+      "mean": 15.5
+    },
+    {
+      "month": "Jul",
+      "low": 12,
+      "high": 24,
+      "mean": 18
+    },
+    {
+      "month": "Aug",
+      "low": 12,
+      "high": 23,
+      "mean": 17.5
+    },
+    {
+      "month": "Sep",
+      "low": 8,
+      "high": 19,
+      "mean": 13.5
+    },
+    {
+      "month": "Oct",
+      "low": 4,
+      "high": 13,
+      "mean": 8.5
+    },
+    {
+      "month": "Nov",
+      "low": -1,
+      "high": 7,
+      "mean": 3
+    },
+    {
+      "month": "Dec",
+      "low": -5,
+      "high": 3,
+      "mean": -1
+    }
+  ],
+  "scale": {
+    "x": {
+      "domain": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ]
+    },
+    "y": {
+      "domain": [
+        -10,
+        30
+      ]
+    },
+    "color": {
+      "type": "linear",
+      "domain": [
+        -3,
+        18
+      ],
+      "range": [
+        "#0EA5E9",
+        "#8B5CF6",
+        "#F97362"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "tick": false
+    },
+    "y": {
+      "title": false,
+      "labelFormatter": "~d",
+      "gridLineDash": [
+        2,
+        4
+      ]
+    }
+  },
+  "legend": false,
+  "children": [
+    {
+      "type": "rangeX",
+      "data": [
+        {
+          "from": "Jan",
+          "to": "Mar",
+          "season": "Ski season"
+        },
+        {
+          "from": "Jun",
+          "to": "Sep",
+          "season": "Hiking season"
+        }
+      ],
+      "encode": {
+        "x": "from",
+        "x1": "to"
+      },
+      "style": {
+        "fill": "#64748B",
+        "fillOpacity": 0.1
+      },
+      "labels": [
+        {
+          "text": "season",
+          "position": "top",
+          "textBaseline": "top",
+          "dy": 6,
+          "fill": "#64748B",
+          "fontSize": 11,
+          "fontWeight": "bold"
+        }
+      ]
+    },
+    {
+      "type": "rangeY",
+      "data": [
+        {
+          "from": 18,
+          "to": 24
+        }
+      ],
+      "encode": {
+        "y": "from",
+        "y1": "to"
+      },
+      "style": {
+        "fill": "#0D9488",
+        "fillOpacity": 0.1
+      },
+      "labels": [
+        {
+          "text": "Comfortable 18-24 °C",
+          "position": "right",
+          "textAlign": "end",
+          "dx": -6,
+          "fill": "#14B8A6",
+          "fontSize": 11
+        }
+      ]
+    },
+    {
+      "type": "interval",
+      "encode": {
+        "x": "month",
+        "y": [
+          "low",
+          "high"
+        ],
+        "color": "mean"
+      },
+      "scale": {
+        "x": {
+          "padding": 0.45
+        }
+      },
+      "style": {
+        "radius": 8,
+        "fillOpacity": 0.95
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "month",
+        "y": "mean",
+        "shape": "smooth"
+      },
+      "style": {
+        "stroke": "#64748B",
+        "lineWidth": 2,
+        "lineDash": [
+          5,
+          3
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "month",
+        "y": "mean",
+        "shape": "point"
+      },
+      "style": {
+        "fill": "#64748B",
+        "r": 3,
+        "lineWidth": 0
+      }
+    }
+  ]
+}

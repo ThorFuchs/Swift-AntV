@@ -1,0 +1,97 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Busiest bike-share stations",
+    "subtitle": "Trips started in September"
+  },
+  "data": [
+    {
+      "station": "Harbour Gate",
+      "trips": 8240
+    },
+    {
+      "station": "Old Mill Square",
+      "trips": 6915
+    },
+    {
+      "station": "University East",
+      "trips": 7480
+    },
+    {
+      "station": "Riverside Park",
+      "trips": 5320
+    },
+    {
+      "station": "Central Market",
+      "trips": 9105
+    },
+    {
+      "station": "Lantern Street",
+      "trips": 3870
+    },
+    {
+      "station": "North Ferry",
+      "trips": 4410
+    },
+    {
+      "station": "Clock Tower",
+      "trips": 6050
+    }
+  ],
+  "encode": {
+    "x": "station",
+    "y": "trips",
+    "color": "station"
+  },
+  "transform": [
+    {
+      "type": "sortX",
+      "by": "y",
+      "reverse": true
+    }
+  ],
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5"
+      ]
+    },
+    "y": {
+      "domain": [
+        0,
+        10000
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Trips",
+      "labelFormatter": "~s"
+    }
+  },
+  "legend": false,
+  "labels": [
+    {
+      "text": "trips",
+      "formatter": ",",
+      "position": "right",
+      "textAlign": "start",
+      "dx": 6,
+      "fontSize": 11
+    }
+  ],
+  "style": {
+    "radiusTopLeft": 4,
+    "radiusTopRight": 4
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "type": "spaceFlex",
+  "direction": "col",
+  "ratio": [
+    1.25,
+    1
+  ],
+  "children": [
+    {
+      "type": "spaceLayer",
+      "children": [
+        {
+          "type": "rect",
+          "title": {
+            "title": "Kilometres per day, March",
+            "titleFill": "#64748B",
+            "subtitle": "182 km in 23 runs",
+            "subtitleFill": "#64748B"
+          },
+          "data": [
+            {
+              "from": 0.62,
+              "to": 1.38,
+              "zero": 0,
+              "km": 5
+            },
+            {
+              "from": 1.62,
+              "to": 2.38,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 2.62,
+              "to": 3.38,
+              "zero": 0,
+              "km": 8
+            },
+            {
+              "from": 3.62,
+              "to": 4.38,
+              "zero": 0,
+              "km": 6
+            },
+            {
+              "from": 4.62,
+              "to": 5.38,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 5.62,
+              "to": 6.38,
+              "zero": 0,
+              "km": 12
+            },
+            {
+              "from": 6.62,
+              "to": 7.38,
+              "zero": 0,
+              "km": 21
+            },
+            {
+              "from": 7.62,
+              "to": 8.379999999999999,
+              "zero": 0,
+              "km": 6
+            },
+            {
+              "from": 8.62,
+              "to": 9.379999999999999,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 9.62,
+              "to": 10.379999999999999,
+              "zero": 0,
+              "km": 8
+            },
+            {
+              "from": 10.62,
+              "to": 11.379999999999999,
+              "zero": 0,
+              "km": 5
+            },
+            {
+              "from": 11.62,
+              "to": 12.379999999999999,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 12.62,
+              "to": 13.379999999999999,
+              "zero": 0,
+              "km": 10
+            },
+            {
+              "from": 13.62,
+              "to": 14.379999999999999,
+              "zero": 0,
+              "km": 18
+            },
+            {
+              "from": 14.62,
+              "to": 15.379999999999999,
+              "zero": 0,
+              "km": 5
+            },
+            {
+              "from": 15.62,
+              "to": 16.38,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 16.62,
+              "to": 17.38,
+              "zero": 0,
+              "km": 7
+            },
+            {
+              "from": 17.62,
+              "to": 18.38,
+              "zero": 0,
+              "km": 6
+            },
+            {
+              "from": 18.62,
+              "to": 19.38,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 19.62,
+              "to": 20.38,
+              "zero": 0,
+              "km": 11
+            },
+            {
+              "from": 20.62,
+              "to": 21.38,
+              "zero": 0,
+              "km": 24
+            },
+            {
+              "from": 21.62,
+              "to": 22.38,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 22.62,
+              "to": 23.38,
+              "zero": 0,
+              "km": 6
+            },
+            {
+              "from": 23.62,
+              "to": 24.38,
+              "zero": 0,
+              "km": 8
+            },
+            {
+              "from": 24.62,
+              "to": 25.38,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 25.62,
+              "to": 26.38,
+              "zero": 0,
+              "km": 9
+            },
+            {
+              "from": 26.62,
+              "to": 27.38,
+              "zero": 0,
+              "km": 5
+            },
+            {
+              "from": 27.62,
+              "to": 28.38,
+              "zero": 0,
+              "km": 0
+            },
+            {
+              "from": 28.62,
+              "to": 29.38,
+              "zero": 0,
+              "km": 7
+            },
+            {
+              "from": 29.62,
+              "to": 30.38,
+              "zero": 0,
+              "km": 10
+            },
+            {
+              "from": 30.62,
+              "to": 31.38,
+              "zero": 0,
+              "km": 0
+            }
+          ],
+          "encode": {
+            "x": [
+              "from",
+              "to"
+            ],
+            "y": [
+              "zero",
+              "km"
+            ],
+            "color": "{a.km >= 18 ? 'Long run' : 'Easy run'}"
+          },
+          "scale": {
+            "color": {
+              "domain": [
+                "Easy run",
+                "Long run"
+              ],
+              "range": [
+                "#0EA5E9",
+                "#4F46E5"
+              ]
+            },
+            "x": {
+              "domain": [
+                0.5,
+                31.5
+              ],
+              "nice": false
+            },
+            "y": {
+              "domain": [
+                0,
+                30
+              ]
+            }
+          },
+          "axis": {
+            "x": {
+              "labelFill": "#64748B",
+              "labelFillOpacity": 1,
+              "titleFill": "#64748B",
+              "lineStroke": "#64748B",
+              "tickStroke": "#64748B",
+              "gridStroke": "#64748B",
+              "gridStrokeOpacity": 0.25,
+              "title": "Day",
+              "tickCount": 6
+            },
+            "y": {
+              "labelFill": "#64748B",
+              "labelFillOpacity": 1,
+              "titleFill": "#64748B",
+              "lineStroke": "#64748B",
+              "tickStroke": "#64748B",
+              "gridStroke": "#64748B",
+              "gridStrokeOpacity": 0.25,
+              "title": false
+            }
+          },
+          "legend": {
+            "color": {
+              "position": "top",
+              "title": false,
+              "itemLabelFill": "#64748B"
+            }
+          },
+          "style": {
+            "radiusTopLeft": 3,
+            "radiusTopRight": 3
+          },
+          "paddingRight": 220
+        },
+        {
+          "type": "view",
+          "coordinate": {
+            "type": "theta",
+            "innerRadius": 0.62
+          },
+          "paddingLeft": 540,
+          "paddingTop": 40,
+          "paddingBottom": 16,
+          "children": [
+            {
+              "type": "interval",
+              "data": [
+                {
+                  "surface": "Road",
+                  "km": 104
+                },
+                {
+                  "surface": "Trail",
+                  "km": 52
+                },
+                {
+                  "surface": "Track",
+                  "km": 26
+                }
+              ],
+              "encode": {
+                "y": "km",
+                "color": "surface"
+              },
+              "transform": [
+                {
+                  "type": "stackY"
+                }
+              ],
+              "scale": {
+                "color": {
+                  "range": [
+                    "#0D9488",
+                    "#F59E0B",
+                    "#F97362"
+                  ]
+                }
+              },
+              "legend": false,
+              "style": {
+                "inset": 1,
+                "radius": 3
+              },
+              "labels": [
+                {
+                  "text": "surface",
+                  "position": "inside",
+                  "fontSize": 10,
+                  "fill": "#ffffff",
+                  "fontWeight": "bold"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "style": {
+                "text": "By surface",
+                "x": "50%",
+                "y": "50%",
+                "fontSize": 11,
+                "fill": "#64748B",
+                "textAlign": "center",
+                "textBaseline": "middle"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "spaceFlex",
+      "ratio": [
+        1,
+        1
+      ],
+      "children": [
+        {
+          "type": "view",
+          "title": {
+            "title": "Average pace (min/km)",
+            "titleFill": "#64748B"
+          },
+          "data": [
+            {
+              "week": "W1",
+              "pace": 5.9
+            },
+            {
+              "week": "W2",
+              "pace": 5.7
+            },
+            {
+              "week": "W3",
+              "pace": 5.6
+            },
+            {
+              "week": "W4",
+              "pace": 5.4
+            },
+            {
+              "week": "W5",
+              "pace": 5.35
+            }
+          ],
+          "axis": {
+            "x": {
+              "labelFill": "#64748B",
+              "labelFillOpacity": 1,
+              "titleFill": "#64748B",
+              "lineStroke": "#64748B",
+              "tickStroke": "#64748B",
+              "gridStroke": "#64748B",
+              "gridStrokeOpacity": 0.25,
+              "title": false
+            },
+            "y": {
+              "labelFill": "#64748B",
+              "labelFillOpacity": 1,
+              "titleFill": "#64748B",
+              "lineStroke": "#64748B",
+              "tickStroke": "#64748B",
+              "gridStroke": "#64748B",
+              "gridStrokeOpacity": 0.25,
+              "title": false
+            }
+          },
+          "scale": {
+            "y": {
+              "domain": [
+                5,
+                6.2
+              ]
+            }
+          },
+          "children": [
+            {
+              "type": "line",
+              "encode": {
+                "x": "week",
+                "y": "pace"
+              },
+              "style": {
+                "stroke": "#0D9488",
+                "lineWidth": 2.5
+              }
+            },
+            {
+              "type": "point",
+              "encode": {
+                "x": "week",
+                "y": "pace",
+                "shape": "point"
+              },
+              "style": {
+                "fill": "#0D9488",
+                "r": 4,
+                "lineWidth": 0
+              }
+            }
+          ]
+        },
+        {
+          "type": "interval",
+          "title": {
+            "title": "Sleep before runs (h)",
+            "titleFill": "#64748B"
+          },
+          "data": [
+            {
+              "day": "Mon",
+              "hours": 7.2
+            },
+            {
+              "day": "Tue",
+              "hours": 6.8
+            },
+            {
+              "day": "Wed",
+              "hours": 7.5
+            },
+            {
+              "day": "Thu",
+              "hours": 6.4
+            },
+            {
+              "day": "Fri",
+              "hours": 7.9
+            },
+            {
+              "day": "Sat",
+              "hours": 8.4
+            },
+            {
+              "day": "Sun",
+              "hours": 7.7
+            }
+          ],
+          "encode": {
+            "x": "day",
+            "y": "hours"
+          },
+          "axis": {
+            "x": {
+              "labelFill": "#64748B",
+              "labelFillOpacity": 1,
+              "titleFill": "#64748B",
+              "lineStroke": "#64748B",
+              "tickStroke": "#64748B",
+              "gridStroke": "#64748B",
+              "gridStrokeOpacity": 0.25,
+              "title": false
+            },
+            "y": {
+              "labelFill": "#64748B",
+              "labelFillOpacity": 1,
+              "titleFill": "#64748B",
+              "lineStroke": "#64748B",
+              "tickStroke": "#64748B",
+              "gridStroke": "#64748B",
+              "gridStrokeOpacity": 0.25,
+              "title": false
+            }
+          },
+          "style": {
+            "fill": "#8B5CF6",
+            "radiusTopLeft": 4,
+            "radiusTopRight": 4
+          }
+        }
+      ]
+    }
+  ]
+}

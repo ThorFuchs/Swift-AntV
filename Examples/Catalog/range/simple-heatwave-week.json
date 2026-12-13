@@ -1,0 +1,120 @@
+{
+  "type": "view",
+  "title": "Daily high in July (°C)",
+  "data": [
+    {
+      "day": 1,
+      "high": 24
+    },
+    {
+      "day": 2,
+      "high": 25
+    },
+    {
+      "day": 3,
+      "high": 23
+    },
+    {
+      "day": 4,
+      "high": 26
+    },
+    {
+      "day": 5,
+      "high": 27
+    },
+    {
+      "day": 6,
+      "high": 29
+    },
+    {
+      "day": 7,
+      "high": 31
+    },
+    {
+      "day": 8,
+      "high": 33
+    },
+    {
+      "day": 9,
+      "high": 34
+    },
+    {
+      "day": 10,
+      "high": 33
+    },
+    {
+      "day": 11,
+      "high": 32
+    },
+    {
+      "day": 12,
+      "high": 28
+    },
+    {
+      "day": 13,
+      "high": 26
+    },
+    {
+      "day": 14,
+      "high": 25
+    },
+    {
+      "day": 15,
+      "high": 24
+    },
+    {
+      "day": 16,
+      "high": 26
+    },
+    {
+      "day": 17,
+      "high": 27
+    },
+    {
+      "day": 18,
+      "high": 25
+    },
+    {
+      "day": 19,
+      "high": 24
+    },
+    {
+      "day": 20,
+      "high": 23
+    },
+    {
+      "day": 21,
+      "high": 24
+    }
+  ],
+  "children": [
+    {
+      "type": "rangeX",
+      "data": [
+        {
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "encode": {
+        "x": "start",
+        "x1": "end"
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "day",
+        "y": "high"
+      }
+    }
+  ],
+  "axis": {
+    "x": {
+      "title": "Day"
+    },
+    "y": {
+      "title": false
+    }
+  }
+}

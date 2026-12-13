@@ -1,0 +1,35 @@
+{
+  "type": "chord",
+  "title": "Books lent between four friends",
+  "data": {
+    "value": {
+      "links": [
+        {
+          "source": "Ada",
+          "target": "Ben",
+          "value": 6
+        },
+        {
+          "source": "Ben",
+          "target": "Cleo",
+          "value": 4
+        },
+        {
+          "source": "Cleo",
+          "target": "Dan",
+          "value": 5
+        },
+        {
+          "source": "Dan",
+          "target": "Ada",
+          "value": 3
+        },
+        {
+          "source": "Ada",
+          "target": "Cleo",
+          "value": 2
+        }
+      ]
+    }
+  }
+}

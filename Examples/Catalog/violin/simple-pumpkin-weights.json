@@ -1,0 +1,354 @@
+{
+  "type": "density",
+  "title": "Pumpkin weights (kg)",
+  "data": {
+    "type": "inline",
+    "value": [
+      {
+        "field": "East field",
+        "kg": 5.5
+      },
+      {
+        "field": "East field",
+        "kg": 5.6
+      },
+      {
+        "field": "East field",
+        "kg": 6.1
+      },
+      {
+        "field": "East field",
+        "kg": 4.3
+      },
+      {
+        "field": "East field",
+        "kg": 4.5
+      },
+      {
+        "field": "East field",
+        "kg": 4.2
+      },
+      {
+        "field": "East field",
+        "kg": 4
+      },
+      {
+        "field": "East field",
+        "kg": 3.8
+      },
+      {
+        "field": "East field",
+        "kg": 3.1
+      },
+      {
+        "field": "East field",
+        "kg": 7
+      },
+      {
+        "field": "East field",
+        "kg": 3.4
+      },
+      {
+        "field": "East field",
+        "kg": 7.2
+      },
+      {
+        "field": "East field",
+        "kg": 6.2
+      },
+      {
+        "field": "East field",
+        "kg": 7
+      },
+      {
+        "field": "East field",
+        "kg": 6.5
+      },
+      {
+        "field": "East field",
+        "kg": 7.6
+      },
+      {
+        "field": "East field",
+        "kg": 6.6
+      },
+      {
+        "field": "East field",
+        "kg": 3.2
+      },
+      {
+        "field": "East field",
+        "kg": 4
+      },
+      {
+        "field": "East field",
+        "kg": 7.4
+      },
+      {
+        "field": "East field",
+        "kg": 6.2
+      },
+      {
+        "field": "East field",
+        "kg": 7.8
+      },
+      {
+        "field": "East field",
+        "kg": 5.9
+      },
+      {
+        "field": "East field",
+        "kg": 6.8
+      },
+      {
+        "field": "East field",
+        "kg": 5.9
+      },
+      {
+        "field": "East field",
+        "kg": 6.4
+      },
+      {
+        "field": "East field",
+        "kg": 9
+      },
+      {
+        "field": "East field",
+        "kg": 5.9
+      },
+      {
+        "field": "East field",
+        "kg": 8
+      },
+      {
+        "field": "East field",
+        "kg": 6.3
+      },
+      {
+        "field": "East field",
+        "kg": 4.4
+      },
+      {
+        "field": "East field",
+        "kg": 5.9
+      },
+      {
+        "field": "East field",
+        "kg": 2.8
+      },
+      {
+        "field": "East field",
+        "kg": 5.9
+      },
+      {
+        "field": "East field",
+        "kg": 9
+      },
+      {
+        "field": "East field",
+        "kg": 6.1
+      },
+      {
+        "field": "East field",
+        "kg": 3.6
+      },
+      {
+        "field": "East field",
+        "kg": 6.4
+      },
+      {
+        "field": "East field",
+        "kg": 6.4
+      },
+      {
+        "field": "East field",
+        "kg": 6
+      },
+      {
+        "field": "West field",
+        "kg": 9.7
+      },
+      {
+        "field": "West field",
+        "kg": 7.4
+      },
+      {
+        "field": "West field",
+        "kg": 9.7
+      },
+      {
+        "field": "West field",
+        "kg": 8.2
+      },
+      {
+        "field": "West field",
+        "kg": 11.3
+      },
+      {
+        "field": "West field",
+        "kg": 8.7
+      },
+      {
+        "field": "West field",
+        "kg": 9.1
+      },
+      {
+        "field": "West field",
+        "kg": 8.6
+      },
+      {
+        "field": "West field",
+        "kg": 12
+      },
+      {
+        "field": "West field",
+        "kg": 7.9
+      },
+      {
+        "field": "West field",
+        "kg": 7.2
+      },
+      {
+        "field": "West field",
+        "kg": 8.1
+      },
+      {
+        "field": "West field",
+        "kg": 6.9
+      },
+      {
+        "field": "West field",
+        "kg": 8.3
+      },
+      {
+        "field": "West field",
+        "kg": 8.7
+      },
+      {
+        "field": "West field",
+        "kg": 7.5
+      },
+      {
+        "field": "West field",
+        "kg": 10.8
+      },
+      {
+        "field": "West field",
+        "kg": 5
+      },
+      {
+        "field": "West field",
+        "kg": 10.3
+      },
+      {
+        "field": "West field",
+        "kg": 9.8
+      },
+      {
+        "field": "West field",
+        "kg": 8.8
+      },
+      {
+        "field": "West field",
+        "kg": 9.1
+      },
+      {
+        "field": "West field",
+        "kg": 9.6
+      },
+      {
+        "field": "West field",
+        "kg": 7.4
+      },
+      {
+        "field": "West field",
+        "kg": 12.3
+      },
+      {
+        "field": "West field",
+        "kg": 6.6
+      },
+      {
+        "field": "West field",
+        "kg": 12.4
+      },
+      {
+        "field": "West field",
+        "kg": 11.9
+      },
+      {
+        "field": "West field",
+        "kg": 8.3
+      },
+      {
+        "field": "West field",
+        "kg": 7.2
+      },
+      {
+        "field": "West field",
+        "kg": 9.5
+      },
+      {
+        "field": "West field",
+        "kg": 7.1
+      },
+      {
+        "field": "West field",
+        "kg": 4.3
+      },
+      {
+        "field": "West field",
+        "kg": 9.1
+      },
+      {
+        "field": "West field",
+        "kg": 9.4
+      },
+      {
+        "field": "West field",
+        "kg": 9.3
+      },
+      {
+        "field": "West field",
+        "kg": 10.2
+      },
+      {
+        "field": "West field",
+        "kg": 5.3
+      },
+      {
+        "field": "West field",
+        "kg": 10.2
+      },
+      {
+        "field": "West field",
+        "kg": 9.2
+      }
+    ],
+    "transform": [
+      {
+        "type": "kde",
+        "field": "kg",
+        "groupBy": [
+          "field"
+        ],
+        "size": 30,
+        "width": 3
+      }
+    ]
+  },
+  "encode": {
+    "x": "field",
+    "y": "y",
+    "size": "size",
+    "color": "field"
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": false
+    }
+  }
+}

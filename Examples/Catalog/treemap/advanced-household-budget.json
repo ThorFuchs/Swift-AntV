@@ -1,0 +1,121 @@
+{
+  "type": "treemap",
+  "title": {
+    "title": "Where a monthly budget goes",
+    "subtitle": "Euros, grouped by category"
+  },
+  "data": {
+    "value": {
+      "name": "Budget",
+      "children": [
+        {
+          "name": "Housing",
+          "children": [
+            {
+              "name": "Rent",
+              "value": 1150
+            },
+            {
+              "name": "Energy",
+              "value": 140
+            },
+            {
+              "name": "Phone & web",
+              "value": 75
+            }
+          ]
+        },
+        {
+          "name": "Food",
+          "children": [
+            {
+              "name": "Groceries",
+              "value": 420
+            },
+            {
+              "name": "Eating out",
+              "value": 225
+            }
+          ]
+        },
+        {
+          "name": "Transport",
+          "children": [
+            {
+              "name": "Rail pass",
+              "value": 160
+            },
+            {
+              "name": "Car share",
+              "value": 85
+            }
+          ]
+        },
+        {
+          "name": "Leisure",
+          "children": [
+            {
+              "name": "Climbing",
+              "value": 75
+            },
+            {
+              "name": "Concerts",
+              "value": 80
+            },
+            {
+              "name": "Books",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "name": "Savings",
+          "children": [
+            {
+              "name": "Pension",
+              "value": 300
+            },
+            {
+              "name": "Rainy day",
+              "value": 200
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "layout": {
+    "tile": "treemapSquarify",
+    "paddingInner": 3
+  },
+  "encode": {
+    "value": "value"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "bottom",
+      "title": false
+    }
+  },
+  "style": {
+    "labelText": "{a.data.name}",
+    "labelFill": "#ffffff",
+    "labelFontSize": 11,
+    "labelDx": 4,
+    "labelDy": 4,
+    "fillOpacity": 0.9
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Choosing a hero",
+    "subtitle": "Attribute profiles of four classes in a fantasy board game"
+  },
+  "data": [
+    {
+      "hero": "Ranger",
+      "attribute": "Speed",
+      "value": 8
+    },
+    {
+      "hero": "Ranger",
+      "attribute": "Strength",
+      "value": 5
+    },
+    {
+      "hero": "Ranger",
+      "attribute": "Stamina",
+      "value": 7
+    },
+    {
+      "hero": "Ranger",
+      "attribute": "Agility",
+      "value": 9
+    },
+    {
+      "hero": "Ranger",
+      "attribute": "Magic",
+      "value": 3
+    },
+    {
+      "hero": "Ranger",
+      "attribute": "Defence",
+      "value": 5
+    },
+    {
+      "hero": "Knight",
+      "attribute": "Speed",
+      "value": 4
+    },
+    {
+      "hero": "Knight",
+      "attribute": "Strength",
+      "value": 9
+    },
+    {
+      "hero": "Knight",
+      "attribute": "Stamina",
+      "value": 8
+    },
+    {
+      "hero": "Knight",
+      "attribute": "Agility",
+      "value": 3
+    },
+    {
+      "hero": "Knight",
+      "attribute": "Magic",
+      "value": 2
+    },
+    {
+      "hero": "Knight",
+      "attribute": "Defence",
+      "value": 9
+    },
+    {
+      "hero": "Mage",
+      "attribute": "Speed",
+      "value": 5
+    },
+    {
+      "hero": "Mage",
+      "attribute": "Strength",
+      "value": 2
+    },
+    {
+      "hero": "Mage",
+      "attribute": "Stamina",
+      "value": 4
+    },
+    {
+      "hero": "Mage",
+      "attribute": "Agility",
+      "value": 5
+    },
+    {
+      "hero": "Mage",
+      "attribute": "Magic",
+      "value": 10
+    },
+    {
+      "hero": "Mage",
+      "attribute": "Defence",
+      "value": 3
+    },
+    {
+      "hero": "Bard",
+      "attribute": "Speed",
+      "value": 6
+    },
+    {
+      "hero": "Bard",
+      "attribute": "Strength",
+      "value": 4
+    },
+    {
+      "hero": "Bard",
+      "attribute": "Stamina",
+      "value": 6
+    },
+    {
+      "hero": "Bard",
+      "attribute": "Agility",
+      "value": 7
+    },
+    {
+      "hero": "Bard",
+      "attribute": "Magic",
+      "value": 7
+    },
+    {
+      "hero": "Bard",
+      "attribute": "Defence",
+      "value": 4
+    }
+  ],
+  "encode": {
+    "x": "attribute",
+    "y": "value",
+    "color": "hero"
+  },
+  "coordinate": {
+    "type": "polar",
+    "outerRadius": 0.85
+  },
+  "scale": {
+    "x": {
+      "padding": 0.5,
+      "align": 0
+    },
+    "y": {
+      "domain": [
+        0,
+        10
+      ],
+      "tickCount": 5
+    },
+    "color": {
+      "range": [
+        "#0D9488",
+        "#4F46E5",
+        "#8B5CF6",
+        "#F59E0B"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "grid": true,
+      "gridLineDash": [
+        3,
+        3
+      ],
+      "labelFontSize": 12,
+      "labelFontWeight": "bold"
+    },
+    "y": {
+      "title": false,
+      "grid": true,
+      "gridConnect": "line",
+      "gridLineDash": [
+        3,
+        3
+      ],
+      "label": false
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "right",
+      "title": false,
+      "itemMarker": "circle"
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "style": {
+        "fillOpacity": 0.18
+      }
+    },
+    {
+      "type": "line",
+      "style": {
+        "lineWidth": 2.5
+      }
+    },
+    {
+      "type": "point",
+      "style": {
+        "r": 3.5,
+        "lineWidth": 1.5
+      }
+    }
+  ]
+}

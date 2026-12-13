@@ -1,0 +1,861 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Birdsong recorded in a city park",
+    "subtitle": "Songs logged per week by an acoustic sensor, by species"
+  },
+  "data": [
+    {
+      "week": 1,
+      "species": "Blackbird",
+      "songs": 1.8
+    },
+    {
+      "week": 1,
+      "species": "Robin",
+      "songs": 20.4
+    },
+    {
+      "week": 1,
+      "species": "Song thrush",
+      "songs": 2.9
+    },
+    {
+      "week": 1,
+      "species": "Wren",
+      "songs": 1.7
+    },
+    {
+      "week": 1,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 1,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 3,
+      "species": "Blackbird",
+      "songs": 2.6
+    },
+    {
+      "week": 3,
+      "species": "Robin",
+      "songs": 23
+    },
+    {
+      "week": 3,
+      "species": "Song thrush",
+      "songs": 5.2
+    },
+    {
+      "week": 3,
+      "species": "Wren",
+      "songs": 1.9
+    },
+    {
+      "week": 3,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 3,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 5,
+      "species": "Blackbird",
+      "songs": 4.4
+    },
+    {
+      "week": 5,
+      "species": "Robin",
+      "songs": 25.1
+    },
+    {
+      "week": 5,
+      "species": "Song thrush",
+      "songs": 9.6
+    },
+    {
+      "week": 5,
+      "species": "Wren",
+      "songs": 2.6
+    },
+    {
+      "week": 5,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 5,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 7,
+      "species": "Blackbird",
+      "songs": 8
+    },
+    {
+      "week": 7,
+      "species": "Robin",
+      "songs": 26.6
+    },
+    {
+      "week": 7,
+      "species": "Song thrush",
+      "songs": 15.6
+    },
+    {
+      "week": 7,
+      "species": "Wren",
+      "songs": 4
+    },
+    {
+      "week": 7,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 7,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 9,
+      "species": "Blackbird",
+      "songs": 14
+    },
+    {
+      "week": 9,
+      "species": "Robin",
+      "songs": 27.4
+    },
+    {
+      "week": 9,
+      "species": "Song thrush",
+      "songs": 21.2
+    },
+    {
+      "week": 9,
+      "species": "Wren",
+      "songs": 6.5
+    },
+    {
+      "week": 9,
+      "species": "Chiffchaff",
+      "songs": 1.7
+    },
+    {
+      "week": 9,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 11,
+      "species": "Blackbird",
+      "songs": 21.9
+    },
+    {
+      "week": 11,
+      "species": "Robin",
+      "songs": 27.4
+    },
+    {
+      "week": 11,
+      "species": "Song thrush",
+      "songs": 23.5
+    },
+    {
+      "week": 11,
+      "species": "Wren",
+      "songs": 10.3
+    },
+    {
+      "week": 11,
+      "species": "Chiffchaff",
+      "songs": 2.1
+    },
+    {
+      "week": 11,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 13,
+      "species": "Blackbird",
+      "songs": 29.8
+    },
+    {
+      "week": 13,
+      "species": "Robin",
+      "songs": 26.6
+    },
+    {
+      "week": 13,
+      "species": "Song thrush",
+      "songs": 21.2
+    },
+    {
+      "week": 13,
+      "species": "Wren",
+      "songs": 15.2
+    },
+    {
+      "week": 13,
+      "species": "Chiffchaff",
+      "songs": 3.4
+    },
+    {
+      "week": 13,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 15,
+      "species": "Blackbird",
+      "songs": 34.8
+    },
+    {
+      "week": 15,
+      "species": "Robin",
+      "songs": 25.1
+    },
+    {
+      "week": 15,
+      "species": "Song thrush",
+      "songs": 15.6
+    },
+    {
+      "week": 15,
+      "species": "Wren",
+      "songs": 20.2
+    },
+    {
+      "week": 15,
+      "species": "Chiffchaff",
+      "songs": 6.1
+    },
+    {
+      "week": 15,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 17,
+      "species": "Blackbird",
+      "songs": 34.8
+    },
+    {
+      "week": 17,
+      "species": "Robin",
+      "songs": 23
+    },
+    {
+      "week": 17,
+      "species": "Song thrush",
+      "songs": 9.6
+    },
+    {
+      "week": 17,
+      "species": "Wren",
+      "songs": 24
+    },
+    {
+      "week": 17,
+      "species": "Chiffchaff",
+      "songs": 10.5
+    },
+    {
+      "week": 17,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 19,
+      "species": "Blackbird",
+      "songs": 29.8
+    },
+    {
+      "week": 19,
+      "species": "Robin",
+      "songs": 20.4
+    },
+    {
+      "week": 19,
+      "species": "Song thrush",
+      "songs": 5.2
+    },
+    {
+      "week": 19,
+      "species": "Wren",
+      "songs": 25.5
+    },
+    {
+      "week": 19,
+      "species": "Chiffchaff",
+      "songs": 15.5
+    },
+    {
+      "week": 19,
+      "species": "Swift",
+      "songs": 1.8
+    },
+    {
+      "week": 21,
+      "species": "Blackbird",
+      "songs": 21.9
+    },
+    {
+      "week": 21,
+      "species": "Robin",
+      "songs": 17.7
+    },
+    {
+      "week": 21,
+      "species": "Song thrush",
+      "songs": 2.9
+    },
+    {
+      "week": 21,
+      "species": "Wren",
+      "songs": 24
+    },
+    {
+      "week": 21,
+      "species": "Chiffchaff",
+      "songs": 19
+    },
+    {
+      "week": 21,
+      "species": "Swift",
+      "songs": 3.1
+    },
+    {
+      "week": 23,
+      "species": "Blackbird",
+      "songs": 14
+    },
+    {
+      "week": 23,
+      "species": "Robin",
+      "songs": 14.9
+    },
+    {
+      "week": 23,
+      "species": "Song thrush",
+      "songs": 1.9
+    },
+    {
+      "week": 23,
+      "species": "Wren",
+      "songs": 20.2
+    },
+    {
+      "week": 23,
+      "species": "Chiffchaff",
+      "songs": 19
+    },
+    {
+      "week": 23,
+      "species": "Swift",
+      "songs": 7
+    },
+    {
+      "week": 25,
+      "species": "Blackbird",
+      "songs": 8
+    },
+    {
+      "week": 25,
+      "species": "Robin",
+      "songs": 12.3
+    },
+    {
+      "week": 25,
+      "species": "Song thrush",
+      "songs": 1.6
+    },
+    {
+      "week": 25,
+      "species": "Wren",
+      "songs": 15.2
+    },
+    {
+      "week": 25,
+      "species": "Chiffchaff",
+      "songs": 15.5
+    },
+    {
+      "week": 25,
+      "species": "Swift",
+      "songs": 13.2
+    },
+    {
+      "week": 27,
+      "species": "Blackbird",
+      "songs": 4.4
+    },
+    {
+      "week": 27,
+      "species": "Robin",
+      "songs": 9.9
+    },
+    {
+      "week": 27,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 27,
+      "species": "Wren",
+      "songs": 10.3
+    },
+    {
+      "week": 27,
+      "species": "Chiffchaff",
+      "songs": 10.5
+    },
+    {
+      "week": 27,
+      "species": "Swift",
+      "songs": 16.5
+    },
+    {
+      "week": 29,
+      "species": "Blackbird",
+      "songs": 2.6
+    },
+    {
+      "week": 29,
+      "species": "Robin",
+      "songs": 8
+    },
+    {
+      "week": 29,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 29,
+      "species": "Wren",
+      "songs": 6.5
+    },
+    {
+      "week": 29,
+      "species": "Chiffchaff",
+      "songs": 6.1
+    },
+    {
+      "week": 29,
+      "species": "Swift",
+      "songs": 13.2
+    },
+    {
+      "week": 31,
+      "species": "Blackbird",
+      "songs": 1.8
+    },
+    {
+      "week": 31,
+      "species": "Robin",
+      "songs": 6.6
+    },
+    {
+      "week": 31,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 31,
+      "species": "Wren",
+      "songs": 4
+    },
+    {
+      "week": 31,
+      "species": "Chiffchaff",
+      "songs": 3.4
+    },
+    {
+      "week": 31,
+      "species": "Swift",
+      "songs": 7
+    },
+    {
+      "week": 33,
+      "species": "Blackbird",
+      "songs": 1.6
+    },
+    {
+      "week": 33,
+      "species": "Robin",
+      "songs": 6.3
+    },
+    {
+      "week": 33,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 33,
+      "species": "Wren",
+      "songs": 2.6
+    },
+    {
+      "week": 33,
+      "species": "Chiffchaff",
+      "songs": 2.1
+    },
+    {
+      "week": 33,
+      "species": "Swift",
+      "songs": 3.1
+    },
+    {
+      "week": 35,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 35,
+      "species": "Robin",
+      "songs": 7.4
+    },
+    {
+      "week": 35,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 35,
+      "species": "Wren",
+      "songs": 1.9
+    },
+    {
+      "week": 35,
+      "species": "Chiffchaff",
+      "songs": 1.7
+    },
+    {
+      "week": 35,
+      "species": "Swift",
+      "songs": 1.8
+    },
+    {
+      "week": 37,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 37,
+      "species": "Robin",
+      "songs": 10
+    },
+    {
+      "week": 37,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 37,
+      "species": "Wren",
+      "songs": 1.7
+    },
+    {
+      "week": 37,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 37,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 39,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 39,
+      "species": "Robin",
+      "songs": 13.4
+    },
+    {
+      "week": 39,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 39,
+      "species": "Wren",
+      "songs": 1.5
+    },
+    {
+      "week": 39,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 39,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 41,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 41,
+      "species": "Robin",
+      "songs": 15.7
+    },
+    {
+      "week": 41,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 41,
+      "species": "Wren",
+      "songs": 1.5
+    },
+    {
+      "week": 41,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 41,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 43,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 43,
+      "species": "Robin",
+      "songs": 15.5
+    },
+    {
+      "week": 43,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 43,
+      "species": "Wren",
+      "songs": 1.5
+    },
+    {
+      "week": 43,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 43,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 45,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 45,
+      "species": "Robin",
+      "songs": 12.6
+    },
+    {
+      "week": 45,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 45,
+      "species": "Wren",
+      "songs": 1.5
+    },
+    {
+      "week": 45,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 45,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 47,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 47,
+      "species": "Robin",
+      "songs": 8.6
+    },
+    {
+      "week": 47,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 47,
+      "species": "Wren",
+      "songs": 1.5
+    },
+    {
+      "week": 47,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 47,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 49,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 49,
+      "species": "Robin",
+      "songs": 5.2
+    },
+    {
+      "week": 49,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 49,
+      "species": "Wren",
+      "songs": 1.5
+    },
+    {
+      "week": 49,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 49,
+      "species": "Swift",
+      "songs": 1.5
+    },
+    {
+      "week": 51,
+      "species": "Blackbird",
+      "songs": 1.5
+    },
+    {
+      "week": 51,
+      "species": "Robin",
+      "songs": 3
+    },
+    {
+      "week": 51,
+      "species": "Song thrush",
+      "songs": 1.5
+    },
+    {
+      "week": 51,
+      "species": "Wren",
+      "songs": 1.5
+    },
+    {
+      "week": 51,
+      "species": "Chiffchaff",
+      "songs": 1.5
+    },
+    {
+      "week": 51,
+      "species": "Swift",
+      "songs": 1.5
+    }
+  ],
+  "encode": {
+    "x": "week",
+    "y": "songs",
+    "color": "species",
+    "series": "species"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#F97362",
+        "#0D9488",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9"
+      ]
+    },
+    "x": {
+      "nice": false
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Week of the year"
+    },
+    "y": false
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "encode": {
+        "shape": "smooth"
+      },
+      "transform": [
+        {
+          "type": "stackY"
+        },
+        {
+          "type": "symmetryY"
+        }
+      ],
+      "style": {
+        "fillOpacity": 0.9
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "shape": "smooth"
+      },
+      "transform": [
+        {
+          "type": "stackY",
+          "y": "y1"
+        },
+        {
+          "type": "symmetryY"
+        }
+      ],
+      "style": {
+        "stroke": "#ffffff",
+        "strokeOpacity": 0.35,
+        "lineWidth": 1
+      }
+    }
+  ]
+}

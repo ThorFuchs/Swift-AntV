@@ -1,0 +1,131 @@
+{
+  "type": "pack",
+  "title": {
+    "title": "Who plays in the Riverside Youth Orchestra",
+    "subtitle": "Players per instrument, grouped by section"
+  },
+  "data": {
+    "value": {
+      "name": "Orchestra",
+      "children": [
+        {
+          "name": "Strings",
+          "children": [
+            {
+              "name": "Violin",
+              "value": 24
+            },
+            {
+              "name": "Viola",
+              "value": 8
+            },
+            {
+              "name": "Cello",
+              "value": 8
+            },
+            {
+              "name": "Double bass",
+              "value": 4
+            },
+            {
+              "name": "Harp",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Woodwind",
+          "children": [
+            {
+              "name": "Flute",
+              "value": 4
+            },
+            {
+              "name": "Oboe",
+              "value": 3
+            },
+            {
+              "name": "Clarinet",
+              "value": 4
+            },
+            {
+              "name": "Bassoon",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Brass",
+          "children": [
+            {
+              "name": "Horn",
+              "value": 4
+            },
+            {
+              "name": "Trumpet",
+              "value": 3
+            },
+            {
+              "name": "Trombone",
+              "value": 3
+            },
+            {
+              "name": "Tuba",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Percussion",
+          "children": [
+            {
+              "name": "Timpani",
+              "value": 1
+            },
+            {
+              "name": "Drums",
+              "value": 2
+            },
+            {
+              "name": "Mallets",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "layout": {
+    "padding": 5
+  },
+  "encode": {
+    "value": "value",
+    "color": "depth"
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        0,
+        1,
+        2
+      ],
+      "range": [
+        "rgba(79,70,229,0.08)",
+        "rgba(79,70,229,0.25)",
+        "#4F46E5"
+      ]
+    }
+  },
+  "legend": false,
+  "paddingBottom": 24,
+  "style": {
+    "labelText": "{a.depth === 2 ? a.data.name : ''}",
+    "labelFill": "#ffffff",
+    "labelFontSize": 10,
+    "labelWordWrap": true,
+    "labelMaxLines": 2,
+    "stroke": "#4F46E5",
+    "lineWidth": 1,
+    "strokeOpacity": 0.4
+  }
+}

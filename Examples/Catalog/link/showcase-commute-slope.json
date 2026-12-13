@@ -1,0 +1,172 @@
+{
+  "type": "view",
+  "title": {
+    "title": "How Millbrook gets to work",
+    "subtitle": "Share of commuters by main mode, 2016 and 2026"
+  },
+  "data": [
+    {
+      "mode": "Car",
+      "from": "2016",
+      "to": "2026",
+      "a": 58,
+      "b": 39,
+      "trend": "Down"
+    },
+    {
+      "mode": "Bus",
+      "from": "2016",
+      "to": "2026",
+      "a": 15,
+      "b": 16,
+      "trend": "Up"
+    },
+    {
+      "mode": "On foot",
+      "from": "2016",
+      "to": "2026",
+      "a": 11,
+      "b": 5,
+      "trend": "Down"
+    },
+    {
+      "mode": "Train",
+      "from": "2016",
+      "to": "2026",
+      "a": 8,
+      "b": 8,
+      "trend": "Up"
+    },
+    {
+      "mode": "Bicycle",
+      "from": "2016",
+      "to": "2026",
+      "a": 5,
+      "b": 12,
+      "trend": "Up"
+    },
+    {
+      "mode": "Works from home",
+      "from": "2016",
+      "to": "2026",
+      "a": 3,
+      "b": 20,
+      "trend": "Up"
+    }
+  ],
+  "scale": {
+    "x": {
+      "domain": [
+        "2016",
+        "2026"
+      ],
+      "range": [
+        0.18,
+        0.82
+      ]
+    },
+    "y": {
+      "domain": [
+        0,
+        62
+      ]
+    },
+    "color": {
+      "domain": [
+        "Up",
+        "Down"
+      ],
+      "range": [
+        "#0D9488",
+        "#F97362"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "position": "top",
+      "line": false,
+      "tick": false,
+      "labelFontSize": 14,
+      "labelFontWeight": "bold"
+    },
+    "y": false
+  },
+  "legend": false,
+  "children": [
+    {
+      "type": "link",
+      "encode": {
+        "x": [
+          "from",
+          "to"
+        ],
+        "y": [
+          "a",
+          "b"
+        ],
+        "color": "trend"
+      },
+      "style": {
+        "lineWidth": 3,
+        "strokeOpacity": 0.85
+      }
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "from",
+        "y": "a",
+        "color": "trend",
+        "shape": "point"
+      },
+      "style": {
+        "r": 5,
+        "lineWidth": 0
+      }
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "to",
+        "y": "b",
+        "color": "trend",
+        "shape": "point"
+      },
+      "style": {
+        "r": 5,
+        "lineWidth": 0
+      }
+    },
+    {
+      "type": "text",
+      "encode": {
+        "x": "from",
+        "y": "a",
+        "text": "{a.mode + '  ' + a.a + '%'}"
+      },
+      "style": {
+        "textAlign": "end",
+        "dx": -12,
+        "fontSize": 11,
+        "fill": "#64748B"
+      }
+    },
+    {
+      "type": "text",
+      "encode": {
+        "x": "to",
+        "y": "b",
+        "text": "{a.b + '%  ' + a.mode}"
+      },
+      "style": {
+        "textAlign": "start",
+        "dx": 12,
+        "fontSize": 11,
+        "fill": "#64748B",
+        "fontWeight": "bold"
+      }
+    }
+  ]
+}

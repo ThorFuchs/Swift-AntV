@@ -43,6 +43,15 @@ Add the product `AntV` to your target.
 - macOS 15 or iOS 18 (Swift-JSON's minimum). visionOS isn't supported yet: Swift-VectorKit's Rust
   bridge has no visionOS build.
 
+## Examples
+
+[Examples/Catalog](Examples/Catalog) holds 87 original chart specifications:
+a simple, an advanced and a showcase example for each of 29 mark and chart
+families, from bars, lines and pies to violins, vector fields, sankeys, chords,
+force graphs, gauges, facets and dashboards. They show G2's themes, the
+expression syntax and how to keep a chart readable in the dark theme, and the
+tests render all of them.
+
 ## How it works
 
 G2 and G expect a browser. A small bundled script gives them the parts they

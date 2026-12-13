@@ -18,3 +18,7 @@
 - Themes (`light`, `dark`, `classic`, `classicDark`, `academy`), size options,
   caching, an `ArtworkStore`, batches and a SwiftUI view follow the engine
   package contract.
+- An example catalogue in `Examples/Catalog`: 87 original charts, one simple,
+  advanced and showcase example for each of 29 mark and chart families, with a
+  `catalog.json` manifest that Swift-Diagram-Gallery copies. The Swift tests
+  and the Node engine test render every example in the light and dark themes.

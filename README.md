@@ -65,6 +65,10 @@ and heatmap marks (they need a real canvas), images and HTML marks, fetched
 data, and options that need a JavaScript function. G6, Infographic and GPT-Vis
 are candidates for later versions.
 
+Bugs in the bundled G2, its components and its expression language, with
+reproductions and the package's workarounds, are listed in
+[Documentation/KNOWN-UPSTREAM-ISSUES.md](Documentation/KNOWN-UPSTREAM-ISSUES.md).
+
 ## License
 
 Swift-AntV is licensed under [Apache-2.0](LICENSE). It bundles G2, G and their

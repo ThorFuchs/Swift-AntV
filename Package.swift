@@ -4,8 +4,8 @@ import PackageDescription
 
 let package = Package(
     name: "Swift-AntV",
-    // Swift-VectorKit's Rust bridge supports macOS and iOS.
-    platforms: [.macOS(.v14), .iOS(.v17)],
+    // Swift-JSON needs macOS 15 and iOS 18; Swift-VectorKit's Rust bridge supports macOS and iOS.
+    platforms: [.macOS(.v15), .iOS(.v18)],
     products: [
         .library(name: "AntV", targets: ["AntV"]),
     ],

@@ -21,7 +21,7 @@ G2View(#"""
 """#)
 ```
 
-The package supports macOS 14 and iOS 17 or later, and requires Swift 6.4
+The package supports macOS 15 and iOS 18 or later, and requires Swift 6.4
 tools. It isn't affiliated with Ant Group or the AntV project.
 
 ## Topics

@@ -124,7 +124,7 @@ struct InspectionTests {
 
     @Test("Drawings with internal references are accepted")
     func accepted() throws {
-        let svg = #"<svg xmlns="http://www.w3.org/2000/svg" width="20" height="10"><defs><clipPath id="c"><rect/></clipPath></defs><g clip-path="url(#c)"><use href="#c"/><text>Hi</text></g></svg>"#
+        let svg = ##"<svg xmlns="http://www.w3.org/2000/svg" width="20" height="10"><defs><clipPath id="c"><rect/></clipPath></defs><g clip-path="url(#c)"><use href="#c"/><text>Hi</text></g></svg>"##
         #expect(try SVGInspection.inspect(svg).get() == CGSize(width: 20, height: 10))
     }
 

@@ -40,7 +40,7 @@ Add the product `AntV` to your target.
 ## Requirements
 
 - Swift 6.4 tools and Xcode 27.2 or newer.
-- macOS 14 or iOS 17. visionOS isn't supported yet: Swift-VectorKit's Rust
+- macOS 15 or iOS 18 (Swift-JSON's minimum). visionOS isn't supported yet: Swift-VectorKit's Rust
   bridge has no visionOS build.
 
 ## How it works

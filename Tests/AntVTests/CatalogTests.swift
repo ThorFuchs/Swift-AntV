@@ -80,6 +80,8 @@ import Testing
             let artwork = try await renderer.render(source, options: options)
             #expect(artwork.pdf.starts(with: Array("%PDF".utf8)), "\(example.file)")
             #expect(artwork.svg.hasPrefix("<svg") && artwork.svg.contains("<path"), "\(example.file)")
+            let ids = artwork.svg.matches(of: /\sid="([^"]*)"/).map { String($0.output.1) }
+            #expect(Set(ids).count == ids.count, "\(example.file) has unique IDs")
             #expect(abs(artwork.size.width - size[0]) < 1 && abs(artwork.size.height - size[1]) < 1, "\(example.file)")
         }
     }

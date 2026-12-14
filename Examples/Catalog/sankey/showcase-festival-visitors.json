@@ -1,0 +1,115 @@
+{
+  "type": "sankey",
+  "title": {
+    "title": "An evening at the Riverside Folk Festival",
+    "subtitle": "Visitors tracked by wristband from gate to first stage to where they ate, Saturday"
+  },
+  "data": {
+    "value": {
+      "links": [
+        {
+          "source": "North gate",
+          "target": "Main stage",
+          "value": 1800
+        },
+        {
+          "source": "North gate",
+          "target": "Tent stage",
+          "value": 900
+        },
+        {
+          "source": "River gate",
+          "target": "Main stage",
+          "value": 1200
+        },
+        {
+          "source": "River gate",
+          "target": "Acoustic barn",
+          "value": 1100
+        },
+        {
+          "source": "Camp gate",
+          "target": "Tent stage",
+          "value": 700
+        },
+        {
+          "source": "Camp gate",
+          "target": "Acoustic barn",
+          "value": 500
+        },
+        {
+          "source": "Main stage",
+          "target": "Street food",
+          "value": 1700
+        },
+        {
+          "source": "Main stage",
+          "target": "Picnic lawn",
+          "value": 900
+        },
+        {
+          "source": "Main stage",
+          "target": "Went home",
+          "value": 400
+        },
+        {
+          "source": "Tent stage",
+          "target": "Street food",
+          "value": 800
+        },
+        {
+          "source": "Tent stage",
+          "target": "Beer garden",
+          "value": 800
+        },
+        {
+          "source": "Acoustic barn",
+          "target": "Picnic lawn",
+          "value": 700
+        },
+        {
+          "source": "Acoustic barn",
+          "target": "Beer garden",
+          "value": 600
+        },
+        {
+          "source": "Acoustic barn",
+          "target": "Went home",
+          "value": 300
+        }
+      ]
+    }
+  },
+  "layout": {
+    "nodeAlign": "justify",
+    "nodeWidth": 0.02,
+    "nodePadding": 0.05
+  },
+  "encode": {
+    "linkColor": "{a.source.key}"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0EA5E9",
+        "#0D9488",
+        "#F97362",
+        "#8B5CF6",
+        "#F59E0B",
+        "#E11D48",
+        "#64748B",
+        "#14B8A6",
+        "#A78BFA"
+      ]
+    }
+  },
+  "style": {
+    "labelSpacing": 8,
+    "labelFontSize": 12,
+    "labelFontWeight": "bold",
+    "nodeLineWidth": 0,
+    "nodeRadius": 3,
+    "linkFillOpacity": 0.28
+  }
+}

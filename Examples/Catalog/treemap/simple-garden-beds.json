@@ -1,0 +1,41 @@
+{
+  "type": "treemap",
+  "title": "Garden beds by area (m²)",
+  "data": {
+    "value": {
+      "name": "Garden",
+      "children": [
+        {
+          "name": "Vegetables",
+          "value": 24
+        },
+        {
+          "name": "Flowers",
+          "value": 12
+        },
+        {
+          "name": "Herbs",
+          "value": 6
+        },
+        {
+          "name": "Berries",
+          "value": 9
+        },
+        {
+          "name": "Lawn",
+          "value": 30
+        },
+        {
+          "name": "Pond",
+          "value": 5
+        }
+      ]
+    }
+  },
+  "encode": {
+    "value": "value"
+  },
+  "style": {
+    "labelText": "{a.data.name}"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "type": "forceGraph",
+  "title": {
+    "title": "Inside the Lattice toolkit",
+    "subtitle": "Node size shows weekly downloads; core indigo, interface teal, network sky, tooling coral"
+  },
+  "data": {
+    "value": {
+      "nodes": [
+        {
+          "id": "core",
+          "layer": "Core",
+          "downloads": 90
+        },
+        {
+          "id": "events",
+          "layer": "Core",
+          "downloads": 55
+        },
+        {
+          "id": "store",
+          "layer": "Core",
+          "downloads": 60
+        },
+        {
+          "id": "schema",
+          "layer": "Core",
+          "downloads": 40
+        },
+        {
+          "id": "ui",
+          "layer": "Interface",
+          "downloads": 70
+        },
+        {
+          "id": "icons",
+          "layer": "Interface",
+          "downloads": 30
+        },
+        {
+          "id": "forms",
+          "layer": "Interface",
+          "downloads": 45
+        },
+        {
+          "id": "charts",
+          "layer": "Interface",
+          "downloads": 35
+        },
+        {
+          "id": "themes",
+          "layer": "Interface",
+          "downloads": 25
+        },
+        {
+          "id": "http",
+          "layer": "Network",
+          "downloads": 50
+        },
+        {
+          "id": "sync",
+          "layer": "Network",
+          "downloads": 30
+        },
+        {
+          "id": "auth",
+          "layer": "Network",
+          "downloads": 35
+        },
+        {
+          "id": "cli",
+          "layer": "Tooling",
+          "downloads": 40
+        },
+        {
+          "id": "test-kit",
+          "layer": "Tooling",
+          "downloads": 30
+        },
+        {
+          "id": "lint",
+          "layer": "Tooling",
+          "downloads": 20
+        },
+        {
+          "id": "docs",
+          "layer": "Tooling",
+          "downloads": 15
+        }
+      ],
+      "links": [
+        {
+          "source": "events",
+          "target": "core"
+        },
+        {
+          "source": "store",
+          "target": "core"
+        },
+        {
+          "source": "store",
+          "target": "events"
+        },
+        {
+          "source": "schema",
+          "target": "core"
+        },
+        {
+          "source": "ui",
+          "target": "core"
+        },
+        {
+          "source": "ui",
+          "target": "events"
+        },
+        {
+          "source": "icons",
+          "target": "ui"
+        },
+        {
+          "source": "forms",
+          "target": "ui"
+        },
+        {
+          "source": "forms",
+          "target": "schema"
+        },
+        {
+          "source": "charts",
+          "target": "ui"
+        },
+        {
+          "source": "themes",
+          "target": "ui"
+        },
+        {
+          "source": "http",
+          "target": "core"
+        },
+        {
+          "source": "sync",
+          "target": "http"
+        },
+        {
+          "source": "sync",
+          "target": "store"
+        },
+        {
+          "source": "auth",
+          "target": "http"
+        },
+        {
+          "source": "cli",
+          "target": "core"
+        },
+        {
+          "source": "cli",
+          "target": "schema"
+        },
+        {
+          "source": "test-kit",
+          "target": "core"
+        },
+        {
+          "source": "lint",
+          "target": "cli"
+        },
+        {
+          "source": "docs",
+          "target": "cli"
+        },
+        {
+          "source": "docs",
+          "target": "themes"
+        }
+      ]
+    }
+  },
+  "encode": {
+    "nodeColor": "layer",
+    "nodeSize": "downloads"
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        "Core",
+        "Interface",
+        "Network",
+        "Tooling"
+      ],
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#0EA5E9",
+        "#F97362"
+      ]
+    },
+    "size": {
+      "range": [
+        10,
+        34
+      ]
+    }
+  },
+  "insetTop": 40,
+  "insetBottom": 30,
+  "insetLeft": 30,
+  "insetRight": 30,
+  "style": {
+    "linkStroke": "#64748B",
+    "linkStrokeOpacity": 0.45,
+    "linkLineWidth": 1.5,
+    "nodeLineWidth": 0,
+    "nodeFillOpacity": 0.92
+  },
+  "nodeLabels": [
+    {
+      "text": "id",
+      "fontSize": 11,
+      "fontWeight": "bold",
+      "fill": "#64748B",
+      "dy": -22,
+      "textAlign": "center"
+    }
+  ]
+}

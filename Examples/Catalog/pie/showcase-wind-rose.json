@@ -1,0 +1,182 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Wind at the sailing club, July",
+    "subtitle": "Hours of wind from each direction, by speed band"
+  },
+  "data": [
+    {
+      "direction": "N",
+      "band": "Light (< 10 kn)",
+      "hours": 22
+    },
+    {
+      "direction": "N",
+      "band": "Moderate (10-20 kn)",
+      "hours": 16
+    },
+    {
+      "direction": "N",
+      "band": "Strong (> 20 kn)",
+      "hours": 4
+    },
+    {
+      "direction": "NE",
+      "band": "Light (< 10 kn)",
+      "hours": 14
+    },
+    {
+      "direction": "NE",
+      "band": "Moderate (10-20 kn)",
+      "hours": 8
+    },
+    {
+      "direction": "NE",
+      "band": "Strong (> 20 kn)",
+      "hours": 1
+    },
+    {
+      "direction": "E",
+      "band": "Light (< 10 kn)",
+      "hours": 10
+    },
+    {
+      "direction": "E",
+      "band": "Moderate (10-20 kn)",
+      "hours": 5
+    },
+    {
+      "direction": "E",
+      "band": "Strong (> 20 kn)",
+      "hours": 1
+    },
+    {
+      "direction": "SE",
+      "band": "Light (< 10 kn)",
+      "hours": 12
+    },
+    {
+      "direction": "SE",
+      "band": "Moderate (10-20 kn)",
+      "hours": 7
+    },
+    {
+      "direction": "SE",
+      "band": "Strong (> 20 kn)",
+      "hours": 2
+    },
+    {
+      "direction": "S",
+      "band": "Light (< 10 kn)",
+      "hours": 18
+    },
+    {
+      "direction": "S",
+      "band": "Moderate (10-20 kn)",
+      "hours": 14
+    },
+    {
+      "direction": "S",
+      "band": "Strong (> 20 kn)",
+      "hours": 5
+    },
+    {
+      "direction": "SW",
+      "band": "Light (< 10 kn)",
+      "hours": 30
+    },
+    {
+      "direction": "SW",
+      "band": "Moderate (10-20 kn)",
+      "hours": 38
+    },
+    {
+      "direction": "SW",
+      "band": "Strong (> 20 kn)",
+      "hours": 17
+    },
+    {
+      "direction": "W",
+      "band": "Light (< 10 kn)",
+      "hours": 34
+    },
+    {
+      "direction": "W",
+      "band": "Moderate (10-20 kn)",
+      "hours": 42
+    },
+    {
+      "direction": "W",
+      "band": "Strong (> 20 kn)",
+      "hours": 22
+    },
+    {
+      "direction": "NW",
+      "band": "Light (< 10 kn)",
+      "hours": 26
+    },
+    {
+      "direction": "NW",
+      "band": "Moderate (10-20 kn)",
+      "hours": 21
+    },
+    {
+      "direction": "NW",
+      "band": "Strong (> 20 kn)",
+      "hours": 8
+    }
+  ],
+  "encode": {
+    "x": "direction",
+    "y": "hours",
+    "color": "band"
+  },
+  "transform": [
+    {
+      "type": "stackY"
+    }
+  ],
+  "coordinate": {
+    "type": "polar",
+    "innerRadius": 0.12,
+    "startAngle": -1.963495,
+    "endAngle": 4.31969
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#0EA5E9",
+        "#4F46E5",
+        "#E11D48"
+      ]
+    },
+    "x": {
+      "padding": 0.06
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "grid": true,
+      "gridLineDash": [
+        2,
+        3
+      ]
+    },
+    "y": {
+      "title": false,
+      "labelFontSize": 9,
+      "tickCount": 4
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "right",
+      "title": false
+    }
+  },
+  "style": {
+    "lineWidth": 0,
+    "radius": 3
+  }
+}

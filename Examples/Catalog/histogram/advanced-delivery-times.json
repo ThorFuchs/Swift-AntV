@@ -1,0 +1,1646 @@
+{
+  "type": "rect",
+  "title": {
+    "title": "Delivery times by fleet",
+    "subtitle": "Minutes from order to door, 400 orders"
+  },
+  "data": [
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 15
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 33
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 31
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 28
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 31
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 32
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 28
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 45
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 14
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 28
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 14
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 31
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 17
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 32
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 34
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 34
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 33
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 34
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 32
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 12
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 34
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 15
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 18
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 34
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 40
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 18
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 11
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 9
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 8
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 28
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 32
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 17
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 13
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 36
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 17
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 32
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 28
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 34
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 31
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 36
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 18
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 22
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 18
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 12
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 14
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 33
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 31
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 16
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 20
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 24
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 35
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 18
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 15
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 26
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 17
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 33
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 32
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 34
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 17
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 17
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 18
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 38
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 29
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 31
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 25
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 30
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 23
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 21
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 19
+    },
+    {
+      "fleet": "Cargo bike",
+      "minutes": 27
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 45
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 42
+    },
+    {
+      "fleet": "Van",
+      "minutes": 51
+    },
+    {
+      "fleet": "Van",
+      "minutes": 39
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 27
+    },
+    {
+      "fleet": "Van",
+      "minutes": 46
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 30
+    },
+    {
+      "fleet": "Van",
+      "minutes": 48
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 50
+    },
+    {
+      "fleet": "Van",
+      "minutes": 25
+    },
+    {
+      "fleet": "Van",
+      "minutes": 49
+    },
+    {
+      "fleet": "Van",
+      "minutes": 43
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 49
+    },
+    {
+      "fleet": "Van",
+      "minutes": 23
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 24
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 20
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 57
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 19
+    },
+    {
+      "fleet": "Van",
+      "minutes": 34
+    },
+    {
+      "fleet": "Van",
+      "minutes": 26
+    },
+    {
+      "fleet": "Van",
+      "minutes": 22
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 27
+    },
+    {
+      "fleet": "Van",
+      "minutes": 20
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 31
+    },
+    {
+      "fleet": "Van",
+      "minutes": 54
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 24
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 18
+    },
+    {
+      "fleet": "Van",
+      "minutes": 42
+    },
+    {
+      "fleet": "Van",
+      "minutes": 20
+    },
+    {
+      "fleet": "Van",
+      "minutes": 23
+    },
+    {
+      "fleet": "Van",
+      "minutes": 26
+    },
+    {
+      "fleet": "Van",
+      "minutes": 59
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 50
+    },
+    {
+      "fleet": "Van",
+      "minutes": 16
+    },
+    {
+      "fleet": "Van",
+      "minutes": 46
+    },
+    {
+      "fleet": "Van",
+      "minutes": 45
+    },
+    {
+      "fleet": "Van",
+      "minutes": 40
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 42
+    },
+    {
+      "fleet": "Van",
+      "minutes": 26
+    },
+    {
+      "fleet": "Van",
+      "minutes": 22
+    },
+    {
+      "fleet": "Van",
+      "minutes": 34
+    },
+    {
+      "fleet": "Van",
+      "minutes": 40
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 25
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 23
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 22
+    },
+    {
+      "fleet": "Van",
+      "minutes": 18
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 31
+    },
+    {
+      "fleet": "Van",
+      "minutes": 43
+    },
+    {
+      "fleet": "Van",
+      "minutes": 30
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 40
+    },
+    {
+      "fleet": "Van",
+      "minutes": 39
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 12
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 40
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 42
+    },
+    {
+      "fleet": "Van",
+      "minutes": 45
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 34
+    },
+    {
+      "fleet": "Van",
+      "minutes": 48
+    },
+    {
+      "fleet": "Van",
+      "minutes": 46
+    },
+    {
+      "fleet": "Van",
+      "minutes": 37
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 25
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 24
+    },
+    {
+      "fleet": "Van",
+      "minutes": 41
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 26
+    },
+    {
+      "fleet": "Van",
+      "minutes": 37
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 53
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 37
+    },
+    {
+      "fleet": "Van",
+      "minutes": 24
+    },
+    {
+      "fleet": "Van",
+      "minutes": 20
+    },
+    {
+      "fleet": "Van",
+      "minutes": 41
+    },
+    {
+      "fleet": "Van",
+      "minutes": 31
+    },
+    {
+      "fleet": "Van",
+      "minutes": 37
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 41
+    },
+    {
+      "fleet": "Van",
+      "minutes": 11
+    },
+    {
+      "fleet": "Van",
+      "minutes": 41
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 41
+    },
+    {
+      "fleet": "Van",
+      "minutes": 48
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 51
+    },
+    {
+      "fleet": "Van",
+      "minutes": 34
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 8
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 30
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 40
+    },
+    {
+      "fleet": "Van",
+      "minutes": 46
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 54
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 49
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 53
+    },
+    {
+      "fleet": "Van",
+      "minutes": 34
+    },
+    {
+      "fleet": "Van",
+      "minutes": 40
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 30
+    },
+    {
+      "fleet": "Van",
+      "minutes": 61
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 37
+    },
+    {
+      "fleet": "Van",
+      "minutes": 47
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 31
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 39
+    },
+    {
+      "fleet": "Van",
+      "minutes": 15
+    },
+    {
+      "fleet": "Van",
+      "minutes": 45
+    },
+    {
+      "fleet": "Van",
+      "minutes": 31
+    },
+    {
+      "fleet": "Van",
+      "minutes": 24
+    },
+    {
+      "fleet": "Van",
+      "minutes": 45
+    },
+    {
+      "fleet": "Van",
+      "minutes": 44
+    },
+    {
+      "fleet": "Van",
+      "minutes": 53
+    },
+    {
+      "fleet": "Van",
+      "minutes": 43
+    },
+    {
+      "fleet": "Van",
+      "minutes": 25
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 21
+    },
+    {
+      "fleet": "Van",
+      "minutes": 28
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 37
+    },
+    {
+      "fleet": "Van",
+      "minutes": 39
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 35
+    },
+    {
+      "fleet": "Van",
+      "minutes": 55
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 41
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 36
+    },
+    {
+      "fleet": "Van",
+      "minutes": 32
+    },
+    {
+      "fleet": "Van",
+      "minutes": 29
+    },
+    {
+      "fleet": "Van",
+      "minutes": 23
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 52
+    },
+    {
+      "fleet": "Van",
+      "minutes": 33
+    },
+    {
+      "fleet": "Van",
+      "minutes": 42
+    },
+    {
+      "fleet": "Van",
+      "minutes": 38
+    },
+    {
+      "fleet": "Van",
+      "minutes": 40
+    },
+    {
+      "fleet": "Van",
+      "minutes": 27
+    },
+    {
+      "fleet": "Van",
+      "minutes": 46
+    },
+    {
+      "fleet": "Van",
+      "minutes": 27
+    },
+    {
+      "fleet": "Van",
+      "minutes": 37
+    },
+    {
+      "fleet": "Van",
+      "minutes": 54
+    },
+    {
+      "fleet": "Van",
+      "minutes": 65
+    },
+    {
+      "fleet": "Van",
+      "minutes": 47
+    }
+  ],
+  "encode": {
+    "x": "minutes",
+    "color": "fleet"
+  },
+  "transform": [
+    {
+      "type": "binX",
+      "y": "count",
+      "thresholds": 24
+    }
+  ],
+  "scale": {
+    "color": {
+      "range": [
+        "#0D9488",
+        "#F97362"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Minutes"
+    },
+    "y": {
+      "title": "Orders"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "style": {
+    "fillOpacity": 0.6,
+    "inset": 0.5
+  }
+}

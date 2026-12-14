@@ -1,0 +1,655 @@
+{
+  "type": "boxplot",
+  "title": "Waiting time at the town hall (minutes)",
+  "data": [
+    {
+      "desk": "Passports",
+      "minutes": 23
+    },
+    {
+      "desk": "Passports",
+      "minutes": 16
+    },
+    {
+      "desk": "Passports",
+      "minutes": 20
+    },
+    {
+      "desk": "Passports",
+      "minutes": 14
+    },
+    {
+      "desk": "Passports",
+      "minutes": 11
+    },
+    {
+      "desk": "Passports",
+      "minutes": 18
+    },
+    {
+      "desk": "Passports",
+      "minutes": 16
+    },
+    {
+      "desk": "Passports",
+      "minutes": 20
+    },
+    {
+      "desk": "Passports",
+      "minutes": 10
+    },
+    {
+      "desk": "Passports",
+      "minutes": 19
+    },
+    {
+      "desk": "Passports",
+      "minutes": 16
+    },
+    {
+      "desk": "Passports",
+      "minutes": 13
+    },
+    {
+      "desk": "Passports",
+      "minutes": 24
+    },
+    {
+      "desk": "Passports",
+      "minutes": 14
+    },
+    {
+      "desk": "Passports",
+      "minutes": 44
+    },
+    {
+      "desk": "Passports",
+      "minutes": 24
+    },
+    {
+      "desk": "Passports",
+      "minutes": 30
+    },
+    {
+      "desk": "Passports",
+      "minutes": 7
+    },
+    {
+      "desk": "Passports",
+      "minutes": 21
+    },
+    {
+      "desk": "Passports",
+      "minutes": 24
+    },
+    {
+      "desk": "Passports",
+      "minutes": 9
+    },
+    {
+      "desk": "Passports",
+      "minutes": 27
+    },
+    {
+      "desk": "Passports",
+      "minutes": 22
+    },
+    {
+      "desk": "Passports",
+      "minutes": 10
+    },
+    {
+      "desk": "Passports",
+      "minutes": 21
+    },
+    {
+      "desk": "Passports",
+      "minutes": 7
+    },
+    {
+      "desk": "Passports",
+      "minutes": 11
+    },
+    {
+      "desk": "Passports",
+      "minutes": 22
+    },
+    {
+      "desk": "Passports",
+      "minutes": 11
+    },
+    {
+      "desk": "Passports",
+      "minutes": 21
+    },
+    {
+      "desk": "Passports",
+      "minutes": 6
+    },
+    {
+      "desk": "Passports",
+      "minutes": 9
+    },
+    {
+      "desk": "Passports",
+      "minutes": 20
+    },
+    {
+      "desk": "Passports",
+      "minutes": 24
+    },
+    {
+      "desk": "Passports",
+      "minutes": 10
+    },
+    {
+      "desk": "Passports",
+      "minutes": 21
+    },
+    {
+      "desk": "Passports",
+      "minutes": 12
+    },
+    {
+      "desk": "Passports",
+      "minutes": 24
+    },
+    {
+      "desk": "Passports",
+      "minutes": 14
+    },
+    {
+      "desk": "Passports",
+      "minutes": 27
+    },
+    {
+      "desk": "Licences",
+      "minutes": 29
+    },
+    {
+      "desk": "Licences",
+      "minutes": 14
+    },
+    {
+      "desk": "Licences",
+      "minutes": 21
+    },
+    {
+      "desk": "Licences",
+      "minutes": 25
+    },
+    {
+      "desk": "Licences",
+      "minutes": 31
+    },
+    {
+      "desk": "Licences",
+      "minutes": 61
+    },
+    {
+      "desk": "Licences",
+      "minutes": 26
+    },
+    {
+      "desk": "Licences",
+      "minutes": 31
+    },
+    {
+      "desk": "Licences",
+      "minutes": 21
+    },
+    {
+      "desk": "Licences",
+      "minutes": 40
+    },
+    {
+      "desk": "Licences",
+      "minutes": 19
+    },
+    {
+      "desk": "Licences",
+      "minutes": 20
+    },
+    {
+      "desk": "Licences",
+      "minutes": 33
+    },
+    {
+      "desk": "Licences",
+      "minutes": 16
+    },
+    {
+      "desk": "Licences",
+      "minutes": 26
+    },
+    {
+      "desk": "Licences",
+      "minutes": 30
+    },
+    {
+      "desk": "Licences",
+      "minutes": 34
+    },
+    {
+      "desk": "Licences",
+      "minutes": 31
+    },
+    {
+      "desk": "Licences",
+      "minutes": 22
+    },
+    {
+      "desk": "Licences",
+      "minutes": 22
+    },
+    {
+      "desk": "Licences",
+      "minutes": 34
+    },
+    {
+      "desk": "Licences",
+      "minutes": 21
+    },
+    {
+      "desk": "Licences",
+      "minutes": 25
+    },
+    {
+      "desk": "Licences",
+      "minutes": 26
+    },
+    {
+      "desk": "Licences",
+      "minutes": 27
+    },
+    {
+      "desk": "Licences",
+      "minutes": 19
+    },
+    {
+      "desk": "Licences",
+      "minutes": 29
+    },
+    {
+      "desk": "Licences",
+      "minutes": 28
+    },
+    {
+      "desk": "Licences",
+      "minutes": 25
+    },
+    {
+      "desk": "Licences",
+      "minutes": 18
+    },
+    {
+      "desk": "Licences",
+      "minutes": 10
+    },
+    {
+      "desk": "Licences",
+      "minutes": 29
+    },
+    {
+      "desk": "Licences",
+      "minutes": 9
+    },
+    {
+      "desk": "Licences",
+      "minutes": 30
+    },
+    {
+      "desk": "Licences",
+      "minutes": 22
+    },
+    {
+      "desk": "Licences",
+      "minutes": 13
+    },
+    {
+      "desk": "Licences",
+      "minutes": 18
+    },
+    {
+      "desk": "Licences",
+      "minutes": 62
+    },
+    {
+      "desk": "Licences",
+      "minutes": 52
+    },
+    {
+      "desk": "Licences",
+      "minutes": 31
+    },
+    {
+      "desk": "Permits",
+      "minutes": 17
+    },
+    {
+      "desk": "Permits",
+      "minutes": 15
+    },
+    {
+      "desk": "Permits",
+      "minutes": 11
+    },
+    {
+      "desk": "Permits",
+      "minutes": 43
+    },
+    {
+      "desk": "Permits",
+      "minutes": 11
+    },
+    {
+      "desk": "Permits",
+      "minutes": 14
+    },
+    {
+      "desk": "Permits",
+      "minutes": 14
+    },
+    {
+      "desk": "Permits",
+      "minutes": 10
+    },
+    {
+      "desk": "Permits",
+      "minutes": 9
+    },
+    {
+      "desk": "Permits",
+      "minutes": 22
+    },
+    {
+      "desk": "Permits",
+      "minutes": 12
+    },
+    {
+      "desk": "Permits",
+      "minutes": 10
+    },
+    {
+      "desk": "Permits",
+      "minutes": 20
+    },
+    {
+      "desk": "Permits",
+      "minutes": 12
+    },
+    {
+      "desk": "Permits",
+      "minutes": 18
+    },
+    {
+      "desk": "Permits",
+      "minutes": 16
+    },
+    {
+      "desk": "Permits",
+      "minutes": 16
+    },
+    {
+      "desk": "Permits",
+      "minutes": 5
+    },
+    {
+      "desk": "Permits",
+      "minutes": 7
+    },
+    {
+      "desk": "Permits",
+      "minutes": 12
+    },
+    {
+      "desk": "Permits",
+      "minutes": 13
+    },
+    {
+      "desk": "Permits",
+      "minutes": 8
+    },
+    {
+      "desk": "Permits",
+      "minutes": 15
+    },
+    {
+      "desk": "Permits",
+      "minutes": 13
+    },
+    {
+      "desk": "Permits",
+      "minutes": 13
+    },
+    {
+      "desk": "Permits",
+      "minutes": 10
+    },
+    {
+      "desk": "Permits",
+      "minutes": 9
+    },
+    {
+      "desk": "Permits",
+      "minutes": 11
+    },
+    {
+      "desk": "Permits",
+      "minutes": 14
+    },
+    {
+      "desk": "Permits",
+      "minutes": 9
+    },
+    {
+      "desk": "Permits",
+      "minutes": 11
+    },
+    {
+      "desk": "Permits",
+      "minutes": 12
+    },
+    {
+      "desk": "Permits",
+      "minutes": 9
+    },
+    {
+      "desk": "Permits",
+      "minutes": 14
+    },
+    {
+      "desk": "Permits",
+      "minutes": 12
+    },
+    {
+      "desk": "Permits",
+      "minutes": 17
+    },
+    {
+      "desk": "Permits",
+      "minutes": 7
+    },
+    {
+      "desk": "Permits",
+      "minutes": 7
+    },
+    {
+      "desk": "Permits",
+      "minutes": 11
+    },
+    {
+      "desk": "Permits",
+      "minutes": 14
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 21
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 17
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 9
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 27
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 17
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 25
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 35
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 22
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 23
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 12
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 21
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 9
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 25
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 33
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 28
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 8
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 12
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 17
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 12
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 5
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 9
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 24
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 24
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 20
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 21
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 2
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 17
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 13
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 20
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 19
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 14
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 23
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 48
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 52
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 36
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 22
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 9
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 32
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 11
+    },
+    {
+      "desk": "Registrations",
+      "minutes": 29
+    }
+  ],
+  "encode": {
+    "x": "desk",
+    "y": "minutes"
+  },
+  "axis": {
+    "x": {
+      "title": false
+    }
+  }
+}

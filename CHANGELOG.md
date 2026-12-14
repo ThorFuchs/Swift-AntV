@@ -18,3 +18,22 @@
 - Themes (`light`, `dark`, `classic`, `classicDark`, `academy`), size options,
   caching, an `ArtworkStore`, batches and a SwiftUI view follow the engine
   package contract.
+- Errors G2 raises after its render promise resolves (a rejected promise
+  nobody handles, an exception in a timer or animation frame) fail the render
+  with `AntVError.parse` instead of returning a chart with a mark missing. The
+  SVG is taken after a short settling time on the virtual clock.
+- `Image` exists in the engine as a class that can't be created, so G's
+  `instanceof Image` checks on marker symbols work: the `connector` mark and
+  `shape: 'badge'` text render. Nothing can load an image.
+- The chart's theme reaches the children of `spaceFlex`, `spaceLayer`,
+  `repeatMatrix` and facets (a child's own theme wins), and the dark themes
+  give text marks and continuous-legend titles light text unless the chart
+  sets a colour.
+- IDs in the SVG are unique: repeats of an ID that G writes on several
+  elements are renumbered, and references point to the first.
+- [Documentation/KNOWN-UPSTREAM-ISSUES.md](Documentation/KNOWN-UPSTREAM-ISSUES.md)
+  lists G2 and @antv/expr bugs with reproductions and workarounds.
+- An example catalogue in `Examples/Catalog`: 90 original charts, one simple,
+  advanced and showcase example for each of 30 mark and chart families, with a
+  `catalog.json` manifest that Swift-Diagram-Gallery copies. The Swift tests
+  and the Node engine test render every example in the light and dark themes.

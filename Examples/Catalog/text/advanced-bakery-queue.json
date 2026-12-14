@@ -1,0 +1,178 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Queue at the village bakery",
+    "subtitle": "People waiting, sampled every 15 minutes on a Saturday"
+  },
+  "data": [
+    {
+      "time": "7:00",
+      "people": 2
+    },
+    {
+      "time": "7:15",
+      "people": 4
+    },
+    {
+      "time": "7:30",
+      "people": 9
+    },
+    {
+      "time": "7:45",
+      "people": 14
+    },
+    {
+      "time": "8:00",
+      "people": 11
+    },
+    {
+      "time": "8:15",
+      "people": 7
+    },
+    {
+      "time": "8:30",
+      "people": 6
+    },
+    {
+      "time": "8:45",
+      "people": 8
+    },
+    {
+      "time": "9:00",
+      "people": 12
+    },
+    {
+      "time": "9:15",
+      "people": 18
+    },
+    {
+      "time": "9:30",
+      "people": 21
+    },
+    {
+      "time": "9:45",
+      "people": 15
+    },
+    {
+      "time": "10:00",
+      "people": 9
+    },
+    {
+      "time": "10:15",
+      "people": 6
+    },
+    {
+      "time": "10:30",
+      "people": 4
+    },
+    {
+      "time": "10:45",
+      "people": 5
+    },
+    {
+      "time": "11:00",
+      "people": 3
+    },
+    {
+      "time": "11:15",
+      "people": 2
+    },
+    {
+      "time": "11:30",
+      "people": 1
+    }
+  ],
+  "axis": {
+    "x": {
+      "title": false,
+      "labelAutoHide": true
+    },
+    "y": {
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "encode": {
+        "x": "time",
+        "y": "people",
+        "shape": "smooth"
+      },
+      "style": {
+        "fill": "#F59E0B",
+        "fillOpacity": 0.15
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "time",
+        "y": "people",
+        "shape": "smooth"
+      },
+      "style": {
+        "stroke": "#F59E0B",
+        "lineWidth": 2
+      }
+    },
+    {
+      "type": "point",
+      "data": [
+        {
+          "time": "7:45",
+          "people": 14
+        },
+        {
+          "time": "9:30",
+          "people": 21
+        },
+        {
+          "time": "11:30",
+          "people": 1
+        }
+      ],
+      "encode": {
+        "x": "time",
+        "y": "people"
+      },
+      "style": {
+        "fill": "#F97362",
+        "r": 5,
+        "lineWidth": 0
+      }
+    },
+    {
+      "type": "text",
+      "data": [
+        {
+          "time": "7:45",
+          "people": 14,
+          "note": "Commuters before the 8:05 train"
+        },
+        {
+          "time": "9:30",
+          "people": 21,
+          "note": "Fresh croissants come out"
+        },
+        {
+          "time": "11:30",
+          "people": 1,
+          "note": "Sold out"
+        }
+      ],
+      "encode": {
+        "x": "time",
+        "y": "people",
+        "text": "note"
+      },
+      "style": {
+        "dy": -14,
+        "fontSize": 11,
+        "textAlign": "{a.note === 'Sold out' ? 'end' : 'center'}",
+        "fill": "#F97362",
+        "fontWeight": "bold"
+      }
+    }
+  ]
+}

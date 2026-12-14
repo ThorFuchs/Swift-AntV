@@ -17,7 +17,9 @@ Before the engine runs, these are rejected with their position:
   `file:`, `data:` with a media type, `url(…)`).
 - Marks that need a real canvas: `heatmap` (use `cell`) and `wordCloud`.
 
-The engine has no `fetch`, `XMLHttpRequest`, `Image` or `WebSocket`, and its
+The engine has no `fetch`, `XMLHttpRequest` or `WebSocket`. `Image` exists
+only as a name for G's `instanceof` checks on marker symbols: it can't be
+created, so it never holds a source or loads anything. The engine's
 SVG is checked to contain only drawing elements, without event handlers or
 references outside itself.
 

@@ -24,10 +24,13 @@ G2 specification (JSON)
   └─ JSContext (any thread, behind a lock)
        ├─ prelude.js: minimal DOM, offscreen canvas backed by CoreText, timers and
        │              animation frames run by the host, fixed clock, seeded Math.random,
-       │              no fetch/XMLHttpRequest/Image/WebSocket
+       │              no fetch/XMLHttpRequest/WebSocket, an Image that can't be created
+       │              (for instanceof checks), unhandled rejections and timer errors collected
        ├─ antv/antv.js: esbuild bundle of @antv/g2, @antv/g, @antv/g-svg (html2canvas stubbed)
-       └─ host.js: Chart on a G Canvas with the SVG renderer, animations off,
-                   serialization, CSS-to-SVG transforms, ID renumbering
+       └─ host.js: Chart on a G Canvas with the SVG renderer, animations off, theme
+                   passed to composite children and dark text defaults, a settling
+                   time after render() that fails on late errors, serialization,
+                   CSS-to-SVG transforms, ID renumbering with unique IDs
   └─ Swift: SVGInspection — drawing elements only, internal references only; fonts normalized
   └─ Swift-VectorKit: PDF and PNG with the same bundled font
 ```

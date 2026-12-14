@@ -1,0 +1,67 @@
+{
+  "type": "line",
+  "title": "Sourdough starter height (cm)",
+  "data": [
+    {
+      "hour": 0,
+      "height": 3
+    },
+    {
+      "hour": 1,
+      "height": 3.1
+    },
+    {
+      "hour": 2,
+      "height": 3.4
+    },
+    {
+      "hour": 3,
+      "height": 3.9
+    },
+    {
+      "hour": 4,
+      "height": 4.6
+    },
+    {
+      "hour": 5,
+      "height": 5.5
+    },
+    {
+      "hour": 6,
+      "height": 6.4
+    },
+    {
+      "hour": 7,
+      "height": 7.1
+    },
+    {
+      "hour": 8,
+      "height": 7.5
+    },
+    {
+      "hour": 9,
+      "height": 7.6
+    },
+    {
+      "hour": 10,
+      "height": 7.4
+    },
+    {
+      "hour": 11,
+      "height": 7
+    },
+    {
+      "hour": 12,
+      "height": 6.6
+    }
+  ],
+  "encode": {
+    "x": "hour",
+    "y": "height"
+  },
+  "axis": {
+    "x": {
+      "title": "Hours after feeding"
+    }
+  }
+}

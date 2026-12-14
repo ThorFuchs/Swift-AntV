@@ -1,0 +1,203 @@
+{
+  "type": "rect",
+  "title": "Finishing times in a 10 km fun run",
+  "data": [
+    {
+      "minutes": 72
+    },
+    {
+      "minutes": 67
+    },
+    {
+      "minutes": 43
+    },
+    {
+      "minutes": 63
+    },
+    {
+      "minutes": 51
+    },
+    {
+      "minutes": 63
+    },
+    {
+      "minutes": 44
+    },
+    {
+      "minutes": 70
+    },
+    {
+      "minutes": 55
+    },
+    {
+      "minutes": 55
+    },
+    {
+      "minutes": 63
+    },
+    {
+      "minutes": 69
+    },
+    {
+      "minutes": 51
+    },
+    {
+      "minutes": 61
+    },
+    {
+      "minutes": 56
+    },
+    {
+      "minutes": 54
+    },
+    {
+      "minutes": 72
+    },
+    {
+      "minutes": 57
+    },
+    {
+      "minutes": 44
+    },
+    {
+      "minutes": 61
+    },
+    {
+      "minutes": 48
+    },
+    {
+      "minutes": 56
+    },
+    {
+      "minutes": 64
+    },
+    {
+      "minutes": 49
+    },
+    {
+      "minutes": 48
+    },
+    {
+      "minutes": 68
+    },
+    {
+      "minutes": 49
+    },
+    {
+      "minutes": 54
+    },
+    {
+      "minutes": 68
+    },
+    {
+      "minutes": 54
+    },
+    {
+      "minutes": 71
+    },
+    {
+      "minutes": 72
+    },
+    {
+      "minutes": 55
+    },
+    {
+      "minutes": 48
+    },
+    {
+      "minutes": 55
+    },
+    {
+      "minutes": 48
+    },
+    {
+      "minutes": 49
+    },
+    {
+      "minutes": 65
+    },
+    {
+      "minutes": 44
+    },
+    {
+      "minutes": 60
+    },
+    {
+      "minutes": 55
+    },
+    {
+      "minutes": 56
+    },
+    {
+      "minutes": 47
+    },
+    {
+      "minutes": 84
+    },
+    {
+      "minutes": 36
+    },
+    {
+      "minutes": 76
+    },
+    {
+      "minutes": 51
+    },
+    {
+      "minutes": 70
+    },
+    {
+      "minutes": 51
+    },
+    {
+      "minutes": 55
+    },
+    {
+      "minutes": 58
+    },
+    {
+      "minutes": 76
+    },
+    {
+      "minutes": 73
+    },
+    {
+      "minutes": 65
+    },
+    {
+      "minutes": 57
+    },
+    {
+      "minutes": 57
+    },
+    {
+      "minutes": 30
+    },
+    {
+      "minutes": 64
+    },
+    {
+      "minutes": 55
+    },
+    {
+      "minutes": 64
+    }
+  ],
+  "encode": {
+    "x": "minutes"
+  },
+  "transform": [
+    {
+      "type": "binX",
+      "y": "count"
+    }
+  ],
+  "axis": {
+    "x": {
+      "title": "Minutes"
+    },
+    "y": {
+      "title": "Runners"
+    }
+  }
+}

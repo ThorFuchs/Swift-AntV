@@ -1,0 +1,62 @@
+{
+  "type": "line",
+  "title": "Review scores of one laptop",
+  "data": [
+    {
+      "aspect": "Battery",
+      "score": 8
+    },
+    {
+      "aspect": "Screen",
+      "score": 7
+    },
+    {
+      "aspect": "Keyboard",
+      "score": 9
+    },
+    {
+      "aspect": "Speed",
+      "score": 6
+    },
+    {
+      "aspect": "Weight",
+      "score": 8
+    },
+    {
+      "aspect": "Price",
+      "score": 5
+    }
+  ],
+  "encode": {
+    "x": "aspect",
+    "y": "score"
+  },
+  "coordinate": {
+    "type": "polar"
+  },
+  "scale": {
+    "x": {
+      "padding": 0.5,
+      "align": 0
+    },
+    "y": {
+      "domain": [
+        0,
+        10
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "grid": true
+    },
+    "y": {
+      "title": false,
+      "grid": true
+    }
+  },
+  "style": {
+    "closed": true
+  }
+}

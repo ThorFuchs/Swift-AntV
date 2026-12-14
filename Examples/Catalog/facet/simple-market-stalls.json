@@ -1,0 +1,80 @@
+{
+  "type": "facetRect",
+  "title": "Saturday sales by stall (€)",
+  "data": [
+    {
+      "market": "Harbour market",
+      "stall": "Bakery",
+      "sales": 99
+    },
+    {
+      "market": "Harbour market",
+      "stall": "Cheese",
+      "sales": 187
+    },
+    {
+      "market": "Harbour market",
+      "stall": "Flowers",
+      "sales": 156
+    },
+    {
+      "market": "Harbour market",
+      "stall": "Fruit",
+      "sales": 170
+    },
+    {
+      "market": "Hill market",
+      "stall": "Bakery",
+      "sales": 134
+    },
+    {
+      "market": "Hill market",
+      "stall": "Cheese",
+      "sales": 177
+    },
+    {
+      "market": "Hill market",
+      "stall": "Flowers",
+      "sales": 162
+    },
+    {
+      "market": "Hill market",
+      "stall": "Fruit",
+      "sales": 215
+    },
+    {
+      "market": "Station market",
+      "stall": "Bakery",
+      "sales": 112
+    },
+    {
+      "market": "Station market",
+      "stall": "Cheese",
+      "sales": 91
+    },
+    {
+      "market": "Station market",
+      "stall": "Flowers",
+      "sales": 134
+    },
+    {
+      "market": "Station market",
+      "stall": "Fruit",
+      "sales": 191
+    }
+  ],
+  "encode": {
+    "x": "market"
+  },
+  "paddingLeft": 50,
+  "paddingBottom": 40,
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "stall",
+        "y": "sales"
+      }
+    }
+  ]
+}

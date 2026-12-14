@@ -1,0 +1,64 @@
+{
+  "type": "view",
+  "title": "Minutes read per day",
+  "data": [
+    {
+      "day": "Mon",
+      "minutes": 25
+    },
+    {
+      "day": "Tue",
+      "minutes": 40
+    },
+    {
+      "day": "Wed",
+      "minutes": 15
+    },
+    {
+      "day": "Thu",
+      "minutes": 35
+    },
+    {
+      "day": "Fri",
+      "minutes": 20
+    },
+    {
+      "day": "Sat",
+      "minutes": 60
+    },
+    {
+      "day": "Sun",
+      "minutes": 52
+    }
+  ],
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "day",
+        "y": "minutes"
+      }
+    },
+    {
+      "type": "lineY",
+      "data": [
+        35.3
+      ],
+      "style": {
+        "stroke": "#F97362",
+        "lineWidth": 2,
+        "strokeOpacity": 1,
+        "zIndex": 1
+      },
+      "labels": [
+        {
+          "text": "Average 35",
+          "position": "right",
+          "textAlign": "end",
+          "dy": -8,
+          "fillOpacity": 1
+        }
+      ]
+    }
+  ]
+}

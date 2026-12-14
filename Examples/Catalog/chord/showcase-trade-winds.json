@@ -1,0 +1,108 @@
+{
+  "type": "chord",
+  "title": {
+    "title": "Cargo between the Seven Harbours",
+    "subtitle": "Containers shipped per month between island ports of an imaginary archipelago"
+  },
+  "data": {
+    "value": {
+      "links": [
+        {
+          "source": "Port Ember",
+          "target": "Saltreach",
+          "value": 320
+        },
+        {
+          "source": "Port Ember",
+          "target": "Kelpmouth",
+          "value": 140
+        },
+        {
+          "source": "Saltreach",
+          "target": "Gullhaven",
+          "value": 260
+        },
+        {
+          "source": "Saltreach",
+          "target": "Port Ember",
+          "value": 180
+        },
+        {
+          "source": "Kelpmouth",
+          "target": "Driftwood",
+          "value": 210
+        },
+        {
+          "source": "Kelpmouth",
+          "target": "Saltreach",
+          "value": 90
+        },
+        {
+          "source": "Gullhaven",
+          "target": "Lanternby",
+          "value": 240
+        },
+        {
+          "source": "Gullhaven",
+          "target": "Port Ember",
+          "value": 120
+        },
+        {
+          "source": "Driftwood",
+          "target": "Moonquay",
+          "value": 150
+        },
+        {
+          "source": "Driftwood",
+          "target": "Gullhaven",
+          "value": 70
+        },
+        {
+          "source": "Lanternby",
+          "target": "Moonquay",
+          "value": 190
+        },
+        {
+          "source": "Lanternby",
+          "target": "Kelpmouth",
+          "value": 110
+        },
+        {
+          "source": "Moonquay",
+          "target": "Port Ember",
+          "value": 230
+        },
+        {
+          "source": "Moonquay",
+          "target": "Saltreach",
+          "value": 60
+        }
+      ]
+    }
+  },
+  "layout": {
+    "nodeWidthRatio": 0.09,
+    "nodePaddingRatio": 0.05
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    }
+  },
+  "paddingLeft": 40,
+  "paddingRight": 40,
+  "style": {
+    "labelFontSize": 12,
+    "labelFontWeight": "bold",
+    "linkFillOpacity": 0.32,
+    "nodeFillOpacity": 0.95
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Structure of a help centre",
+    "subtitle": "Sections and their pages"
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "paddingRight": 70,
+  "children": [
+    {
+      "type": "tree",
+      "data": {
+        "value": {
+          "name": "Help",
+          "children": [
+            {
+              "name": "Getting started",
+              "children": [
+                {
+                  "name": "Install"
+                },
+                {
+                  "name": "Sign in"
+                },
+                {
+                  "name": "First project"
+                }
+              ]
+            },
+            {
+              "name": "Account",
+              "children": [
+                {
+                  "name": "Billing"
+                },
+                {
+                  "name": "Privacy"
+                }
+              ]
+            },
+            {
+              "name": "Projects",
+              "children": [
+                {
+                  "name": "Create"
+                },
+                {
+                  "name": "Share"
+                },
+                {
+                  "name": "Archive"
+                }
+              ]
+            },
+            {
+              "name": "Troubleshooting",
+              "children": [
+                {
+                  "name": "Sync errors"
+                },
+                {
+                  "name": "Working offline"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "encode": {
+        "nodeSize": 6
+      },
+      "style": {
+        "nodeFill": "#4F46E5",
+        "nodeStroke": "#4F46E5",
+        "linkStroke": "#64748B",
+        "linkStrokeOpacity": 0.6,
+        "linkLineWidth": 1.5
+      },
+      "nodeLabels": [
+        {
+          "text": "name",
+          "dx": 10,
+          "textAlign": "start",
+          "textBaseline": "middle",
+          "fontSize": 11
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "liquid",
+  "title": {
+    "title": "Beans left in the office grinder",
+    "subtitle": "Refill at 25%"
+  },
+  "data": 0.58,
+  "style": {
+    "shape": "pin",
+    "fill": "l(90) 0:#818CF8 1:#4F46E5",
+    "stroke": "#4F46E5",
+    "outlineBorder": 4,
+    "outlineDistance": 0,
+    "waveLength": 110,
+    "contentText": "58%",
+    "contentFill": "#ffffff",
+    "contentFontSize": 34,
+    "contentFontWeight": "bold"
+  }
+}

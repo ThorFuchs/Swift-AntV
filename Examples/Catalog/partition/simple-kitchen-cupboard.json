@@ -1,0 +1,75 @@
+{
+  "type": "partition",
+  "title": "Items in the kitchen cupboard",
+  "data": [
+    {
+      "name": "Cupboard",
+      "value": 21,
+      "children": [
+        {
+          "name": "Baking",
+          "value": 8,
+          "children": [
+            {
+              "name": "Flour",
+              "value": 4
+            },
+            {
+              "name": "Sugar",
+              "value": 3
+            },
+            {
+              "name": "Yeast",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Spices",
+          "value": 4,
+          "children": [
+            {
+              "name": "Cumin",
+              "value": 1
+            },
+            {
+              "name": "Paprika",
+              "value": 1
+            },
+            {
+              "name": "Pepper",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Tins",
+          "value": 9,
+          "children": [
+            {
+              "name": "Tomatoes",
+              "value": 5
+            },
+            {
+              "name": "Beans",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "encode": {
+    "value": "value",
+    "name": "name"
+  },
+  "axis": false,
+  "legend": false,
+  "labels": [
+    {
+      "text": "name",
+      "position": "inside",
+      "fontSize": 11
+    }
+  ]
+}

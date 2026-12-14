@@ -1,0 +1,151 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Median commute time",
+    "subtitle": "Minutes, door to door, five fictional cities"
+  },
+  "data": [
+    {
+      "city": "Avalon",
+      "mode": "Car",
+      "minutes": 24
+    },
+    {
+      "city": "Avalon",
+      "mode": "Bus",
+      "minutes": 38
+    },
+    {
+      "city": "Avalon",
+      "mode": "Train",
+      "minutes": 29
+    },
+    {
+      "city": "Avalon",
+      "mode": "Bike",
+      "minutes": 21
+    },
+    {
+      "city": "Brightwater",
+      "mode": "Car",
+      "minutes": 31
+    },
+    {
+      "city": "Brightwater",
+      "mode": "Bus",
+      "minutes": 42
+    },
+    {
+      "city": "Brightwater",
+      "mode": "Train",
+      "minutes": 27
+    },
+    {
+      "city": "Brightwater",
+      "mode": "Bike",
+      "minutes": 25
+    },
+    {
+      "city": "Coldharbour",
+      "mode": "Car",
+      "minutes": 19
+    },
+    {
+      "city": "Coldharbour",
+      "mode": "Bus",
+      "minutes": 29
+    },
+    {
+      "city": "Coldharbour",
+      "mode": "Bike",
+      "minutes": 17
+    },
+    {
+      "city": "Dunmore",
+      "mode": "Car",
+      "minutes": 27
+    },
+    {
+      "city": "Dunmore",
+      "mode": "Bus",
+      "minutes": 35
+    },
+    {
+      "city": "Dunmore",
+      "mode": "Train",
+      "minutes": 31
+    },
+    {
+      "city": "Dunmore",
+      "mode": "Bike",
+      "minutes": 23
+    },
+    {
+      "city": "Eastvale",
+      "mode": "Car",
+      "minutes": 22
+    },
+    {
+      "city": "Eastvale",
+      "mode": "Bus",
+      "minutes": 33
+    },
+    {
+      "city": "Eastvale",
+      "mode": "Train",
+      "minutes": 26
+    },
+    {
+      "city": "Eastvale",
+      "mode": "Bike",
+      "minutes": 19
+    }
+  ],
+  "encode": {
+    "x": "city",
+    "y": "minutes",
+    "color": "mode"
+  },
+  "transform": [
+    {
+      "type": "dodgeX",
+      "padding": 0.08
+    }
+  ],
+  "scale": {
+    "x": {
+      "padding": 0.22
+    },
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F59E0B",
+        "#F97362"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Minutes"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "labels": [
+    {
+      "text": "minutes",
+      "position": "top",
+      "textBaseline": "bottom",
+      "dy": -3,
+      "fontSize": 9
+    }
+  ]
+}

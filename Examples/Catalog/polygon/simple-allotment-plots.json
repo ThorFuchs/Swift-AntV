@@ -1,0 +1,56 @@
+{
+  "type": "polygon",
+  "title": "Allotment plots (metres)",
+  "data": [
+    {
+      "crop": "Potatoes",
+      "x": [
+        0,
+        6,
+        6,
+        0
+      ],
+      "y": [
+        0,
+        0,
+        4,
+        4
+      ]
+    },
+    {
+      "crop": "Beans",
+      "x": [
+        6,
+        10,
+        10,
+        6
+      ],
+      "y": [
+        0,
+        0,
+        6,
+        4
+      ]
+    },
+    {
+      "crop": "Herbs",
+      "x": [
+        0,
+        6,
+        10,
+        0
+      ],
+      "y": [
+        4,
+        4,
+        6,
+        7
+      ]
+    }
+  ],
+  "encode": {
+    "x": "x",
+    "y": "y",
+    "color": "crop"
+  }
+}

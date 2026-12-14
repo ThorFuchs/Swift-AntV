@@ -1,0 +1,20 @@
+{
+  "type": "liquid",
+  "title": {
+    "title": "Library roof fundraiser",
+    "subtitle": "€18,600 of €24,000 raised"
+  },
+  "data": 0.775,
+  "style": {
+    "shape": "rect",
+    "fill": "#0D9488",
+    "stroke": "#0D9488",
+    "outlineBorder": 3,
+    "outlineDistance": 0,
+    "waveLength": 140,
+    "contentText": "78%",
+    "contentFill": "#ffffff",
+    "contentFontSize": 40,
+    "contentFontWeight": "bold"
+  }
+}

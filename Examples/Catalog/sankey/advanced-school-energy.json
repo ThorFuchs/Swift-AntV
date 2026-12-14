@@ -1,0 +1,100 @@
+{
+  "type": "sankey",
+  "title": {
+    "title": "Energy flows of a secondary school",
+    "subtitle": "Megawatt-hours per year, from supply to use"
+  },
+  "data": {
+    "value": {
+      "links": [
+        {
+          "source": "Grid",
+          "target": "Electricity",
+          "value": 210
+        },
+        {
+          "source": "Rooftop solar",
+          "target": "Electricity",
+          "value": 95
+        },
+        {
+          "source": "Gas",
+          "target": "Heat",
+          "value": 380
+        },
+        {
+          "source": "Heat pump",
+          "target": "Heat",
+          "value": 120
+        },
+        {
+          "source": "Electricity",
+          "target": "Heat pump",
+          "value": 40
+        },
+        {
+          "source": "Electricity",
+          "target": "Lighting",
+          "value": 85
+        },
+        {
+          "source": "Electricity",
+          "target": "Computers",
+          "value": 70
+        },
+        {
+          "source": "Electricity",
+          "target": "Kitchen",
+          "value": 55
+        },
+        {
+          "source": "Electricity",
+          "target": "Sports hall",
+          "value": 55
+        },
+        {
+          "source": "Heat",
+          "target": "Classrooms",
+          "value": 310
+        },
+        {
+          "source": "Heat",
+          "target": "Sports hall",
+          "value": 120
+        },
+        {
+          "source": "Heat",
+          "target": "Hot water",
+          "value": 70
+        }
+      ]
+    }
+  },
+  "layout": {
+    "nodeAlign": "justify",
+    "nodePadding": 0.04
+  },
+  "encode": {
+    "linkColor": "{a.source.key}"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    }
+  },
+  "style": {
+    "labelSpacing": 6,
+    "labelFontSize": 11,
+    "labelFontWeight": "bold",
+    "nodeLineWidth": 0,
+    "linkFillOpacity": 0.3
+  }
+}

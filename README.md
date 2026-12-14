@@ -75,6 +75,24 @@ Bugs in the bundled G2, its components and its expression language, with
 reproductions and the package's workarounds, are listed in
 [Documentation/KNOWN-UPSTREAM-ISSUES.md](Documentation/KNOWN-UPSTREAM-ISSUES.md).
 
+## Security and limits
+
+Charts are strict JSON, so they can't contain JavaScript functions; G2's string
+expressions are interpreted by its own parser. Fetched data, image and HTML
+marks, and strings that refer to an external resource are rejected with their
+position, and the engine has no `fetch`, `XMLHttpRequest` or `WebSocket`. The
+SVG is checked to contain only drawing elements.
+
+See the [security guide](Sources/AntV/AntV.docc/SecurityAndLimits.md) for the
+details and their limits, and report vulnerabilities privately as described in
+[SECURITY.md](SECURITY.md).
+
+## Documentation
+
+The DocC reference and guides are published on the [Swift Package
+Index](https://swiftpackageindex.com/ThorFuchs/Swift-AntV). Run
+`Scripts/build-docc.sh` to validate and build them locally.
+
 ## Related projects
 
 Swift-AntV is one engine of the Swift diagram family.
@@ -93,6 +111,13 @@ shows them side by side.
 | [Swift-ECharts](https://github.com/ThorFuchs/Swift-ECharts) | Apache ECharts charts from JSON, drawn in JavaScriptCore. |
 | [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) | SVG to vector PDF and PNG without WebKit; the shared rendering core of the engines. |
 | [Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery) | A macOS demo app with every engine's examples side by side and a playground. |
+
+## Contributing and support
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, ask
+questions and report bugs as described in [SUPPORT.md](SUPPORT.md), and report
+vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Everyone
+taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 

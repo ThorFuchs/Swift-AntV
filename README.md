@@ -1,5 +1,11 @@
 # Swift-AntV
 
+[![Version](https://img.shields.io/github/v/tag/ThorFuchs/Swift-AntV?sort=semver&filter=%21bridge-%2A&label=version)](https://github.com/ThorFuchs/Swift-AntV/tags)
+[![CI](https://github.com/ThorFuchs/Swift-AntV/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ThorFuchs/Swift-AntV/actions/workflows/ci.yml)
+[![Swift 6.4](https://img.shields.io/badge/Swift-6.4-orange.svg)](https://www.swift.org)
+[![Platforms](https://img.shields.io/badge/platforms-macOS%2015%20%7C%20iOS%2018-lightgrey.svg)](#requirements)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 [AntV G2](https://g2.antv.antgroup.com) charts for SwiftUI and document
 export on macOS and iOS: rendered on the device into deterministic SVG, vector
 PDF and PNG, without WebKit or a network.
@@ -68,6 +74,50 @@ are candidates for later versions.
 Bugs in the bundled G2, its components and its expression language, with
 reproductions and the package's workarounds, are listed in
 [Documentation/KNOWN-UPSTREAM-ISSUES.md](Documentation/KNOWN-UPSTREAM-ISSUES.md).
+
+## Security and limits
+
+Charts are strict JSON, so they can't contain JavaScript functions; G2's string
+expressions are interpreted by its own parser. Fetched data, image and HTML
+marks, and strings that refer to an external resource are rejected with their
+position, and the engine has no `fetch`, `XMLHttpRequest` or `WebSocket`. The
+SVG is checked to contain only drawing elements.
+
+See the [security guide](Sources/AntV/AntV.docc/SecurityAndLimits.md) for the
+details and their limits, and report vulnerabilities privately as described in
+[SECURITY.md](SECURITY.md).
+
+## Documentation
+
+The DocC reference and guides are published on the [Swift Package
+Index](https://swiftpackageindex.com/ThorFuchs/Swift-AntV). Run
+`Scripts/build-docc.sh` to validate and build them locally.
+
+## Related projects
+
+Swift-AntV is one engine of the Swift diagram family.
+[Swift-Diagrams](https://github.com/ThorFuchs/Swift-Diagrams) puts it and the
+other engines behind one API, and
+[Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery)
+shows them side by side.
+
+| Package | What it is |
+| --- | --- |
+| [Swift-Diagrams](https://github.com/ThorFuchs/Swift-Diagrams) | One API for every engine below: a registry that finds the engine by fence or file extension, shared request, artwork and error types, and the adapters. Apps that show more than one kind of diagram depend on this. |
+| [Swift-Mermaid](https://github.com/ThorFuchs/Swift-Mermaid) | Mermaid diagrams (flowcharts, sequence, class, state, Gantt and more), drawn by bundled Mermaid in offscreen WebKit. |
+| [Swift-PlantUML](https://github.com/ThorFuchs/Swift-PlantUML) | PlantUML diagrams, drawn by PlantUML's JavaScript build in JavaScriptCore with Graphviz from Swift-GraphViz. |
+| [Swift-GraphViz](https://github.com/ThorFuchs/Swift-GraphViz) | DOT graphs with all eight Graphviz layout engines, from a Rust port of Graphviz linked into the app. |
+| [Swift-Vega-Lite](https://github.com/ThorFuchs/Swift-Vega-Lite) | Vega-Lite charts from JSON, drawn in JavaScriptCore. |
+| [Swift-ECharts](https://github.com/ThorFuchs/Swift-ECharts) | Apache ECharts charts from JSON, drawn in JavaScriptCore. |
+| [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) | SVG to vector PDF and PNG without WebKit; the shared rendering core of the engines. |
+| [Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery) | A macOS demo app with every engine's examples side by side and a playground. |
+
+## Contributing and support
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, ask
+questions and report bugs as described in [SUPPORT.md](SUPPORT.md), and report
+vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Everyone
+taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 

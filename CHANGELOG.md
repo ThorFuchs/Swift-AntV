@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased (0.1.0)
+## 0.1.0 (2026-12-14)
 
 - `G2Renderer`, `G2View` and `G2Engine` render AntV G2 charts from JSON
   specifications to SVG, vector PDF and PNG, offline and without WebKit: G2

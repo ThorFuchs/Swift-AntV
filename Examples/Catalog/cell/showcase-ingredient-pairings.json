@@ -1,0 +1,312 @@
+{
+  "type": "cell",
+  "title": {
+    "title": "How well ingredients pair",
+    "subtitle": "Co-occurrence score in 2,400 home recipes, from -1 (avoided) to +1 (loved)"
+  },
+  "data": [
+    {
+      "a": "Tomato",
+      "b": "Tomato",
+      "score": 1
+    },
+    {
+      "a": "Tomato",
+      "b": "Basil",
+      "score": 0.82
+    },
+    {
+      "a": "Tomato",
+      "b": "Garlic",
+      "score": 0.71
+    },
+    {
+      "a": "Tomato",
+      "b": "Lemon",
+      "score": 0.12
+    },
+    {
+      "a": "Tomato",
+      "b": "Chilli",
+      "score": 0.48
+    },
+    {
+      "a": "Tomato",
+      "b": "Honey",
+      "score": -0.36
+    },
+    {
+      "a": "Tomato",
+      "b": "Ginger",
+      "score": -0.1
+    },
+    {
+      "a": "Basil",
+      "b": "Tomato",
+      "score": 0.82
+    },
+    {
+      "a": "Basil",
+      "b": "Basil",
+      "score": 1
+    },
+    {
+      "a": "Basil",
+      "b": "Garlic",
+      "score": 0.55
+    },
+    {
+      "a": "Basil",
+      "b": "Lemon",
+      "score": 0.31
+    },
+    {
+      "a": "Basil",
+      "b": "Chilli",
+      "score": 0.05
+    },
+    {
+      "a": "Basil",
+      "b": "Honey",
+      "score": -0.22
+    },
+    {
+      "a": "Basil",
+      "b": "Ginger",
+      "score": -0.4
+    },
+    {
+      "a": "Garlic",
+      "b": "Tomato",
+      "score": 0.71
+    },
+    {
+      "a": "Garlic",
+      "b": "Basil",
+      "score": 0.55
+    },
+    {
+      "a": "Garlic",
+      "b": "Garlic",
+      "score": 1
+    },
+    {
+      "a": "Garlic",
+      "b": "Lemon",
+      "score": 0.38
+    },
+    {
+      "a": "Garlic",
+      "b": "Chilli",
+      "score": 0.62
+    },
+    {
+      "a": "Garlic",
+      "b": "Honey",
+      "score": -0.48
+    },
+    {
+      "a": "Garlic",
+      "b": "Ginger",
+      "score": 0.57
+    },
+    {
+      "a": "Lemon",
+      "b": "Tomato",
+      "score": 0.12
+    },
+    {
+      "a": "Lemon",
+      "b": "Basil",
+      "score": 0.31
+    },
+    {
+      "a": "Lemon",
+      "b": "Garlic",
+      "score": 0.38
+    },
+    {
+      "a": "Lemon",
+      "b": "Lemon",
+      "score": 1
+    },
+    {
+      "a": "Lemon",
+      "b": "Chilli",
+      "score": 0.2
+    },
+    {
+      "a": "Lemon",
+      "b": "Honey",
+      "score": 0.67
+    },
+    {
+      "a": "Lemon",
+      "b": "Ginger",
+      "score": 0.44
+    },
+    {
+      "a": "Chilli",
+      "b": "Tomato",
+      "score": 0.48
+    },
+    {
+      "a": "Chilli",
+      "b": "Basil",
+      "score": 0.05
+    },
+    {
+      "a": "Chilli",
+      "b": "Garlic",
+      "score": 0.62
+    },
+    {
+      "a": "Chilli",
+      "b": "Lemon",
+      "score": 0.2
+    },
+    {
+      "a": "Chilli",
+      "b": "Chilli",
+      "score": 1
+    },
+    {
+      "a": "Chilli",
+      "b": "Honey",
+      "score": 0.18
+    },
+    {
+      "a": "Chilli",
+      "b": "Ginger",
+      "score": 0.69
+    },
+    {
+      "a": "Honey",
+      "b": "Tomato",
+      "score": -0.36
+    },
+    {
+      "a": "Honey",
+      "b": "Basil",
+      "score": -0.22
+    },
+    {
+      "a": "Honey",
+      "b": "Garlic",
+      "score": -0.48
+    },
+    {
+      "a": "Honey",
+      "b": "Lemon",
+      "score": 0.67
+    },
+    {
+      "a": "Honey",
+      "b": "Chilli",
+      "score": 0.18
+    },
+    {
+      "a": "Honey",
+      "b": "Honey",
+      "score": 1
+    },
+    {
+      "a": "Honey",
+      "b": "Ginger",
+      "score": 0.52
+    },
+    {
+      "a": "Ginger",
+      "b": "Tomato",
+      "score": -0.1
+    },
+    {
+      "a": "Ginger",
+      "b": "Basil",
+      "score": -0.4
+    },
+    {
+      "a": "Ginger",
+      "b": "Garlic",
+      "score": 0.57
+    },
+    {
+      "a": "Ginger",
+      "b": "Lemon",
+      "score": 0.44
+    },
+    {
+      "a": "Ginger",
+      "b": "Chilli",
+      "score": 0.69
+    },
+    {
+      "a": "Ginger",
+      "b": "Honey",
+      "score": 0.52
+    },
+    {
+      "a": "Ginger",
+      "b": "Ginger",
+      "score": 1
+    }
+  ],
+  "encode": {
+    "x": "a",
+    "y": "b",
+    "color": "score"
+  },
+  "scale": {
+    "color": {
+      "type": "linear",
+      "domain": [
+        -1,
+        0,
+        1
+      ],
+      "range": [
+        "#F97362",
+        "#E2E8F0",
+        "#0D9488"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "position": "top",
+      "tick": false,
+      "line": false
+    },
+    "y": {
+      "title": false,
+      "tick": false,
+      "line": false
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "right",
+      "length": 260,
+      "title": false,
+      "labelFormatter": "+.1f"
+    }
+  },
+  "style": {
+    "inset": 2,
+    "radius": 6
+  },
+  "labels": [
+    {
+      "text": "score",
+      "formatter": ".2f",
+      "position": "inside",
+      "fontSize": 11,
+      "transform": [
+        {
+          "type": "contrastReverse"
+        }
+      ]
+    }
+  ]
+}

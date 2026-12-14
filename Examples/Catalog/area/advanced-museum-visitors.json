@@ -1,0 +1,348 @@
+{
+  "type": "view",
+  "title": {
+    "title": "How visitors found the museum",
+    "subtitle": "Weekly visitors by first contact, autumn term"
+  },
+  "data": [
+    {
+      "week": 1,
+      "channel": "Walk-in",
+      "visitors": 979
+    },
+    {
+      "week": 1,
+      "channel": "School trip",
+      "visitors": 752
+    },
+    {
+      "week": 1,
+      "channel": "Website",
+      "visitors": 609
+    },
+    {
+      "week": 1,
+      "channel": "Social media",
+      "visitors": 385
+    },
+    {
+      "week": 2,
+      "channel": "Walk-in",
+      "visitors": 1033
+    },
+    {
+      "week": 2,
+      "channel": "School trip",
+      "visitors": 825
+    },
+    {
+      "week": 2,
+      "channel": "Website",
+      "visitors": 571
+    },
+    {
+      "week": 2,
+      "channel": "Social media",
+      "visitors": 372
+    },
+    {
+      "week": 3,
+      "channel": "Walk-in",
+      "visitors": 1057
+    },
+    {
+      "week": 3,
+      "channel": "School trip",
+      "visitors": 845
+    },
+    {
+      "week": 3,
+      "channel": "Website",
+      "visitors": 636
+    },
+    {
+      "week": 3,
+      "channel": "Social media",
+      "visitors": 411
+    },
+    {
+      "week": 4,
+      "channel": "Walk-in",
+      "visitors": 1113
+    },
+    {
+      "week": 4,
+      "channel": "School trip",
+      "visitors": 802
+    },
+    {
+      "week": 4,
+      "channel": "Website",
+      "visitors": 593
+    },
+    {
+      "week": 4,
+      "channel": "Social media",
+      "visitors": 361
+    },
+    {
+      "week": 5,
+      "channel": "Walk-in",
+      "visitors": 1183
+    },
+    {
+      "week": 5,
+      "channel": "School trip",
+      "visitors": 817
+    },
+    {
+      "week": 5,
+      "channel": "Website",
+      "visitors": 611
+    },
+    {
+      "week": 5,
+      "channel": "Social media",
+      "visitors": 387
+    },
+    {
+      "week": 6,
+      "channel": "Walk-in",
+      "visitors": 1146
+    },
+    {
+      "week": 6,
+      "channel": "School trip",
+      "visitors": 726
+    },
+    {
+      "week": 6,
+      "channel": "Website",
+      "visitors": 461
+    },
+    {
+      "week": 6,
+      "channel": "Social media",
+      "visitors": 454
+    },
+    {
+      "week": 7,
+      "channel": "Walk-in",
+      "visitors": 1039
+    },
+    {
+      "week": 7,
+      "channel": "School trip",
+      "visitors": 651
+    },
+    {
+      "week": 7,
+      "channel": "Website",
+      "visitors": 469
+    },
+    {
+      "week": 7,
+      "channel": "Social media",
+      "visitors": 387
+    },
+    {
+      "week": 8,
+      "channel": "Walk-in",
+      "visitors": 985
+    },
+    {
+      "week": 8,
+      "channel": "School trip",
+      "visitors": 654
+    },
+    {
+      "week": 8,
+      "channel": "Website",
+      "visitors": 475
+    },
+    {
+      "week": 8,
+      "channel": "Social media",
+      "visitors": 472
+    },
+    {
+      "week": 9,
+      "channel": "Walk-in",
+      "visitors": 983
+    },
+    {
+      "week": 9,
+      "channel": "School trip",
+      "visitors": 549
+    },
+    {
+      "week": 9,
+      "channel": "Website",
+      "visitors": 444
+    },
+    {
+      "week": 9,
+      "channel": "Social media",
+      "visitors": 533
+    },
+    {
+      "week": 10,
+      "channel": "Walk-in",
+      "visitors": 909
+    },
+    {
+      "week": 10,
+      "channel": "School trip",
+      "visitors": 427
+    },
+    {
+      "week": 10,
+      "channel": "Website",
+      "visitors": 464
+    },
+    {
+      "week": 10,
+      "channel": "Social media",
+      "visitors": 496
+    },
+    {
+      "week": 11,
+      "channel": "Walk-in",
+      "visitors": 726
+    },
+    {
+      "week": 11,
+      "channel": "School trip",
+      "visitors": 565
+    },
+    {
+      "week": 11,
+      "channel": "Website",
+      "visitors": 418
+    },
+    {
+      "week": 11,
+      "channel": "Social media",
+      "visitors": 538
+    },
+    {
+      "week": 12,
+      "channel": "Walk-in",
+      "visitors": 668
+    },
+    {
+      "week": 12,
+      "channel": "School trip",
+      "visitors": 491
+    },
+    {
+      "week": 12,
+      "channel": "Website",
+      "visitors": 420
+    },
+    {
+      "week": 12,
+      "channel": "Social media",
+      "visitors": 663
+    },
+    {
+      "week": 13,
+      "channel": "Walk-in",
+      "visitors": 747
+    },
+    {
+      "week": 13,
+      "channel": "School trip",
+      "visitors": 448
+    },
+    {
+      "week": 13,
+      "channel": "Website",
+      "visitors": 508
+    },
+    {
+      "week": 13,
+      "channel": "Social media",
+      "visitors": 700
+    },
+    {
+      "week": 14,
+      "channel": "Walk-in",
+      "visitors": 695
+    },
+    {
+      "week": 14,
+      "channel": "School trip",
+      "visitors": 545
+    },
+    {
+      "week": 14,
+      "channel": "Website",
+      "visitors": 506
+    },
+    {
+      "week": 14,
+      "channel": "Social media",
+      "visitors": 677
+    }
+  ],
+  "encode": {
+    "x": "week",
+    "y": "visitors",
+    "color": "channel"
+  },
+  "transform": [
+    {
+      "type": "stackY"
+    }
+  ],
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F59E0B",
+        "#F97362"
+      ]
+    },
+    "x": {
+      "nice": false
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Week",
+      "tickCount": 14
+    },
+    "y": {
+      "title": false,
+      "labelFormatter": "~s"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "encode": {
+        "shape": "smooth"
+      },
+      "style": {
+        "fillOpacity": 0.75
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "shape": "smooth"
+      },
+      "style": {
+        "lineWidth": 1.5
+      }
+    }
+  ]
+}

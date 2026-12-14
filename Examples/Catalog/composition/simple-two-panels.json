@@ -1,0 +1,55 @@
+{
+  "type": "spaceFlex",
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "quarter": "Q1",
+          "orders": 12
+        },
+        {
+          "quarter": "Q2",
+          "orders": 18
+        },
+        {
+          "quarter": "Q3",
+          "orders": 15
+        },
+        {
+          "quarter": "Q4",
+          "orders": 22
+        }
+      ],
+      "encode": {
+        "x": "quarter",
+        "y": "orders"
+      }
+    },
+    {
+      "type": "line",
+      "data": [
+        {
+          "quarter": "Q1",
+          "rating": 3.1
+        },
+        {
+          "quarter": "Q2",
+          "rating": 3.6
+        },
+        {
+          "quarter": "Q3",
+          "rating": 3.4
+        },
+        {
+          "quarter": "Q4",
+          "rating": 4.2
+        }
+      ],
+      "encode": {
+        "x": "quarter",
+        "y": "rating"
+      }
+    }
+  ]
+}

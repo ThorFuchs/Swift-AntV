@@ -1,0 +1,150 @@
+{
+  "type": "point",
+  "title": {
+    "title": "Rent versus commute in twelve towns",
+    "subtitle": "Bubble area shows population"
+  },
+  "data": [
+    {
+      "town": "Avalon",
+      "region": "Coast",
+      "rent": 1450,
+      "commute": 22,
+      "population": 310
+    },
+    {
+      "town": "Brightwater",
+      "region": "Coast",
+      "rent": 1620,
+      "commute": 31,
+      "population": 520
+    },
+    {
+      "town": "Coldharbour",
+      "region": "Valley",
+      "rent": 880,
+      "commute": 19,
+      "population": 95
+    },
+    {
+      "town": "Dunmore",
+      "region": "Valley",
+      "rent": 940,
+      "commute": 27,
+      "population": 140
+    },
+    {
+      "town": "Eastvale",
+      "region": "Valley",
+      "rent": 1010,
+      "commute": 24,
+      "population": 180
+    },
+    {
+      "town": "Fairhaven",
+      "region": "Coast",
+      "rent": 1380,
+      "commute": 18,
+      "population": 210
+    },
+    {
+      "town": "Glenrock",
+      "region": "Upland",
+      "rent": 720,
+      "commute": 35,
+      "population": 60
+    },
+    {
+      "town": "Highmere",
+      "region": "Upland",
+      "rent": 790,
+      "commute": 29,
+      "population": 75
+    },
+    {
+      "town": "Ironbridge",
+      "region": "Valley",
+      "rent": 1120,
+      "commute": 33,
+      "population": 260
+    },
+    {
+      "town": "Juniper Bay",
+      "region": "Coast",
+      "rent": 1710,
+      "commute": 38,
+      "population": 640
+    },
+    {
+      "town": "Kestrel Hill",
+      "region": "Upland",
+      "rent": 680,
+      "commute": 41,
+      "population": 45
+    },
+    {
+      "town": "Larkfield",
+      "region": "Valley",
+      "rent": 990,
+      "commute": 21,
+      "population": 120
+    }
+  ],
+  "encode": {
+    "x": "commute",
+    "y": "rent",
+    "size": "population",
+    "color": "region",
+    "shape": "point"
+  },
+  "scale": {
+    "size": {
+      "type": "sqrt",
+      "range": [
+        6,
+        30
+      ]
+    },
+    "color": {
+      "range": [
+        "#0EA5E9",
+        "#0D9488",
+        "#F59E0B"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Median commute (minutes)"
+    },
+    "y": {
+      "title": "Median rent per month",
+      "labelFormatter": "$,"
+    }
+  },
+  "legend": {
+    "size": false,
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "style": {
+    "fillOpacity": 0.6,
+    "lineWidth": 1
+  },
+  "labels": [
+    {
+      "text": "town",
+      "position": "top",
+      "textBaseline": "bottom",
+      "dy": -3,
+      "fontSize": 10,
+      "transform": [
+        {
+          "type": "overlapDodgeY"
+        }
+      ]
+    }
+  ]
+}

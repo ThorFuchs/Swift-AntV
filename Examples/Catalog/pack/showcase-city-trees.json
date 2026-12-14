@@ -1,0 +1,174 @@
+{
+  "type": "pack",
+  "title": {
+    "title": "The street trees of Eastbrook",
+    "subtitle": "Trees per species, grouped by family; circle area shows the number of trees"
+  },
+  "data": {
+    "value": {
+      "name": "Eastbrook",
+      "children": [
+        {
+          "name": "Maples",
+          "family": "Maples",
+          "children": [
+            {
+              "name": "Field maple",
+              "family": "Maples",
+              "value": 180
+            },
+            {
+              "name": "Norway maple",
+              "family": "Maples",
+              "value": 210
+            },
+            {
+              "name": "Sycamore",
+              "family": "Maples",
+              "value": 95
+            }
+          ]
+        },
+        {
+          "name": "Limes",
+          "family": "Limes",
+          "children": [
+            {
+              "name": "Small-leaved lime",
+              "family": "Limes",
+              "value": 260
+            },
+            {
+              "name": "Silver lime",
+              "family": "Limes",
+              "value": 140
+            }
+          ]
+        },
+        {
+          "name": "Oaks",
+          "family": "Oaks",
+          "children": [
+            {
+              "name": "English oak",
+              "family": "Oaks",
+              "value": 270
+            },
+            {
+              "name": "Red oak",
+              "family": "Oaks",
+              "value": 110
+            },
+            {
+              "name": "Turkey oak",
+              "family": "Oaks",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "name": "Birches",
+          "family": "Birches",
+          "children": [
+            {
+              "name": "Silver birch",
+              "family": "Birches",
+              "value": 310
+            },
+            {
+              "name": "Downy birch",
+              "family": "Birches",
+              "value": 70
+            }
+          ]
+        },
+        {
+          "name": "Willows",
+          "family": "Willows",
+          "children": [
+            {
+              "name": "White willow",
+              "family": "Willows",
+              "value": 140
+            },
+            {
+              "name": "Crack willow",
+              "family": "Willows",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "name": "Others",
+          "family": "Others",
+          "children": [
+            {
+              "name": "Hornbeam",
+              "family": "Others",
+              "value": 240
+            },
+            {
+              "name": "Callery pear",
+              "family": "Others",
+              "value": 180
+            },
+            {
+              "name": "Common alder",
+              "family": "Others",
+              "value": 170
+            },
+            {
+              "name": "Rowan",
+              "family": "Others",
+              "value": 85
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "layout": {
+    "padding": 6
+  },
+  "encode": {
+    "value": "value",
+    "color": "{a.depth === 0 ? 'Others' : a.data.family}"
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        "Maples",
+        "Limes",
+        "Oaks",
+        "Birches",
+        "Willows",
+        "Others"
+      ],
+      "range": [
+        "#F97362",
+        "#0D9488",
+        "#F59E0B",
+        "#4F46E5",
+        "#0EA5E9",
+        "#8B5CF6"
+      ]
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "right",
+      "title": false,
+      "itemMarker": "circle"
+    }
+  },
+  "paddingBottom": 24,
+  "style": {
+    "labelText": "{a.depth === 2 ? a.data.name : ''}",
+    "labelFill": "#ffffff",
+    "labelFontSize": 10,
+    "labelWordWrap": true,
+    "labelMaxLines": 2,
+    "fillOpacity": "{a.depth === 0 ? 0.05 : a.depth === 1 ? 0.22 : 0.95}",
+    "lineWidth": 0
+  }
+}

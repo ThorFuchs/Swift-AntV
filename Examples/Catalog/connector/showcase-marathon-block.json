@@ -1,0 +1,175 @@
+{
+  "type": "view",
+  "theme": {
+    "type": "classic"
+  },
+  "title": {
+    "title": "Ten weeks to a first marathon",
+    "subtitle": "Distance of the weekly long run in kilometres: build, peak and taper",
+    "titleFontSize": 18,
+    "titleFontWeight": "bold",
+    "subtitleFontSize": 12
+  },
+  "data": [
+    {
+      "week": "W1",
+      "km": 12,
+      "phase": "build"
+    },
+    {
+      "week": "W2",
+      "km": 14,
+      "phase": "build"
+    },
+    {
+      "week": "W3",
+      "km": 16,
+      "phase": "build"
+    },
+    {
+      "week": "W4",
+      "km": 13,
+      "phase": "recovery"
+    },
+    {
+      "week": "W5",
+      "km": 19,
+      "phase": "build"
+    },
+    {
+      "week": "W6",
+      "km": 22,
+      "phase": "build"
+    },
+    {
+      "week": "W7",
+      "km": 26,
+      "phase": "build"
+    },
+    {
+      "week": "W8",
+      "km": 29,
+      "phase": "peak"
+    },
+    {
+      "week": "W9",
+      "km": 18,
+      "phase": "taper"
+    },
+    {
+      "week": "W10",
+      "km": 11,
+      "phase": "taper"
+    }
+  ],
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        42
+      ],
+      "nice": false
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "line": false,
+      "tick": false
+    },
+    "y": {
+      "title": false,
+      "grid": true,
+      "gridLineDash": [
+        3,
+        4
+      ],
+      "tickCount": 4
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "week",
+        "y": "km"
+      },
+      "style": {
+        "radius": 8,
+        "maxWidth": 40,
+        "fill": "{a.phase === 'peak' ? 'l(90) 0:#FDA4AF 1:#F97362' : a.phase === 'taper' ? 'l(90) 0:#7DD3FC 1:#0EA5E9' : a.phase === 'recovery' ? 'l(90) 0:#C4B5FD 1:#8B5CF6' : 'l(90) 0:#818CF8 1:#4F46E5'}"
+      },
+      "labels": [
+        {
+          "text": "km",
+          "position": "top",
+          "textBaseline": "bottom",
+          "dy": -4,
+          "fontSize": 11,
+          "fontWeight": "bold"
+        }
+      ]
+    },
+    {
+      "type": "connector",
+      "data": [
+        {
+          "from": "W1",
+          "to": "W8",
+          "top": 33,
+          "note": "+142% in seven weeks",
+          "kind": "build"
+        },
+        {
+          "from": "W8",
+          "to": "W10",
+          "top": 33,
+          "note": "−62% to rest the legs",
+          "kind": "taper"
+        }
+      ],
+      "encode": {
+        "x": [
+          "from",
+          "to"
+        ],
+        "y": [
+          "top",
+          "top"
+        ],
+        "color": "kind"
+      },
+      "scale": {
+        "color": {
+          "domain": [
+            "build",
+            "taper"
+          ],
+          "range": [
+            "#0D9488",
+            "#0EA5E9"
+          ]
+        }
+      },
+      "legend": false,
+      "style": {
+        "connectLength1": 18,
+        "sourceOffsetX": -6,
+        "targetOffsetX": 6,
+        "lineWidth": 2,
+        "strokeOpacity": 1
+      },
+      "labels": [
+        {
+          "text": "note",
+          "textBaseline": "bottom",
+          "dy": -5,
+          "fontSize": 12,
+          "fontWeight": "bold",
+          "fillOpacity": 1,
+          "fill": "{a.kind === 'build' ? '#0D9488' : '#0EA5E9'}"
+        }
+      ]
+    }
+  ]
+}

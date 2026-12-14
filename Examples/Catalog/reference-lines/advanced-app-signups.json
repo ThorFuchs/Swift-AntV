@@ -1,0 +1,336 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Daily sign-ups for a recipe app",
+    "subtitle": "Sixty days around a web launch and a mobile launch"
+  },
+  "data": [
+    {
+      "day": 1,
+      "signups": 133
+    },
+    {
+      "day": 2,
+      "signups": 99
+    },
+    {
+      "day": 3,
+      "signups": 125
+    },
+    {
+      "day": 4,
+      "signups": 130
+    },
+    {
+      "day": 5,
+      "signups": 124
+    },
+    {
+      "day": 6,
+      "signups": 134
+    },
+    {
+      "day": 7,
+      "signups": 139
+    },
+    {
+      "day": 8,
+      "signups": 135
+    },
+    {
+      "day": 9,
+      "signups": 131
+    },
+    {
+      "day": 10,
+      "signups": 141
+    },
+    {
+      "day": 11,
+      "signups": 146
+    },
+    {
+      "day": 12,
+      "signups": 134
+    },
+    {
+      "day": 13,
+      "signups": 144
+    },
+    {
+      "day": 14,
+      "signups": 144
+    },
+    {
+      "day": 15,
+      "signups": 137
+    },
+    {
+      "day": 16,
+      "signups": 142
+    },
+    {
+      "day": 17,
+      "signups": 158
+    },
+    {
+      "day": 18,
+      "signups": 161
+    },
+    {
+      "day": 19,
+      "signups": 210
+    },
+    {
+      "day": 20,
+      "signups": 208
+    },
+    {
+      "day": 21,
+      "signups": 178
+    },
+    {
+      "day": 22,
+      "signups": 200
+    },
+    {
+      "day": 23,
+      "signups": 164
+    },
+    {
+      "day": 24,
+      "signups": 189
+    },
+    {
+      "day": 25,
+      "signups": 192
+    },
+    {
+      "day": 26,
+      "signups": 186
+    },
+    {
+      "day": 27,
+      "signups": 188
+    },
+    {
+      "day": 28,
+      "signups": 170
+    },
+    {
+      "day": 29,
+      "signups": 180
+    },
+    {
+      "day": 30,
+      "signups": 173
+    },
+    {
+      "day": 31,
+      "signups": 190
+    },
+    {
+      "day": 32,
+      "signups": 177
+    },
+    {
+      "day": 33,
+      "signups": 192
+    },
+    {
+      "day": 34,
+      "signups": 174
+    },
+    {
+      "day": 35,
+      "signups": 168
+    },
+    {
+      "day": 36,
+      "signups": 170
+    },
+    {
+      "day": 37,
+      "signups": 182
+    },
+    {
+      "day": 38,
+      "signups": 178
+    },
+    {
+      "day": 39,
+      "signups": 181
+    },
+    {
+      "day": 40,
+      "signups": 192
+    },
+    {
+      "day": 41,
+      "signups": 170
+    },
+    {
+      "day": 42,
+      "signups": 274
+    },
+    {
+      "day": 43,
+      "signups": 241
+    },
+    {
+      "day": 44,
+      "signups": 249
+    },
+    {
+      "day": 45,
+      "signups": 228
+    },
+    {
+      "day": 46,
+      "signups": 233
+    },
+    {
+      "day": 47,
+      "signups": 231
+    },
+    {
+      "day": 48,
+      "signups": 209
+    },
+    {
+      "day": 49,
+      "signups": 210
+    },
+    {
+      "day": 50,
+      "signups": 213
+    },
+    {
+      "day": 51,
+      "signups": 215
+    },
+    {
+      "day": 52,
+      "signups": 209
+    },
+    {
+      "day": 53,
+      "signups": 194
+    },
+    {
+      "day": 54,
+      "signups": 218
+    },
+    {
+      "day": 55,
+      "signups": 221
+    },
+    {
+      "day": 56,
+      "signups": 206
+    },
+    {
+      "day": 57,
+      "signups": 218
+    },
+    {
+      "day": 58,
+      "signups": 210
+    },
+    {
+      "day": 59,
+      "signups": 216
+    },
+    {
+      "day": 60,
+      "signups": 211
+    }
+  ],
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        320
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Day"
+    },
+    "y": {
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "line",
+      "encode": {
+        "x": "day",
+        "y": "signups"
+      },
+      "style": {
+        "stroke": "#4F46E5",
+        "lineWidth": 2
+      }
+    },
+    {
+      "type": "lineX",
+      "data": [
+        {
+          "day": 18,
+          "label": "Web launch"
+        },
+        {
+          "day": 41,
+          "label": "Mobile launch"
+        }
+      ],
+      "encode": {
+        "x": "day"
+      },
+      "style": {
+        "stroke": "#F97362",
+        "lineWidth": 1.5,
+        "strokeOpacity": 0.9
+      },
+      "labels": [
+        {
+          "text": "label",
+          "position": "top-right",
+          "dx": 6,
+          "dy": 8,
+          "fill": "#F97362",
+          "fillOpacity": 1,
+          "fontSize": 11,
+          "fontWeight": "bold"
+        }
+      ]
+    },
+    {
+      "type": "lineY",
+      "data": [
+        200
+      ],
+      "style": {
+        "stroke": "#0D9488",
+        "lineDash": [
+          6,
+          4
+        ],
+        "lineWidth": 1.5
+      },
+      "labels": [
+        {
+          "text": "Target 200 a day",
+          "position": "left",
+          "textAlign": "start",
+          "dy": -8,
+          "fill": "#14B8A6",
+          "fillOpacity": 1,
+          "fontSize": 11
+        }
+      ]
+    }
+  ]
+}

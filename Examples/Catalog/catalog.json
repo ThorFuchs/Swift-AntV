@@ -1,0 +1,1549 @@
+{
+  "schemaVersion": 1,
+  "engine": "antv",
+  "tiers": [
+    "simple",
+    "advanced",
+    "showcase"
+  ],
+  "types": [
+    {
+      "id": "bar",
+      "title": "Bar and column",
+      "symbol": "chart.bar.fill",
+      "summary": "Interval marks that compare one value across categories.",
+      "examples": [
+        {
+          "file": "bar/simple-library-loans.json",
+          "tier": "simple",
+          "title": "Library loans by genre",
+          "summary": "Five columns from one interval mark in the default theme.",
+          "features": [
+            "interval mark",
+            "x and y encoding"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "bar/advanced-bike-share-stations.json",
+          "tier": "advanced",
+          "title": "Busiest bike-share stations",
+          "summary": "Horizontal bars sorted by value, with value labels, formatted axes and titles.",
+          "features": [
+            "transpose coordinate",
+            "sortX transform",
+            "value labels",
+            "axis formatter"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "bar/showcase-roastery-orders.json",
+          "tier": "showcase",
+          "title": "Roastery orders by weekday",
+          "summary": "Rounded gradient columns with a highlighted peak day, labels and a dashed average line.",
+          "features": [
+            "linear gradient fill",
+            "rounded corners",
+            "conditional colour",
+            "lineY average",
+            "palette"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "stacked",
+      "title": "Stacked bars",
+      "symbol": "chart.bar.xaxis",
+      "summary": "Intervals stacked with stackY to show parts of each total.",
+      "examples": [
+        {
+          "file": "stacked/simple-energy-mix.json",
+          "tier": "simple",
+          "title": "Energy mix by season",
+          "summary": "Three sources stacked in each season with stackY.",
+          "features": [
+            "stackY transform",
+            "colour by series"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "stacked/advanced-release-survey.json",
+          "tier": "advanced",
+          "title": "Release process survey",
+          "summary": "Horizontal bars normalized to 100%, with percentage labels inside each segment and a legend on top.",
+          "features": [
+            "normalizeY",
+            "transpose coordinate",
+            "inside labels",
+            "ordinal colour range",
+            "legend position"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            440
+          ]
+        },
+        {
+          "file": "stacked/showcase-commute-diverging.json",
+          "tier": "showcase",
+          "title": "How the city gets to work",
+          "summary": "A diverging stacked bar: car and taxi trips extend left, active and public modes right, with a centre rule.",
+          "features": [
+            "diverging stack",
+            "negative values",
+            "lineX zero rule",
+            "palette",
+            "rounded corners",
+            "axis formatter"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            460
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grouped",
+      "title": "Grouped bars",
+      "symbol": "chart.bar.doc.horizontal",
+      "summary": "Intervals placed side by side with dodgeX to compare series within each category.",
+      "examples": [
+        {
+          "file": "grouped/simple-cinema-tickets.json",
+          "tier": "simple",
+          "title": "Cinema tickets by year",
+          "summary": "Two years side by side in four cinemas with dodgeX.",
+          "features": [
+            "dodgeX transform",
+            "colour by series"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "grouped/advanced-commute-times.json",
+          "tier": "advanced",
+          "title": "Median commute by city and mode",
+          "summary": "Four series per city with dodgeX, value labels, padding and a legend on top.",
+          "features": [
+            "dodgeX transform",
+            "value labels",
+            "scale padding",
+            "axis titles",
+            "legend position"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "grouped/showcase-orchard-harvest.json",
+          "tier": "showcase",
+          "title": "Orchard harvest in the academy theme",
+          "summary": "Grouped bars in G2's academy theme with rounded tops, a custom palette and an annotated record.",
+          "features": [
+            "academy theme",
+            "dodgeX transform",
+            "rounded corners",
+            "text annotation",
+            "palette"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "title": "Line",
+      "symbol": "chart.xyaxis.line",
+      "summary": "Line marks that connect values in order, for trends over time.",
+      "examples": [
+        {
+          "file": "line/simple-sourdough-rise.json",
+          "tier": "simple",
+          "title": "Sourdough starter rise",
+          "summary": "One line over twelve hours in the default theme.",
+          "features": [
+            "line mark",
+            "numeric x axis"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "line/advanced-project-contributors.json",
+          "tier": "advanced",
+          "title": "Active contributors per project",
+          "summary": "Three smooth series with points, an end-of-line label for each series and axis titles.",
+          "features": [
+            "multiple series",
+            "smooth shape",
+            "point layer",
+            "end-of-line labels",
+            "legend"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "line/showcase-river-temperature.json",
+          "tier": "showcase",
+          "title": "River temperature at night",
+          "summary": "G2's classicDark theme on a painted background: a glowing gradient area, a threshold line and an annotated peak.",
+          "features": [
+            "classicDark theme",
+            "view background",
+            "gradient area",
+            "lineY threshold",
+            "text annotation"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "title": "Area",
+      "symbol": "chart.line.uptrend.xyaxis",
+      "summary": "Area marks fill the space under a line; stack them to show composition over time.",
+      "examples": [
+        {
+          "file": "area/simple-solar-day.json",
+          "tier": "simple",
+          "title": "Solar output across a day",
+          "summary": "One area from sunrise to sunset in the default theme.",
+          "features": [
+            "area mark",
+            "axis titles off"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "area/advanced-museum-visitors.json",
+          "tier": "advanced",
+          "title": "Museum visitors by channel",
+          "summary": "Smooth stacked areas with a thin outline layer, a palette and a legend.",
+          "features": [
+            "stackY transform",
+            "smooth shape",
+            "line overlay",
+            "palette",
+            "axis formatter"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "area/showcase-birdsong-streamgraph.json",
+          "tier": "showcase",
+          "title": "Birdsong through the year",
+          "summary": "A streamgraph centred with symmetryY in the shared palette, with soft outlines between the streams.",
+          "features": [
+            "symmetryY transform",
+            "streamgraph",
+            "palette",
+            "smooth shape",
+            "outline layer"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "scatter",
+      "title": "Scatter and bubble",
+      "symbol": "circle.grid.cross",
+      "summary": "Point marks place items by two values; size and colour add more.",
+      "examples": [
+        {
+          "file": "scatter/simple-coffee-tasting.json",
+          "tier": "simple",
+          "title": "Coffee tasting notes",
+          "summary": "Ten cups placed by strength and bitterness in the default theme.",
+          "features": [
+            "point mark",
+            "two numeric axes"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "scatter/advanced-city-rents.json",
+          "tier": "advanced",
+          "title": "Rent, commute and size",
+          "summary": "Bubbles sized by population and coloured by region, with labels for each city.",
+          "features": [
+            "size encoding",
+            "colour by category",
+            "point labels",
+            "sqrt size scale",
+            "legend"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "scatter/showcase-feature-matrix.json",
+          "tier": "showcase",
+          "title": "Effort and impact of roadmap ideas",
+          "summary": "A quadrant chart in G2's classic theme: bubbles by team, median cross-hairs and corner annotations.",
+          "features": [
+            "classic theme",
+            "quadrants with lineX and lineY",
+            "text annotations",
+            "palette",
+            "bubble size"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "pie",
+      "title": "Pie, donut and rose",
+      "symbol": "chart.pie.fill",
+      "summary": "Stacked intervals on a theta or polar coordinate for parts of a whole.",
+      "examples": [
+        {
+          "file": "pie/simple-pizza-toppings.json",
+          "tier": "simple",
+          "title": "Favourite pizza toppings",
+          "summary": "Four slices: stackY on a theta coordinate.",
+          "features": [
+            "theta coordinate",
+            "stackY transform"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "pie/advanced-sprint-time.json",
+          "tier": "advanced",
+          "title": "Where a sprint's time goes",
+          "summary": "A donut with outside labels, connectors and centred summary text.",
+          "features": [
+            "donut (innerRadius)",
+            "outside labels",
+            "label connectors",
+            "centre text",
+            "inset gaps"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "pie/showcase-wind-rose.json",
+          "tier": "showcase",
+          "title": "Wind rose for a sailing club",
+          "summary": "A nightingale rose: stacked intervals on a polar coordinate by direction and wind speed band, in the shared palette.",
+          "features": [
+            "polar coordinate",
+            "rose chart",
+            "stackY transform",
+            "palette",
+            "polar axis styling"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            520
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "title": "Radar",
+      "symbol": "hexagon",
+      "summary": "Lines and areas on a polar coordinate to compare profiles across several measures.",
+      "examples": [
+        {
+          "file": "radar/simple-laptop-profile.json",
+          "tier": "simple",
+          "title": "One laptop's scores",
+          "summary": "A single profile drawn as a closed line on a polar coordinate.",
+          "features": [
+            "polar coordinate",
+            "closed line"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "radar/advanced-team-skills.json",
+          "tier": "advanced",
+          "title": "Skill profiles of three teams",
+          "summary": "Three overlapping profiles: translucent areas, outlines and points, with a polygon grid.",
+          "features": [
+            "area and line layers",
+            "polar grid",
+            "multiple series",
+            "legend",
+            "point layer"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "radar/showcase-hero-classes.json",
+          "tier": "showcase",
+          "title": "Hero classes in a board game",
+          "summary": "Profiles of four classes in the shared palette with rounded grid, value labels on one class and a subtitle.",
+          "features": [
+            "polar coordinate",
+            "palette",
+            "gridConnect line",
+            "labels on one series",
+            "smooth closed areas"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            520
+          ]
+        }
+      ]
+    },
+    {
+      "id": "histogram",
+      "title": "Histogram",
+      "symbol": "chart.bar.xaxis.ascending",
+      "summary": "Rect marks with a binX transform count how values are distributed.",
+      "examples": [
+        {
+          "file": "histogram/simple-marathon-times.json",
+          "tier": "simple",
+          "title": "Finishing times in a fun run",
+          "summary": "Sixty finishing times counted in bins by binX.",
+          "features": [
+            "rect mark",
+            "binX transform"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "histogram/advanced-delivery-times.json",
+          "tier": "advanced",
+          "title": "Delivery times: bikes vs. vans",
+          "summary": "Two overlapping histograms with fixed thresholds, colour per fleet and translucency.",
+          "features": [
+            "binX thresholds",
+            "colour by group",
+            "overlapping series",
+            "fill opacity",
+            "legend"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "histogram/showcase-seed-weights.json",
+          "tier": "showcase",
+          "title": "Sunflower seed weights",
+          "summary": "A gradient histogram with rounded bins, a dashed mean line and an annotated grading band.",
+          "features": [
+            "binX transform",
+            "gradient fill",
+            "rangeX band",
+            "lineX mean",
+            "text annotation"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "title": "Cell grid",
+      "symbol": "square.grid.3x3.fill",
+      "summary": "Cell marks fill a grid of categories with colour, for heat tables and calendars.",
+      "examples": [
+        {
+          "file": "cell/simple-gym-hours.json",
+          "tier": "simple",
+          "title": "Gym visits by day and time",
+          "summary": "Twenty cells coloured by a sequential scale.",
+          "features": [
+            "cell mark",
+            "sequential colour"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "cell/advanced-practice-calendar.json",
+          "tier": "advanced",
+          "title": "Half a year of piano practice",
+          "summary": "A calendar grid of 26 weeks: cells with inset, a sequential range and a continuous legend.",
+          "features": [
+            "calendar layout",
+            "inset",
+            "sequential colour range",
+            "continuous legend",
+            "hidden axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            300
+          ]
+        },
+        {
+          "file": "cell/showcase-ingredient-pairings.json",
+          "tier": "showcase",
+          "title": "Ingredient pairing scores",
+          "summary": "A diverging correlation matrix with rounded cells, contrast-aware labels and a centred colour scale.",
+          "features": [
+            "diverging colour",
+            "rounded cells",
+            "contrastReverse labels",
+            "number formatting",
+            "square layout"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            560
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boxplot",
+      "title": "Box plot",
+      "symbol": "rectangle.split.3x1",
+      "summary": "Boxplot and box marks summarise a distribution with quartiles, whiskers and outliers.",
+      "examples": [
+        {
+          "file": "boxplot/simple-service-desks.json",
+          "tier": "simple",
+          "title": "Waiting time at four desks",
+          "summary": "The boxplot mark computes quartiles and outliers from raw values.",
+          "features": [
+            "boxplot mark",
+            "automatic quartiles",
+            "outliers"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "boxplot/advanced-battery-life.json",
+          "tier": "advanced",
+          "title": "Battery life by phone model",
+          "summary": "Precomputed five-number summaries drawn with the box mark, coloured by brand series and dodged.",
+          "features": [
+            "box mark",
+            "precomputed quartiles",
+            "series colour",
+            "scale padding",
+            "legend"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "boxplot/showcase-tide-pools.json",
+          "tier": "showcase",
+          "title": "Tide pool temperatures",
+          "summary": "G2's academy theme with translucent boxes, jittered raw readings on top and a shared palette.",
+          "features": [
+            "academy theme",
+            "boxplot with points",
+            "jitterX transform",
+            "palette",
+            "layered marks"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "violin",
+      "title": "Density and violin",
+      "symbol": "waveform.path",
+      "summary": "Density marks draw a kernel density estimate, mirrored as violins per group.",
+      "examples": [
+        {
+          "file": "violin/simple-pumpkin-weights.json",
+          "tier": "simple",
+          "title": "Pumpkin weights in two fields",
+          "summary": "Two violins from the kde data transform and the density mark.",
+          "features": [
+            "density mark",
+            "kde transform",
+            "groupBy"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "violin/advanced-sleep-by-age.json",
+          "tier": "advanced",
+          "title": "Sleep by age group",
+          "summary": "Violins with a box plot inside each one, from the same inline data.",
+          "features": [
+            "violin plot",
+            "boxplot overlay",
+            "shared colour",
+            "palette",
+            "kde size and width"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "violin/showcase-espresso-extraction.json",
+          "tier": "showcase",
+          "title": "Espresso extraction times",
+          "summary": "Violins in the shared palette with quartile boxes and a labelled target band.",
+          "features": [
+            "violin plot",
+            "boxplot overlay",
+            "rangeY target band",
+            "band label",
+            "palette",
+            "kde bandwidth"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            500
+          ]
+        }
+      ]
+    },
+    {
+      "id": "range",
+      "title": "Range bands",
+      "symbol": "rectangle.dashed",
+      "summary": "Range, rangeX and rangeY marks shade rectangles and bands in data space.",
+      "examples": [
+        {
+          "file": "range/simple-heatwave-week.json",
+          "tier": "simple",
+          "title": "A heatwave week",
+          "summary": "A rangeX band behind a line marks the days of a heatwave.",
+          "features": [
+            "rangeX mark",
+            "line mark",
+            "layered view"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "range/advanced-greenhouse-climate.json",
+          "tier": "advanced",
+          "title": "Greenhouse climate readings",
+          "summary": "A range rectangle marks the ideal zone of temperature and humidity, a rangeY band the mould risk.",
+          "features": [
+            "range mark",
+            "rangeY mark",
+            "band labels",
+            "scatter overlay",
+            "palette"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "range/showcase-mountain-village.json",
+          "tier": "showcase",
+          "title": "Climate of a mountain village",
+          "summary": "Floating monthly ranges coloured by mean, season bands with rangeX, a comfort band with rangeY and a mean line.",
+          "features": [
+            "floating intervals",
+            "rangeX seasons",
+            "rangeY comfort band",
+            "sequential palette",
+            "rounded corners",
+            "dark-safe line colour"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "reference-lines",
+      "title": "Reference lines",
+      "symbol": "ruler",
+      "summary": "LineX and lineY marks draw vertical and horizontal rules for averages, targets and events.",
+      "examples": [
+        {
+          "file": "reference-lines/simple-reading-minutes.json",
+          "tier": "simple",
+          "title": "Reading minutes and the average",
+          "summary": "A lineY rule with a label marks the average of seven columns.",
+          "features": [
+            "lineY mark",
+            "line label",
+            "layered view"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "reference-lines/advanced-app-signups.json",
+          "tier": "advanced",
+          "title": "Sign-ups around two launches",
+          "summary": "LineX rules mark launch days with labels, a dashed lineY shows the daily target.",
+          "features": [
+            "lineX events",
+            "lineY target",
+            "rule labels",
+            "line dash",
+            "smooth line"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "reference-lines/showcase-reservoir-alerts.json",
+          "tier": "showcase",
+          "title": "Reservoir level and alert stages",
+          "summary": "A gradient area with three coloured lineY alert levels, a lineX for the declared drought and labelled rules.",
+          "features": [
+            "multiple lineY thresholds",
+            "lineX event",
+            "gradient area",
+            "palette",
+            "label placement"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "Text and annotations",
+      "symbol": "textformat",
+      "summary": "Text marks place words by data or by position, for labels, callouts and typographic charts.",
+      "examples": [
+        {
+          "file": "text/simple-spice-map.json",
+          "tier": "simple",
+          "title": "A map of spices",
+          "summary": "Spice names placed by heat and aroma with the text mark alone.",
+          "features": [
+            "text mark",
+            "text encoding",
+            "x and y encoding"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "text/advanced-bakery-queue.json",
+          "tier": "advanced",
+          "title": "Queue at a Saturday bakery",
+          "summary": "A line with event points and text callouts placed by data, with connector-free offsets.",
+          "features": [
+            "text annotations",
+            "point highlights",
+            "dx and dy offsets",
+            "layered view"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "text/showcase-garden-in-numbers.json",
+          "tier": "showcase",
+          "title": "A community garden in numbers",
+          "summary": "A typographic summary card built only from positioned text marks in the shared palette.",
+          "features": [
+            "text by position",
+            "percentage coordinates",
+            "typography",
+            "palette",
+            "no axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "link",
+      "title": "Link",
+      "symbol": "line.diagonal",
+      "summary": "Link marks draw segments between two points, for dumbbells, slopes and routes.",
+      "examples": [
+        {
+          "file": "link/simple-ferry-routes.json",
+          "tier": "simple",
+          "title": "Ferry routes between islands",
+          "summary": "Five segments from (x1, y1) to (x2, y2) with the link mark.",
+          "features": [
+            "link mark",
+            "x and y pairs"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "link/advanced-resting-heart-rate.json",
+          "tier": "advanced",
+          "title": "Resting heart rate before and after",
+          "summary": "A dumbbell chart: a link per person between two point marks, in a transposed view.",
+          "features": [
+            "dumbbell chart",
+            "link and point layers",
+            "transpose coordinate",
+            "palette",
+            "legend"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "link/showcase-commute-slope.json",
+          "tier": "showcase",
+          "title": "How the town commutes, then and now",
+          "summary": "A slope chart: links from 2016 to 2026 coloured by direction, with labelled end points.",
+          "features": [
+            "slope chart",
+            "link mark",
+            "colour by direction",
+            "end labels",
+            "palette"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            580
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connector",
+      "title": "Connector",
+      "symbol": "arrow.turn.right.down",
+      "summary": "Connector marks draw a bracket with an arrow between two positions, to call out a change or a difference.",
+      "examples": [
+        {
+          "file": "connector/simple-seedling-trays.json",
+          "tier": "simple",
+          "title": "Seedlings sprouted in a tray",
+          "summary": "Two columns and one connector labelled with the growth between them, in the default theme.",
+          "features": [
+            "connector mark",
+            "x and y pairs",
+            "connector label"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "connector/advanced-lido-seasons.json",
+          "tier": "advanced",
+          "title": "Visitors at the lakeside lido",
+          "summary": "A connector between each pair of seasons, coloured and labelled by the change from the season before.",
+          "features": [
+            "several connectors",
+            "colour by direction",
+            "source and target offsets",
+            "labels with expressions",
+            "inside labels"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "connector/showcase-marathon-block.json",
+          "tier": "showcase",
+          "title": "Ten weeks to a first marathon",
+          "summary": "Gradient columns by training phase with two long connectors that call out the build to the peak and the taper.",
+          "features": [
+            "classic theme",
+            "long-span connectors",
+            "gradient fills by expression",
+            "rounded columns",
+            "palette"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "vector",
+      "title": "Vector field",
+      "symbol": "arrow.up.right",
+      "summary": "Vector marks draw arrows with a direction and a length, for wind and flow fields.",
+      "examples": [
+        {
+          "file": "vector/simple-breeze-grid.json",
+          "tier": "simple",
+          "title": "A breeze over a field",
+          "summary": "Twelve arrows: position, rotation and length from the data.",
+          "features": [
+            "vector mark",
+            "rotate encoding",
+            "size encoding"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "vector/advanced-valley-wind.json",
+          "tier": "advanced",
+          "title": "Afternoon wind in a valley",
+          "summary": "A wind field coloured and sized by speed with a sequential range and continuous legend.",
+          "features": [
+            "vector field",
+            "colour by speed",
+            "sequential range",
+            "continuous legend",
+            "hidden grid"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "vector/showcase-island-currents.json",
+          "tier": "showcase",
+          "title": "Currents around an island",
+          "summary": "A swirling current field drawn around an island polygon, in the shared palette.",
+          "features": [
+            "vector field",
+            "polygon layer",
+            "colour by speed",
+            "palette",
+            "text label",
+            "square aspect"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polygon",
+      "title": "Polygon",
+      "symbol": "pentagon",
+      "summary": "Polygon marks fill shapes from lists of x and y values, for plans, tiles and regions.",
+      "examples": [
+        {
+          "file": "polygon/simple-allotment-plots.json",
+          "tier": "simple",
+          "title": "Allotment plots",
+          "summary": "Three plots drawn from vertex lists and coloured by crop.",
+          "features": [
+            "polygon mark",
+            "vertex arrays",
+            "colour by category"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "polygon/advanced-library-floor.json",
+          "tier": "advanced",
+          "title": "Floor plan of a library",
+          "summary": "Rooms as polygons with room-type colours, inside labels and hidden axes.",
+          "features": [
+            "floor plan",
+            "polygon labels",
+            "palette",
+            "hidden axes",
+            "equal units"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            520
+          ]
+        },
+        {
+          "file": "polygon/showcase-hex-districts.json",
+          "tier": "showcase",
+          "title": "Air quality by district",
+          "summary": "A hexagonal tile map: nineteen districts coloured by a sequential palette with district labels.",
+          "features": [
+            "hex tile map",
+            "computed vertices",
+            "sequential palette",
+            "inside labels",
+            "continuous legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            560
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treemap",
+      "title": "Treemap",
+      "symbol": "square.grid.2x2.fill",
+      "summary": "Treemap marks split a rectangle into nested tiles sized by value.",
+      "examples": [
+        {
+          "file": "treemap/simple-garden-beds.json",
+          "tier": "simple",
+          "title": "Garden beds by area",
+          "summary": "Six tiles sized by value from a one-level hierarchy.",
+          "features": [
+            "treemap mark",
+            "hierarchical data",
+            "value encoding"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "treemap/advanced-household-budget.json",
+          "tier": "advanced",
+          "title": "A household budget",
+          "summary": "Two levels with squarified tiles, padding, coloured parents and labels.",
+          "features": [
+            "two-level hierarchy",
+            "squarify layout",
+            "padding",
+            "colour by parent",
+            "legend"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "treemap/showcase-open-source-code.json",
+          "tier": "showcase",
+          "title": "Lines of code in an open-source project",
+          "summary": "Rounded tiles in the shared palette with name and size labels, generous padding and no legend.",
+          "features": [
+            "treemap",
+            "rounded tiles",
+            "palette",
+            "expression labels",
+            "binary tiling",
+            "paddingOuter"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "pack",
+      "title": "Circle packing",
+      "symbol": "circle.hexagongrid.fill",
+      "summary": "Pack marks nest circles sized by value inside their parents.",
+      "examples": [
+        {
+          "file": "pack/simple-fruit-bowl.json",
+          "tier": "simple",
+          "title": "A fruit stall's stock",
+          "summary": "Six circles sized by value inside one parent.",
+          "features": [
+            "pack mark",
+            "hierarchical data",
+            "value encoding"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "pack/advanced-orchestra-sections.json",
+          "tier": "advanced",
+          "title": "Musicians in a youth orchestra",
+          "summary": "Two levels: sections and instruments, with labels on the leaves and colour by depth.",
+          "features": [
+            "two-level packing",
+            "colour by depth",
+            "expression labels",
+            "padding",
+            "label wrapping"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            600
+          ]
+        },
+        {
+          "file": "pack/showcase-city-trees.json",
+          "tier": "showcase",
+          "title": "Street trees of a city",
+          "summary": "Tree families as translucent circles holding their species, in the shared palette with a family legend.",
+          "features": [
+            "two-level packing",
+            "colour by family",
+            "palette",
+            "expression opacity",
+            "label wrapping",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            720,
+            620
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partition",
+      "title": "Partition and sunburst",
+      "symbol": "circle.circle",
+      "summary": "Partition marks lay out a hierarchy as adjacent bands, as an icicle or, on a polar coordinate, a sunburst.",
+      "examples": [
+        {
+          "file": "partition/simple-kitchen-cupboard.json",
+          "tier": "simple",
+          "title": "What is in the kitchen cupboard",
+          "summary": "An icicle chart: the partition mark on a plain coordinate.",
+          "features": [
+            "partition mark",
+            "icicle layout",
+            "hierarchical data"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "partition/advanced-photo-library.json",
+          "tier": "advanced",
+          "title": "Space used by a photo library",
+          "summary": "A sunburst: the partition mark on a polar coordinate with inner radius and inside labels that hide when they do not fit.",
+          "features": [
+            "polar coordinate",
+            "sunburst",
+            "inside labels",
+            "overflowHide",
+            "innerRadius"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            560
+          ]
+        },
+        {
+          "file": "partition/showcase-conference-programme.json",
+          "tier": "showcase",
+          "title": "A conference programme",
+          "summary": "A sunburst in the shared palette with tracks, sessions and talks, rounded segments and a centre caption.",
+          "features": [
+            "sunburst",
+            "three levels",
+            "palette",
+            "centre text",
+            "rounded corners"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            600
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sankey",
+      "title": "Sankey",
+      "symbol": "arrow.triangle.branch",
+      "summary": "Sankey marks show flows between stages as links whose width is the quantity.",
+      "examples": [
+        {
+          "file": "sankey/simple-household-water.json",
+          "tier": "simple",
+          "title": "Where household water goes",
+          "summary": "Five flows from source to use with the sankey mark.",
+          "features": [
+            "sankey mark",
+            "links data"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "sankey/advanced-school-energy.json",
+          "tier": "advanced",
+          "title": "Energy flows of a school",
+          "summary": "Three stages of flow with node alignment, padding, bold labels and translucent links.",
+          "features": [
+            "multi-stage flow",
+            "nodeAlign",
+            "nodePadding",
+            "links coloured by source",
+            "link opacity"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "sankey/showcase-festival-visitors.json",
+          "tier": "showcase",
+          "title": "How festival visitors spent their evening",
+          "summary": "Flows from gate to stage to food court in the shared palette, with wide nodes, rounded labels and soft links.",
+          "features": [
+            "sankey",
+            "palette",
+            "links coloured by source",
+            "nodeWidth",
+            "linkFillOpacity",
+            "label spacing"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            500
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chord",
+      "title": "Chord",
+      "symbol": "circle.dashed.inset.filled",
+      "summary": "Chord marks connect groups around a circle with ribbons sized by flow.",
+      "examples": [
+        {
+          "file": "chord/simple-book-swaps.json",
+          "tier": "simple",
+          "title": "Book swaps between friends",
+          "summary": "Four people and the books they lent each other, with the chord mark.",
+          "features": [
+            "chord mark",
+            "links data"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "chord/advanced-student-exchange.json",
+          "tier": "advanced",
+          "title": "A student exchange network",
+          "summary": "Six universities with exchange flows, a custom colour range, label styling and node thickness.",
+          "features": [
+            "chord layout",
+            "nodeWidthRatio",
+            "colour range",
+            "label styling",
+            "link opacity"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            600
+          ]
+        },
+        {
+          "file": "chord/showcase-trade-winds.json",
+          "tier": "showcase",
+          "title": "Trade between island ports",
+          "summary": "A chord diagram of cargo between seven ports in the shared palette, with thick arcs and soft ribbons.",
+          "features": [
+            "chord",
+            "palette",
+            "thick nodes",
+            "soft ribbons",
+            "title and subtitle"
+          ],
+          "darkSafe": true,
+          "size": [
+            680,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "id": "force-graph",
+      "title": "Force graph",
+      "symbol": "point.3.filled.connected.trianglepath.dotted",
+      "summary": "Force graph marks place nodes with a force simulation; the bundled engine seeds it, so layouts repeat exactly.",
+      "examples": [
+        {
+          "file": "force-graph/simple-reading-club.json",
+          "tier": "simple",
+          "title": "A reading club's friendships",
+          "summary": "Seven members and who introduced whom, laid out by the force simulation.",
+          "features": [
+            "forceGraph mark",
+            "nodes and links",
+            "node labels",
+            "deterministic layout"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "force-graph/advanced-band-collaborations.json",
+          "tier": "advanced",
+          "title": "Collaborations in a local music scene",
+          "summary": "Twenty musicians coloured by genre and sized by how many people they have played with.",
+          "features": [
+            "node colour by group",
+            "node size by degree",
+            "node labels",
+            "link styling",
+            "inset"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "force-graph/showcase-package-dependencies.json",
+          "tier": "showcase",
+          "title": "Dependencies of an open-source toolkit",
+          "summary": "Packages sized by downloads and coloured by layer, with soft links and labels, in the shared palette.",
+          "features": [
+            "node size encoding",
+            "node colour by layer",
+            "palette",
+            "node labels",
+            "soft links",
+            "inset"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "title": "Tree",
+      "symbol": "list.bullet.indent",
+      "summary": "Tree marks lay out a hierarchy as nodes joined by smooth links, growing upwards or, transposed, left to right.",
+      "examples": [
+        {
+          "file": "tree/simple-family-recipes.json",
+          "tier": "simple",
+          "title": "Kinds of bread",
+          "summary": "A small hierarchy drawn by the tree mark in its default upward orientation, with node labels.",
+          "features": [
+            "tree mark",
+            "hierarchical data",
+            "node labels"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "tree/advanced-support-site.json",
+          "tier": "advanced",
+          "title": "Pages of a help centre",
+          "summary": "A left-to-right tree: the tree mark inside a view with a transposed coordinate, styled nodes and links.",
+          "features": [
+            "transpose coordinate",
+            "left-to-right layout",
+            "node styling",
+            "link styling",
+            "node labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            440
+          ]
+        },
+        {
+          "file": "tree/showcase-language-family.json",
+          "tier": "showcase",
+          "title": "A family of invented languages",
+          "summary": "An upward-growing family tree with nodes coloured by generation in the shared palette and bold labels.",
+          "features": [
+            "tree mark",
+            "node colour by depth",
+            "palette",
+            "node size",
+            "link styling"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauge",
+      "title": "Gauge",
+      "symbol": "gauge.with.dots.needle.67percent",
+      "summary": "Gauge marks show one value against a scale, with optional threshold bands.",
+      "examples": [
+        {
+          "file": "gauge/simple-reading-goal.json",
+          "tier": "simple",
+          "title": "Reading goal",
+          "summary": "One value out of a total with the default gauge.",
+          "features": [
+            "gauge mark",
+            "target and total"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "gauge/advanced-server-load.json",
+          "tier": "advanced",
+          "title": "Server load with thresholds",
+          "summary": "Three threshold bands with a custom colour range and a formatted centre text.",
+          "features": [
+            "thresholds",
+            "colour range",
+            "text content",
+            "pointer styling"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "gauge/showcase-air-quality.json",
+          "tier": "showcase",
+          "title": "Air quality index",
+          "summary": "A five-band gauge in a softened shared palette with rounded arcs and a large readout.",
+          "features": [
+            "five thresholds",
+            "palette",
+            "rounded arcs",
+            "custom text",
+            "pin styling"
+          ],
+          "darkSafe": true
+        }
+      ]
+    },
+    {
+      "id": "liquid",
+      "title": "Liquid fill",
+      "symbol": "drop.fill",
+      "summary": "Liquid marks show one share as a wave filling a shape.",
+      "examples": [
+        {
+          "file": "liquid/simple-water-tank.json",
+          "tier": "simple",
+          "title": "Rain tank level",
+          "summary": "One percentage in the default liquid shape.",
+          "features": [
+            "liquid mark",
+            "single value"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "liquid/advanced-fundraiser.json",
+          "tier": "advanced",
+          "title": "A fundraiser thermometer",
+          "summary": "A rectangular liquid with a tight outline, a custom colour, wave settings and text.",
+          "features": [
+            "rect shape",
+            "outline",
+            "wave length",
+            "content text",
+            "fill colour"
+          ],
+          "darkSafe": true,
+          "size": [
+            420,
+            480
+          ]
+        },
+        {
+          "file": "liquid/showcase-coffee-pin.json",
+          "tier": "showcase",
+          "title": "Today's coffee beans",
+          "summary": "A pin-shaped liquid in the shared palette with gradient fill, thick outline and a caption.",
+          "features": [
+            "pin shape",
+            "gradient fill",
+            "outline styling",
+            "content text",
+            "palette"
+          ],
+          "darkSafe": true,
+          "size": [
+            480,
+            520
+          ]
+        }
+      ]
+    },
+    {
+      "id": "facet",
+      "title": "Facets",
+      "symbol": "square.grid.3x2",
+      "summary": "FacetRect and repeatMatrix split data into small multiples that share scales.",
+      "examples": [
+        {
+          "file": "facet/simple-market-stalls.json",
+          "tier": "simple",
+          "title": "Sales at three markets",
+          "summary": "facetRect splits one bar chart into three columns by market.",
+          "features": [
+            "facetRect",
+            "small multiples",
+            "shared scales"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "facet/advanced-penguin-measurements.json",
+          "tier": "advanced",
+          "title": "Measurements of three penguin colonies",
+          "summary": "A repeatMatrix scatter-plot matrix of three measurements, coloured by colony.",
+          "features": [
+            "repeatMatrix",
+            "scatter-plot matrix",
+            "colour by group",
+            "palette",
+            "shared legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            720,
+            620
+          ]
+        },
+        {
+          "file": "facet/showcase-city-seasons.json",
+          "tier": "showcase",
+          "title": "Seasons in four cities",
+          "summary": "A 2 × 2 grid of temperature areas with facetRect rows and columns, the shared palette and per-panel colours.",
+          "features": [
+            "facetRect rows and columns",
+            "area and line layers",
+            "palette",
+            "shared y scale",
+            "mid-tone axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "title": "Layer and flex compositions",
+      "symbol": "rectangle.split.2x1",
+      "summary": "SpaceLayer stacks views on top of each other and spaceFlex places them side by side or in columns.",
+      "examples": [
+        {
+          "file": "composition/simple-two-panels.json",
+          "tier": "simple",
+          "title": "Two panels side by side",
+          "summary": "spaceFlex places a column chart and a line chart next to each other.",
+          "features": [
+            "spaceFlex",
+            "side by side"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "composition/advanced-cafe-week.json",
+          "tier": "advanced",
+          "title": "A week at a café",
+          "summary": "spaceFlex with ratios: a wide hourly line next to a narrow breakdown, with explicit mid-tone text so both read on dark backgrounds.",
+          "features": [
+            "spaceFlex ratio",
+            "nested views",
+            "explicit axis colours",
+            "palette",
+            "per-view titles"
+          ],
+          "darkSafe": true
+        },
+        {
+          "file": "composition/showcase-running-dashboard.json",
+          "tier": "showcase",
+          "title": "A runner's month",
+          "summary": "A small dashboard: spaceFlex columns and rows, with spaceLayer overlaying a donut on the distance chart, all in the shared palette.",
+          "features": [
+            "spaceFlex rows and columns",
+            "spaceLayer overlay",
+            "dashboard",
+            "palette",
+            "explicit text colours"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            600
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Resting heart rate after a 12-week running plan",
+    "subtitle": "Beats per minute, before and after"
+  },
+  "data": [
+    {
+      "name": "Ana",
+      "before": 72,
+      "after": 61
+    },
+    {
+      "name": "Ben",
+      "before": 68,
+      "after": 63
+    },
+    {
+      "name": "Chloé",
+      "before": 75,
+      "after": 66
+    },
+    {
+      "name": "Dev",
+      "before": 81,
+      "after": 70
+    },
+    {
+      "name": "Elif",
+      "before": 64,
+      "after": 58
+    },
+    {
+      "name": "Femi",
+      "before": 70,
+      "after": 64
+    },
+    {
+      "name": "Greta",
+      "before": 77,
+      "after": 65
+    },
+    {
+      "name": "Hugo",
+      "before": 66,
+      "after": 62
+    }
+  ],
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "y": {
+      "domain": [
+        55,
+        85
+      ]
+    },
+    "color": {
+      "domain": [
+        "Before",
+        "After"
+      ],
+      "range": [
+        "#F97362",
+        "#0D9488"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "bpm"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "link",
+      "encode": {
+        "x": "name",
+        "y": [
+          "before",
+          "after"
+        ]
+      },
+      "style": {
+        "stroke": "#64748B",
+        "strokeOpacity": 0.5,
+        "lineWidth": 3
+      }
+    },
+    {
+      "type": "point",
+      "data": [
+        {
+          "name": "Ana",
+          "when": "Before",
+          "bpm": 72
+        },
+        {
+          "name": "Ana",
+          "when": "After",
+          "bpm": 61
+        },
+        {
+          "name": "Ben",
+          "when": "Before",
+          "bpm": 68
+        },
+        {
+          "name": "Ben",
+          "when": "After",
+          "bpm": 63
+        },
+        {
+          "name": "Chloé",
+          "when": "Before",
+          "bpm": 75
+        },
+        {
+          "name": "Chloé",
+          "when": "After",
+          "bpm": 66
+        },
+        {
+          "name": "Dev",
+          "when": "Before",
+          "bpm": 81
+        },
+        {
+          "name": "Dev",
+          "when": "After",
+          "bpm": 70
+        },
+        {
+          "name": "Elif",
+          "when": "Before",
+          "bpm": 64
+        },
+        {
+          "name": "Elif",
+          "when": "After",
+          "bpm": 58
+        },
+        {
+          "name": "Femi",
+          "when": "Before",
+          "bpm": 70
+        },
+        {
+          "name": "Femi",
+          "when": "After",
+          "bpm": 64
+        },
+        {
+          "name": "Greta",
+          "when": "Before",
+          "bpm": 77
+        },
+        {
+          "name": "Greta",
+          "when": "After",
+          "bpm": 65
+        },
+        {
+          "name": "Hugo",
+          "when": "Before",
+          "bpm": 66
+        },
+        {
+          "name": "Hugo",
+          "when": "After",
+          "bpm": 62
+        }
+      ],
+      "encode": {
+        "x": "name",
+        "y": "bpm",
+        "color": "when",
+        "shape": "point"
+      },
+      "style": {
+        "r": 6,
+        "lineWidth": 0
+      }
+    }
+  ]
+}

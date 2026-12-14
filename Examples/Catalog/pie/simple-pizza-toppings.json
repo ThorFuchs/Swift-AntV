@@ -1,0 +1,34 @@
+{
+  "type": "interval",
+  "title": "Favourite pizza toppings",
+  "data": [
+    {
+      "topping": "Mushroom",
+      "votes": 34
+    },
+    {
+      "topping": "Olive",
+      "votes": 21
+    },
+    {
+      "topping": "Pepper",
+      "votes": 27
+    },
+    {
+      "topping": "Pineapple",
+      "votes": 18
+    }
+  ],
+  "encode": {
+    "y": "votes",
+    "color": "topping"
+  },
+  "transform": [
+    {
+      "type": "stackY"
+    }
+  ],
+  "coordinate": {
+    "type": "theta"
+  }
+}

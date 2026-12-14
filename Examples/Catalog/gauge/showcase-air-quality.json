@@ -1,0 +1,46 @@
+{
+  "type": "gauge",
+  "title": {
+    "title": "Air quality right now",
+    "subtitle": "Index for the city centre, 0 to 300"
+  },
+  "data": {
+    "value": {
+      "target": 112,
+      "total": 300,
+      "name": "AQI",
+      "thresholds": [
+        50,
+        100,
+        150,
+        200,
+        300
+      ]
+    }
+  },
+  "legend": false,
+  "scale": {
+    "color": {
+      "range": [
+        "#0D9488",
+        "#14B8A6",
+        "#F59E0B",
+        "#F97362",
+        "#E11D48"
+      ]
+    }
+  },
+  "style": {
+    "arcLineWidth": 0,
+    "arcRadius": 6,
+    "textContent": "{'112 · moderate'}",
+    "textFontSize": 24,
+    "textFontWeight": "bold",
+    "textFill": "#F59E0B",
+    "pointerStroke": "#64748B",
+    "pointerLineWidth": 3,
+    "pinStroke": "#64748B",
+    "pinFill": "#F59E0B",
+    "pinR": 8
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "type": "cell",
+  "title": "Gym check-ins by day and time",
+  "data": [
+    {
+      "day": "Mon",
+      "slot": "Morning",
+      "visits": 42
+    },
+    {
+      "day": "Mon",
+      "slot": "Midday",
+      "visits": 18
+    },
+    {
+      "day": "Mon",
+      "slot": "Evening",
+      "visits": 65
+    },
+    {
+      "day": "Mon",
+      "slot": "Late",
+      "visits": 12
+    },
+    {
+      "day": "Tue",
+      "slot": "Morning",
+      "visits": 38
+    },
+    {
+      "day": "Tue",
+      "slot": "Midday",
+      "visits": 22
+    },
+    {
+      "day": "Tue",
+      "slot": "Evening",
+      "visits": 71
+    },
+    {
+      "day": "Tue",
+      "slot": "Late",
+      "visits": 15
+    },
+    {
+      "day": "Wed",
+      "slot": "Morning",
+      "visits": 35
+    },
+    {
+      "day": "Wed",
+      "slot": "Midday",
+      "visits": 20
+    },
+    {
+      "day": "Wed",
+      "slot": "Evening",
+      "visits": 58
+    },
+    {
+      "day": "Wed",
+      "slot": "Late",
+      "visits": 11
+    },
+    {
+      "day": "Thu",
+      "slot": "Morning",
+      "visits": 40
+    },
+    {
+      "day": "Thu",
+      "slot": "Midday",
+      "visits": 24
+    },
+    {
+      "day": "Thu",
+      "slot": "Evening",
+      "visits": 66
+    },
+    {
+      "day": "Thu",
+      "slot": "Late",
+      "visits": 19
+    },
+    {
+      "day": "Fri",
+      "slot": "Morning",
+      "visits": 30
+    },
+    {
+      "day": "Fri",
+      "slot": "Midday",
+      "visits": 31
+    },
+    {
+      "day": "Fri",
+      "slot": "Evening",
+      "visits": 44
+    },
+    {
+      "day": "Fri",
+      "slot": "Late",
+      "visits": 25
+    }
+  ],
+  "encode": {
+    "x": "day",
+    "y": "slot",
+    "color": "visits"
+  },
+  "legend": {
+    "color": {
+      "title": false
+    }
+  }
+}

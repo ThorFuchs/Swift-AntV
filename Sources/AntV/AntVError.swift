@@ -8,7 +8,8 @@ import Foundation
 public enum AntVError: Error, Sendable, Equatable {
     /// The chart was rejected: it isn't valid JSON or a JSON object, refers to
     /// an external resource, uses a mark or data source that can't render
-    /// offline, or G2 couldn't build it.
+    /// offline, or G2 couldn't build or draw it (including errors G2 raises
+    /// while it finishes drawing after its render resolved).
     ///
     /// The diagnostic contains the reason and, for JSON and rejected values, the position.
     case parse(AntVDiagnostic)

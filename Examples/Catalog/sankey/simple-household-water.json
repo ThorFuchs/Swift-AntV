@@ -1,0 +1,35 @@
+{
+  "type": "sankey",
+  "title": "Household water per day (litres)",
+  "data": {
+    "value": {
+      "links": [
+        {
+          "source": "Mains",
+          "target": "Kitchen",
+          "value": 40
+        },
+        {
+          "source": "Mains",
+          "target": "Bathroom",
+          "value": 90
+        },
+        {
+          "source": "Rain barrel",
+          "target": "Garden",
+          "value": 30
+        },
+        {
+          "source": "Mains",
+          "target": "Garden",
+          "value": 10
+        },
+        {
+          "source": "Mains",
+          "target": "Laundry",
+          "value": 25
+        }
+      ]
+    }
+  }
+}

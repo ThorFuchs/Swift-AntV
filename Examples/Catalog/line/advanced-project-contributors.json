@@ -1,0 +1,248 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Monthly active contributors",
+    "subtitle": "Three open-source projects, 2026"
+  },
+  "data": [
+    {
+      "month": "Jan",
+      "project": "Lattice",
+      "people": 42
+    },
+    {
+      "month": "Feb",
+      "project": "Lattice",
+      "people": 45
+    },
+    {
+      "month": "Mar",
+      "project": "Lattice",
+      "people": 51
+    },
+    {
+      "month": "Apr",
+      "project": "Lattice",
+      "people": 49
+    },
+    {
+      "month": "May",
+      "project": "Lattice",
+      "people": 58
+    },
+    {
+      "month": "Jun",
+      "project": "Lattice",
+      "people": 63
+    },
+    {
+      "month": "Jul",
+      "project": "Lattice",
+      "people": 61
+    },
+    {
+      "month": "Aug",
+      "project": "Lattice",
+      "people": 70
+    },
+    {
+      "month": "Sep",
+      "project": "Lattice",
+      "people": 76
+    },
+    {
+      "month": "Oct",
+      "project": "Lattice",
+      "people": 81
+    },
+    {
+      "month": "Nov",
+      "project": "Lattice",
+      "people": 79
+    },
+    {
+      "month": "Dec",
+      "project": "Lattice",
+      "people": 88
+    },
+    {
+      "month": "Jan",
+      "project": "Quill",
+      "people": 65
+    },
+    {
+      "month": "Feb",
+      "project": "Quill",
+      "people": 62
+    },
+    {
+      "month": "Mar",
+      "project": "Quill",
+      "people": 60
+    },
+    {
+      "month": "Apr",
+      "project": "Quill",
+      "people": 64
+    },
+    {
+      "month": "May",
+      "project": "Quill",
+      "people": 61
+    },
+    {
+      "month": "Jun",
+      "project": "Quill",
+      "people": 57
+    },
+    {
+      "month": "Jul",
+      "project": "Quill",
+      "people": 55
+    },
+    {
+      "month": "Aug",
+      "project": "Quill",
+      "people": 58
+    },
+    {
+      "month": "Sep",
+      "project": "Quill",
+      "people": 54
+    },
+    {
+      "month": "Oct",
+      "project": "Quill",
+      "people": 52
+    },
+    {
+      "month": "Nov",
+      "project": "Quill",
+      "people": 50
+    },
+    {
+      "month": "Dec",
+      "project": "Quill",
+      "people": 49
+    },
+    {
+      "month": "Jan",
+      "project": "Harbor",
+      "people": 12
+    },
+    {
+      "month": "Feb",
+      "project": "Harbor",
+      "people": 15
+    },
+    {
+      "month": "Mar",
+      "project": "Harbor",
+      "people": 19
+    },
+    {
+      "month": "Apr",
+      "project": "Harbor",
+      "people": 26
+    },
+    {
+      "month": "May",
+      "project": "Harbor",
+      "people": 31
+    },
+    {
+      "month": "Jun",
+      "project": "Harbor",
+      "people": 38
+    },
+    {
+      "month": "Jul",
+      "project": "Harbor",
+      "people": 47
+    },
+    {
+      "month": "Aug",
+      "project": "Harbor",
+      "people": 52
+    },
+    {
+      "month": "Sep",
+      "project": "Harbor",
+      "people": 60
+    },
+    {
+      "month": "Oct",
+      "project": "Harbor",
+      "people": 64
+    },
+    {
+      "month": "Nov",
+      "project": "Harbor",
+      "people": 71
+    },
+    {
+      "month": "Dec",
+      "project": "Harbor",
+      "people": 77
+    }
+  ],
+  "encode": {
+    "x": "month",
+    "y": "people",
+    "color": "project"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#F97362",
+        "#0D9488"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Contributors"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "line",
+      "encode": {
+        "shape": "smooth"
+      },
+      "style": {
+        "lineWidth": 2
+      },
+      "labels": [
+        {
+          "text": "project",
+          "selector": "last",
+          "position": "right",
+          "textAlign": "start",
+          "dx": 8,
+          "fontSize": 11,
+          "fontWeight": "bold"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "encode": {
+        "shape": "point"
+      },
+      "style": {
+        "r": 3
+      }
+    }
+  ]
+}

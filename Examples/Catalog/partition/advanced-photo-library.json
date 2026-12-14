@@ -1,0 +1,123 @@
+{
+  "type": "partition",
+  "title": {
+    "title": "Space used by a photo library",
+    "subtitle": "Gigabytes by year and album"
+  },
+  "data": [
+    {
+      "name": "Library",
+      "value": 178,
+      "children": [
+        {
+          "name": "2023",
+          "value": 55,
+          "children": [
+            {
+              "name": "Iceland trip",
+              "value": 18
+            },
+            {
+              "name": "Wedding",
+              "value": 26
+            },
+            {
+              "name": "Everyday",
+              "value": 11
+            }
+          ]
+        },
+        {
+          "name": "2024",
+          "value": 42,
+          "children": [
+            {
+              "name": "Garden",
+              "value": 7
+            },
+            {
+              "name": "Concerts",
+              "value": 14
+            },
+            {
+              "name": "Everyday",
+              "value": 12
+            },
+            {
+              "name": "Bike tour",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "name": "2025",
+          "value": 53,
+          "children": [
+            {
+              "name": "New baby",
+              "value": 38
+            },
+            {
+              "name": "Everyday",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "name": "2026",
+          "value": 28,
+          "children": [
+            {
+              "name": "Coast walk",
+              "value": 12
+            },
+            {
+              "name": "School play",
+              "value": 6
+            },
+            {
+              "name": "Everyday",
+              "value": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "encode": {
+    "value": "value",
+    "name": "name"
+  },
+  "axis": false,
+  "legend": false,
+  "coordinate": {
+    "type": "polar",
+    "innerRadius": 0.25
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ]
+    }
+  },
+  "labels": [
+    {
+      "text": "name",
+      "position": "inside",
+      "fontSize": 10,
+      "fill": "#ffffff",
+      "transform": [
+        {
+          "type": "overflowHide"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "inset": 0.6
+  }
+}

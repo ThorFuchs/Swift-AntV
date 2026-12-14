@@ -8,7 +8,11 @@ Renders throw ``AntVError``:
 
 - ``AntVError/parse(_:)``: the chart isn't a JSON object, refers to an
   external resource, uses a mark or data source that can't render offline,
-  or G2 couldn't build it.
+  or G2 couldn't build or draw it. G2 draws some parts of a chart after its
+  render has finished; an error there (an unknown shape, an expression G2
+  can't evaluate) fails the render too, with a message that starts
+  `G2 failed while drawing the chart:`, instead of returning a chart with a
+  mark missing.
 - ``AntVError/tooLong``: the source exceeds ``G2Renderer/maximumSourceLength``.
 - ``AntVError/invalidOptions(_:)``: an invalid size, ID prefix or PNG scale.
 - ``AntVError/engine(_:)``: JavaScriptCore or VectorKit failed.

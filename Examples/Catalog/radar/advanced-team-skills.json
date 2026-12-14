@@ -1,0 +1,185 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Team skill profiles",
+    "subtitle": "Self-assessed, 0 to 10"
+  },
+  "data": [
+    {
+      "team": "Atlas",
+      "skill": "Frontend",
+      "score": 8
+    },
+    {
+      "team": "Atlas",
+      "skill": "Backend",
+      "score": 5
+    },
+    {
+      "team": "Atlas",
+      "skill": "Data",
+      "score": 4
+    },
+    {
+      "team": "Atlas",
+      "skill": "Testing",
+      "score": 7
+    },
+    {
+      "team": "Atlas",
+      "skill": "Design",
+      "score": 8
+    },
+    {
+      "team": "Atlas",
+      "skill": "Operations",
+      "score": 3
+    },
+    {
+      "team": "Atlas",
+      "skill": "Security",
+      "score": 4
+    },
+    {
+      "team": "Borealis",
+      "skill": "Frontend",
+      "score": 4
+    },
+    {
+      "team": "Borealis",
+      "skill": "Backend",
+      "score": 9
+    },
+    {
+      "team": "Borealis",
+      "skill": "Data",
+      "score": 7
+    },
+    {
+      "team": "Borealis",
+      "skill": "Testing",
+      "score": 6
+    },
+    {
+      "team": "Borealis",
+      "skill": "Design",
+      "score": 2
+    },
+    {
+      "team": "Borealis",
+      "skill": "Operations",
+      "score": 8
+    },
+    {
+      "team": "Borealis",
+      "skill": "Security",
+      "score": 7
+    },
+    {
+      "team": "Cirrus",
+      "skill": "Frontend",
+      "score": 6
+    },
+    {
+      "team": "Cirrus",
+      "skill": "Backend",
+      "score": 6
+    },
+    {
+      "team": "Cirrus",
+      "skill": "Data",
+      "score": 9
+    },
+    {
+      "team": "Cirrus",
+      "skill": "Testing",
+      "score": 5
+    },
+    {
+      "team": "Cirrus",
+      "skill": "Design",
+      "score": 5
+    },
+    {
+      "team": "Cirrus",
+      "skill": "Operations",
+      "score": 6
+    },
+    {
+      "team": "Cirrus",
+      "skill": "Security",
+      "score": 3
+    }
+  ],
+  "encode": {
+    "x": "skill",
+    "y": "score",
+    "color": "team"
+  },
+  "coordinate": {
+    "type": "polar"
+  },
+  "scale": {
+    "x": {
+      "padding": 0.5,
+      "align": 0
+    },
+    "y": {
+      "domain": [
+        0,
+        10
+      ],
+      "tickCount": 5
+    },
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#F97362",
+        "#0D9488"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "grid": true,
+      "gridLineDash": [
+        0,
+        0
+      ]
+    },
+    "y": {
+      "title": false,
+      "zIndex": 1,
+      "grid": true,
+      "gridConnect": "line",
+      "label": false
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "bottom",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "style": {
+        "fillOpacity": 0.15
+      }
+    },
+    {
+      "type": "line",
+      "style": {
+        "lineWidth": 2
+      }
+    },
+    {
+      "type": "point",
+      "style": {
+        "r": 3
+      }
+    }
+  ]
+}

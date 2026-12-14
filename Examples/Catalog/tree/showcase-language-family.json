@@ -1,0 +1,128 @@
+{
+  "type": "view",
+  "title": {
+    "title": "The Elarin language family",
+    "subtitle": "Branches and daughter languages of a constructed-language project, growing from the proto-language"
+  },
+  "insetTop": 28,
+  "insetLeft": 30,
+  "insetRight": 30,
+  "children": [
+    {
+      "type": "tree",
+      "data": {
+        "value": {
+          "name": "Proto-Elarin",
+          "children": [
+            {
+              "name": "Northern",
+              "children": [
+                {
+                  "name": "Vessic",
+                  "children": [
+                    {
+                      "name": "Vesk"
+                    },
+                    {
+                      "name": "Lirr"
+                    }
+                  ]
+                },
+                {
+                  "name": "Torran"
+                },
+                {
+                  "name": "Ul"
+                }
+              ]
+            },
+            {
+              "name": "Coastal",
+              "children": [
+                {
+                  "name": "Marisk"
+                },
+                {
+                  "name": "Sennai",
+                  "children": [
+                    {
+                      "name": "Osse"
+                    },
+                    {
+                      "name": "Penn"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Highland",
+              "children": [
+                {
+                  "name": "Krev"
+                },
+                {
+                  "name": "Odhra"
+                },
+                {
+                  "name": "Pell"
+                },
+                {
+                  "name": "Zun"
+                }
+              ]
+            },
+            {
+              "name": "Isolates",
+              "children": [
+                {
+                  "name": "Quen"
+                },
+                {
+                  "name": "Ristel"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "encode": {
+        "nodeSize": 9,
+        "nodeColor": "depth"
+      },
+      "scale": {
+        "nodeColor": {
+          "type": "ordinal",
+          "domain": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "range": [
+            "#F97362",
+            "#4F46E5",
+            "#0D9488",
+            "#0EA5E9"
+          ]
+        }
+      },
+      "style": {
+        "linkStroke": "#8B5CF6",
+        "linkStrokeOpacity": 0.45,
+        "linkLineWidth": 2.5,
+        "nodeLineWidth": 0
+      },
+      "nodeLabels": [
+        {
+          "text": "name",
+          "dy": -14,
+          "textAlign": "center",
+          "fontSize": 11,
+          "fill": "#64748B",
+          "fontWeight": "bold"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "type": "polygon",
+  "title": {
+    "title": "Ground floor of the town library",
+    "subtitle": "Rooms coloured by use"
+  },
+  "data": [
+    {
+      "room": "Lending hall",
+      "use": "Books",
+      "x": [
+        0,
+        14,
+        14,
+        0
+      ],
+      "y": [
+        0,
+        0,
+        8,
+        8
+      ]
+    },
+    {
+      "room": "Children's corner",
+      "use": "Families",
+      "x": [
+        14,
+        22,
+        22,
+        14
+      ],
+      "y": [
+        0,
+        0,
+        6,
+        6
+      ]
+    },
+    {
+      "room": "Café",
+      "use": "Social",
+      "x": [
+        14,
+        22,
+        22,
+        14
+      ],
+      "y": [
+        6,
+        6,
+        10,
+        10
+      ]
+    },
+    {
+      "room": "Study room",
+      "use": "Quiet",
+      "x": [
+        0,
+        7,
+        7,
+        0
+      ],
+      "y": [
+        8,
+        8,
+        14,
+        14
+      ]
+    },
+    {
+      "room": "Archive",
+      "use": "Staff",
+      "x": [
+        7,
+        11,
+        11,
+        7
+      ],
+      "y": [
+        8,
+        8,
+        14,
+        14
+      ]
+    },
+    {
+      "room": "Maker space",
+      "use": "Social",
+      "x": [
+        11,
+        14,
+        14,
+        22,
+        22,
+        11
+      ],
+      "y": [
+        8,
+        8,
+        10,
+        10,
+        14,
+        14
+      ]
+    }
+  ],
+  "encode": {
+    "x": "x",
+    "y": "y",
+    "color": "use"
+  },
+  "scale": {
+    "x": {
+      "domain": [
+        0,
+        22
+      ]
+    },
+    "y": {
+      "domain": [
+        0,
+        14
+      ]
+    },
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#F59E0B",
+        "#F97362",
+        "#0D9488",
+        "#64748B"
+      ]
+    }
+  },
+  "axis": false,
+  "legend": {
+    "color": {
+      "position": "bottom",
+      "title": false
+    }
+  },
+  "style": {
+    "fillOpacity": 0.85,
+    "stroke": "#ffffff",
+    "lineWidth": 3
+  },
+  "labels": [
+    {
+      "text": "room",
+      "position": "inside",
+      "fill": "#ffffff",
+      "fontSize": 12,
+      "fontWeight": "bold"
+    }
+  ]
+}

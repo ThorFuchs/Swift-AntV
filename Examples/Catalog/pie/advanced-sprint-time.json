@@ -1,0 +1,104 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Where a two-week sprint goes",
+    "subtitle": "Hours logged by a team of six"
+  },
+  "coordinate": {
+    "type": "theta",
+    "innerRadius": 0.6,
+    "outerRadius": 0.78
+  },
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "activity": "Building features",
+          "hours": 212
+        },
+        {
+          "activity": "Code review",
+          "hours": 74
+        },
+        {
+          "activity": "Meetings",
+          "hours": 58
+        },
+        {
+          "activity": "Bug fixing",
+          "hours": 66
+        },
+        {
+          "activity": "Planning",
+          "hours": 30
+        },
+        {
+          "activity": "Learning",
+          "hours": 40
+        }
+      ],
+      "encode": {
+        "y": "hours",
+        "color": "activity"
+      },
+      "transform": [
+        {
+          "type": "stackY"
+        }
+      ],
+      "scale": {
+        "color": {
+          "range": [
+            "#4F46E5",
+            "#0D9488",
+            "#F97362",
+            "#F59E0B",
+            "#8B5CF6",
+            "#0EA5E9",
+            "#E11D48"
+          ]
+        }
+      },
+      "legend": false,
+      "style": {
+        "inset": 1,
+        "radius": 4
+      },
+      "labels": [
+        {
+          "text": "{a.activity + ': ' + a.hours + ' h'}",
+          "position": "outside",
+          "connector": true,
+          "fontSize": 11
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "480 h",
+        "x": "50%",
+        "y": "50%",
+        "fontSize": 28,
+        "fontWeight": "bold",
+        "fill": "#6366F1",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "per sprint",
+        "x": "50%",
+        "y": "50%",
+        "fontSize": 12,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top",
+        "dy": 4
+      }
+    }
+  ]
+}

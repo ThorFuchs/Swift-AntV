@@ -1,0 +1,30 @@
+{
+  "type": "interval",
+  "title": "Library loans by genre",
+  "data": [
+    {
+      "genre": "Mystery",
+      "loans": 412
+    },
+    {
+      "genre": "Fantasy",
+      "loans": 356
+    },
+    {
+      "genre": "Biography",
+      "loans": 198
+    },
+    {
+      "genre": "Cooking",
+      "loans": 264
+    },
+    {
+      "genre": "Travel",
+      "loans": 147
+    }
+  ],
+  "encode": {
+    "x": "genre",
+    "y": "loans"
+  }
+}

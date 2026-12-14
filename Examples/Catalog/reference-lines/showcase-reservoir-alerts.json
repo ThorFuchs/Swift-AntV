@@ -1,0 +1,354 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Upper Fenwick reservoir, 2026",
+    "subtitle": "Weekly level as a share of capacity, with the drought plan's alert stages"
+  },
+  "data": [
+    {
+      "week": 1,
+      "level": 0.86
+    },
+    {
+      "week": 2,
+      "level": 0.893
+    },
+    {
+      "week": 3,
+      "level": 0.888
+    },
+    {
+      "week": 4,
+      "level": 0.888
+    },
+    {
+      "week": 5,
+      "level": 0.915
+    },
+    {
+      "week": 6,
+      "level": 0.922
+    },
+    {
+      "week": 7,
+      "level": 0.897
+    },
+    {
+      "week": 8,
+      "level": 0.893
+    },
+    {
+      "week": 9,
+      "level": 0.905
+    },
+    {
+      "week": 10,
+      "level": 0.884
+    },
+    {
+      "week": 11,
+      "level": 0.846
+    },
+    {
+      "week": 12,
+      "level": 0.837
+    },
+    {
+      "week": 13,
+      "level": 0.831
+    },
+    {
+      "week": 14,
+      "level": 0.787
+    },
+    {
+      "week": 15,
+      "level": 0.746
+    },
+    {
+      "week": 16,
+      "level": 0.735
+    },
+    {
+      "week": 17,
+      "level": 0.71
+    },
+    {
+      "week": 18,
+      "level": 0.655
+    },
+    {
+      "week": 19,
+      "level": 0.619
+    },
+    {
+      "week": 20,
+      "level": 0.608
+    },
+    {
+      "week": 21,
+      "level": 0.571
+    },
+    {
+      "week": 22,
+      "level": 0.517
+    },
+    {
+      "week": 23,
+      "level": 0.495
+    },
+    {
+      "week": 24,
+      "level": 0.486
+    },
+    {
+      "week": 25,
+      "level": 0.445
+    },
+    {
+      "week": 26,
+      "level": 0.405
+    },
+    {
+      "week": 27,
+      "level": 0.403
+    },
+    {
+      "week": 28,
+      "level": 0.396
+    },
+    {
+      "week": 29,
+      "level": 0.361
+    },
+    {
+      "week": 30,
+      "level": 0.346
+    },
+    {
+      "week": 31,
+      "level": 0.362
+    },
+    {
+      "week": 32,
+      "level": 0.36
+    },
+    {
+      "week": 33,
+      "level": 0.339
+    },
+    {
+      "week": 34,
+      "level": 0.352
+    },
+    {
+      "week": 35,
+      "level": 0.382
+    },
+    {
+      "week": 36,
+      "level": 0.385
+    },
+    {
+      "week": 37,
+      "level": 0.385
+    },
+    {
+      "week": 38,
+      "level": 0.421
+    },
+    {
+      "week": 39,
+      "level": 0.459
+    },
+    {
+      "week": 40,
+      "level": 0.466
+    },
+    {
+      "week": 41,
+      "level": 0.486
+    },
+    {
+      "week": 42,
+      "level": 0.539
+    },
+    {
+      "week": 43,
+      "level": 0.574
+    },
+    {
+      "week": 44,
+      "level": 0.585
+    },
+    {
+      "week": 45,
+      "level": 0.622
+    },
+    {
+      "week": 46,
+      "level": 0.677
+    },
+    {
+      "week": 47,
+      "level": 0.702
+    },
+    {
+      "week": 48,
+      "level": 0.715
+    },
+    {
+      "week": 49,
+      "level": 0.759
+    },
+    {
+      "week": 50,
+      "level": 0.804
+    },
+    {
+      "week": 51,
+      "level": 0.813
+    },
+    {
+      "week": 52,
+      "level": 0.825
+    }
+  ],
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        1
+      ]
+    },
+    "x": {
+      "nice": false
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Week"
+    },
+    "y": {
+      "title": false,
+      "labelFormatter": ".0%",
+      "gridLineDash": [
+        2,
+        4
+      ]
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "encode": {
+        "x": "week",
+        "y": "level",
+        "shape": "smooth"
+      },
+      "style": {
+        "fill": "l(270) 0:rgba(14,165,233,0.05) 1:rgba(14,165,233,0.45)"
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "week",
+        "y": "level",
+        "shape": "smooth"
+      },
+      "style": {
+        "stroke": "#0EA5E9",
+        "lineWidth": 2.5
+      }
+    },
+    {
+      "type": "lineY",
+      "data": [
+        {
+          "level": 0.7,
+          "stage": "Stage 1: appeal to save water",
+          "c": "a"
+        },
+        {
+          "level": 0.55,
+          "stage": "Stage 2: hosepipe ban",
+          "c": "b"
+        },
+        {
+          "level": 0.4,
+          "stage": "Stage 3: drought order",
+          "c": "c"
+        }
+      ],
+      "encode": {
+        "y": "level",
+        "color": "c"
+      },
+      "scale": {
+        "color": {
+          "domain": [
+            "a",
+            "b",
+            "c"
+          ],
+          "range": [
+            "#F59E0B",
+            "#F97362",
+            "#E11D48"
+          ]
+        }
+      },
+      "legend": false,
+      "style": {
+        "lineDash": [
+          5,
+          4
+        ],
+        "lineWidth": 1.5,
+        "strokeOpacity": 1
+      },
+      "labels": [
+        {
+          "text": "stage",
+          "position": "right",
+          "textAlign": "end",
+          "dx": -4,
+          "dy": -8,
+          "fontSize": 11,
+          "fontWeight": "bold",
+          "fillOpacity": 1,
+          "fill": "{a.c === 'a' ? '#D97706' : a.c === 'b' ? '#F97362' : '#F43F5E'}"
+        }
+      ]
+    },
+    {
+      "type": "lineX",
+      "data": [
+        {
+          "week": 26,
+          "t": "Drought declared, week 26"
+        }
+      ],
+      "encode": {
+        "x": "week"
+      },
+      "style": {
+        "stroke": "#64748B",
+        "lineWidth": 1
+      },
+      "labels": [
+        {
+          "text": "t",
+          "position": "bottom",
+          "textAlign": "center",
+          "dy": -14,
+          "fill": "#64748B",
+          "fillOpacity": 1,
+          "fontSize": 11,
+          "fontWeight": "bold"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "type": "forceGraph",
+  "title": "Who introduced whom to the reading club",
+  "data": {
+    "value": {
+      "nodes": [
+        {
+          "id": "Ines"
+        },
+        {
+          "id": "Jon"
+        },
+        {
+          "id": "Kai"
+        },
+        {
+          "id": "Lena"
+        },
+        {
+          "id": "Milo"
+        },
+        {
+          "id": "Nora"
+        },
+        {
+          "id": "Omar"
+        }
+      ],
+      "links": [
+        {
+          "source": "Ines",
+          "target": "Jon"
+        },
+        {
+          "source": "Ines",
+          "target": "Kai"
+        },
+        {
+          "source": "Jon",
+          "target": "Lena"
+        },
+        {
+          "source": "Kai",
+          "target": "Milo"
+        },
+        {
+          "source": "Kai",
+          "target": "Nora"
+        },
+        {
+          "source": "Nora",
+          "target": "Omar"
+        }
+      ]
+    }
+  },
+  "encode": {
+    "nodeColor": "id"
+  },
+  "insetTop": 30,
+  "insetBottom": 20,
+  "insetLeft": 30,
+  "insetRight": 30,
+  "nodeLabels": [
+    {
+      "text": "id",
+      "dy": -12,
+      "textAlign": "center"
+    }
+  ]
+}

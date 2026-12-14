@@ -1,0 +1,76 @@
+{
+  "type": "interval",
+  "title": "Energy mix by season (GWh)",
+  "data": [
+    {
+      "season": "Spring",
+      "source": "Solar",
+      "gwh": 42
+    },
+    {
+      "season": "Spring",
+      "source": "Wind",
+      "gwh": 55
+    },
+    {
+      "season": "Spring",
+      "source": "Hydro",
+      "gwh": 30
+    },
+    {
+      "season": "Summer",
+      "source": "Solar",
+      "gwh": 68
+    },
+    {
+      "season": "Summer",
+      "source": "Wind",
+      "gwh": 38
+    },
+    {
+      "season": "Summer",
+      "source": "Hydro",
+      "gwh": 22
+    },
+    {
+      "season": "Autumn",
+      "source": "Solar",
+      "gwh": 31
+    },
+    {
+      "season": "Autumn",
+      "source": "Wind",
+      "gwh": 61
+    },
+    {
+      "season": "Autumn",
+      "source": "Hydro",
+      "gwh": 28
+    },
+    {
+      "season": "Winter",
+      "source": "Solar",
+      "gwh": 12
+    },
+    {
+      "season": "Winter",
+      "source": "Wind",
+      "gwh": 74
+    },
+    {
+      "season": "Winter",
+      "source": "Hydro",
+      "gwh": 35
+    }
+  ],
+  "encode": {
+    "x": "season",
+    "y": "gwh",
+    "color": "source"
+  },
+  "transform": [
+    {
+      "type": "stackY"
+    }
+  ]
+}

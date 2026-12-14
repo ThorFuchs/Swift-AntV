@@ -1,0 +1,77 @@
+{
+  "type": "view",
+  "title": "Kinds of bread",
+  "insetTop": 24,
+  "insetLeft": 30,
+  "insetRight": 30,
+  "children": [
+    {
+      "type": "tree",
+      "data": {
+        "value": {
+          "name": "Bread",
+          "children": [
+            {
+              "name": "Yeasted",
+              "children": [
+                {
+                  "name": "Sandwich loaf"
+                },
+                {
+                  "name": "Brioche"
+                },
+                {
+                  "name": "Focaccia"
+                }
+              ]
+            },
+            {
+              "name": "Sourdough",
+              "children": [
+                {
+                  "name": "Country loaf"
+                },
+                {
+                  "name": "Rye"
+                }
+              ]
+            },
+            {
+              "name": "Quick breads",
+              "children": [
+                {
+                  "name": "Soda bread"
+                },
+                {
+                  "name": "Cornbread"
+                },
+                {
+                  "name": "Scones"
+                }
+              ]
+            },
+            {
+              "name": "Flatbreads",
+              "children": [
+                {
+                  "name": "Naan"
+                },
+                {
+                  "name": "Tortilla"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "nodeLabels": [
+        {
+          "text": "name",
+          "dy": -10,
+          "textAlign": "center",
+          "fontSize": 11
+        }
+      ]
+    }
+  ]
+}

@@ -16,6 +16,9 @@ struct EngineTests {
         #expect(!drawing.svg.contains(#"font-family="sans-serif""#))
         let ids = drawing.svg.matches(of: /\sid="([^"]*)"/).map { String($0.output.1) }
         #expect(ids.allSatisfy { $0.hasPrefix("t-") })
+        #expect(Set(ids).count == ids.count, "IDs are unique")
+        let references = drawing.svg.matches(of: /(?:url\(#|href="#)([^")]*)/).map { String($0.output.1) }
+        #expect(references.allSatisfy(Set(ids).contains), "references point to elements")
     }
 
     @Test("Output is deterministic and independent of earlier renders")
@@ -83,6 +86,49 @@ struct EngineTests {
         } catch {
             Issue.record("unexpected \(error)")
         }
+    }
+
+    @Test("Connectors and badge labels draw their markers")
+    func markers() throws {
+        let connector = #"{"type": "view", "data": [{"x": "A", "y": 10}, {"x": "B", "y": 20}], "children": [{"type": "interval", "encode": {"x": "x", "y": "y"}}, {"type": "connector", "data": [{"x1": "A", "x2": "B", "y1": 10, "y2": 20}], "encode": {"x": ["x1", "x2"], "y": ["y1", "y2"]}, "labels": [{"text": "+100%"}]}]}"#
+        #expect(try engine.svg(connector).svg.contains("+100%"))
+        let badge = #"{"type": "text", "data": [{"a": "A", "b": 3}], "encode": {"x": "a", "y": "b", "text": "a"}, "style": {"shape": "badge"}}"#
+        _ = try engine.svg(badge)
+    }
+
+    @Test("Errors after G2's render promise resolves fail the render")
+    func lateErrors() {
+        let arrow = #"{"type": "link", "data": [{"x": 1, "y": 1, "x1": 2, "y1": 2}], "encode": {"x": ["x", "x1"], "y": ["y", "y1"]}, "style": {"shape": "arrow"}}"#
+        do {
+            _ = try engine.svg(arrow)
+            Issue.record("expected a parse error")
+        } catch AntVError.parse(let diagnostic) {
+            #expect(diagnostic.message.contains("Unknown Component: shape.link.arrow"), "\(diagnostic)")
+        } catch {
+            Issue.record("unexpected \(error)")
+        }
+        #expect(throws: Never.self) { try engine.svg(Samples.bar.source) }
+    }
+
+    @Test("Themes reach composite children, text marks and legend titles")
+    func themesInComposites() throws {
+        let nearBlack = #"fill="rgba(29,33,41,1)""#
+        let panel = #"{"type": "interval", "data": [{"a": "A", "b": 3}, {"a": "B", "b": 5}], "encode": {"x": "a", "y": "b"}}"#
+        let panels = #"{"type": "spaceFlex", "children": [\#(panel), \#(panel)]}"#
+        let composed = try engine.svg(panels, options: G2Options(theme: .dark)).svg
+        #expect(!composed.contains(nearBlack), "composite children are dark")
+        let own = #"{"type": "spaceFlex", "children": [\#(panel), {"type": "interval", "theme": {"type": "light"}, "data": [{"a": "A", "b": 3}], "encode": {"x": "a", "y": "b"}}]}"#
+        #expect(try engine.svg(own, options: G2Options(theme: .dark)).svg.contains(nearBlack), "a child's own theme wins")
+        let text = #"{"type": "text", "data": [{"a": "A", "b": 3, "t": "hello"}], "encode": {"x": "a", "y": "b", "text": "t"}}"#
+        #expect(try engine.svg(text).svg.contains(nearBlack))
+        for theme in [G2Theme.dark, .classicDark] {
+            let drawing = try engine.svg(text, options: G2Options(theme: theme))
+            #expect(!drawing.svg.contains(nearBlack), "\(theme)")
+        }
+        let legend = #"{"type": "point", "data": [{"a": 1, "b": 3, "c": 1}, {"a": 2, "b": 4, "c": 5}], "encode": {"x": "a", "y": "b", "color": "c"}, "legend": {"color": {"title": "Heat"}}}"#
+        let dark = try engine.svg(legend, options: G2Options(theme: .dark)).svg
+        #expect(dark.contains(#"fill="rgba(255,255,255,1)""#) && dark.contains("Heat"))
+        #expect(!dark.contains(#"fill="rgba(44,53,66,1)""#), "the legend title is light")
     }
 
     @Test("Text is measured with the bundled font")

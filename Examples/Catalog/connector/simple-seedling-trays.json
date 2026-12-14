@@ -1,0 +1,60 @@
+{
+  "type": "view",
+  "data": [
+    {
+      "week": "Week 1",
+      "sprouted": 42
+    },
+    {
+      "week": "Week 4",
+      "sprouted": 118
+    }
+  ],
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "week",
+        "y": "sprouted"
+      },
+      "scale": {
+        "y": {
+          "domainMax": 140
+        }
+      }
+    },
+    {
+      "type": "connector",
+      "data": [
+        {
+          "from": "Week 1",
+          "to": "Week 4",
+          "top": 118,
+          "change": "+181%"
+        }
+      ],
+      "encode": {
+        "x": [
+          "from",
+          "to"
+        ],
+        "y": [
+          "top",
+          "top"
+        ]
+      },
+      "labels": [
+        {
+          "text": "change",
+          "textBaseline": "bottom",
+          "dy": -4,
+          "fontSize": 13
+        }
+      ],
+      "style": {
+        "offsetY": 6,
+        "connectLength1": 16
+      }
+    }
+  ]
+}

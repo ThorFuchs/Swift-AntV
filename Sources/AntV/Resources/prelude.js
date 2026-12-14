@@ -4,6 +4,8 @@
 //   __measureText(cssFont, text) -> [width, inkAscent, inkDescent, fontAscent, fontDescent] in points
 // Nothing here reads files, the network, the clock or the environment. Timers and animation frames queue
 // their callbacks for the host, which runs them with __runTimer() until the render completes.
+// Errors that reach no caller (a rejected promise nobody handles, an exception in a timer) are collected in
+// __lateErrors, so the host can fail a render instead of returning a chart with a mark missing.
 'use strict';
 (function () {
   const g = globalThis;
@@ -51,6 +53,38 @@
   };
   g.__reseed = () => { seed = 0x5eed; };
 
+  // --- Errors that reach no caller ---------------------------------------------------------------------------
+  // G2 starts some asynchronous work without awaiting it (a mark's components, for example), so an error in it
+  // rejects a promise nobody handles and the chart renders without that mark. The bundle creates its promises
+  // with the global constructor (its async functions are compiled to generators), so a subclass sees them:
+  // a promise counts as handled once anything calls its `then` (`catch` and `finally` call `then` too).
+  const lateErrors = [];
+  g.__lateErrors = lateErrors;
+  const describe = (error) => String((error && error.message) || error);
+  const NativePromise = Promise;
+  const nativeThen = NativePromise.prototype.then;
+  let internal = false;
+  class TrackedPromise extends NativePromise {
+    constructor(executor) {
+      super(executor);
+      if (internal) return;
+      internal = true;
+      try {
+        nativeThen.call(this, undefined, (reason) => {
+          // Checked after the reactions queued with this one have run.
+          NativePromise.resolve().then(() => { if (!this.handled) lateErrors.push(describe(reason)); });
+        });
+      } finally {
+        internal = false;
+      }
+    }
+    then(onFulfilled, onRejected) {
+      this.handled = true;
+      return super.then(onFulfilled, onRejected);
+    }
+  }
+  g.Promise = TrackedPromise;
+
   // --- Timers and animation frames, run by the host -----------------------------------------------------
   const timers = [];
   let timerSequence = 0;
@@ -78,18 +112,26 @@
   g.cancelAnimationFrame = cancel;
   g.queueMicrotask = g.queueMicrotask || ((callback) => Promise.resolve().then(callback));
   // Runs the earliest timer and advances the virtual clock to it; returns whether one ran.
+  // With nothing left to run it calls __onIdle, which the host script sets to end a render that can't finish.
   g.__runTimer = () => {
-    if (!timers.length) return false;
+    if (!timers.length) {
+      if (typeof g.__onIdle === 'function') g.__onIdle();
+      return false;
+    }
     let next = 0;
     for (let i = 1; i < timers.length; i++) {
       if (timers[i].at < timers[next].at || (timers[i].at === timers[next].at && timers[i].id < timers[next].id)) next = i;
     }
     const [timer] = timers.splice(next, 1);
     clock = Math.max(clock, timer.at);
-    timer.callback();
+    try {
+      timer.callback();
+    } catch (error) {
+      lateErrors.push(describe(error));
+    }
     return true;
   };
-  g.__resetTimers = () => { timers.length = 0; clock = 0; };
+  g.__resetTimers = () => { timers.length = 0; clock = 0; lateErrors.length = 0; };
 
   const messages = [];
   g.__messages = messages;
@@ -107,6 +149,11 @@
   for (const name of ['fetch', 'XMLHttpRequest', 'WebSocket', 'EventSource', 'Image', 'OffscreenCanvas', 'Worker', 'importScripts']) {
     try { delete g[name]; } catch (e) { /* not configurable */ }
   }
+  // G checks whether a marker symbol is an image with `symbol instanceof Image`, which needs the name to exist.
+  // This one can't be created, so it never holds a source and never loads anything.
+  g.Image = class Image {
+    constructor() { throw new Error('images are not available'); }
+  };
 
   // --- A minimal DOM ---------------------------------------------------------------------------------------
   class Node {

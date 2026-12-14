@@ -1,0 +1,100 @@
+{
+  "type": "chord",
+  "title": {
+    "title": "Exchange students between six universities",
+    "subtitle": "Students per year; ribbons start at the sending university"
+  },
+  "data": {
+    "value": {
+      "links": [
+        {
+          "source": "Aldridge",
+          "target": "Brenmoor",
+          "value": 24
+        },
+        {
+          "source": "Aldridge",
+          "target": "Carrow",
+          "value": 12
+        },
+        {
+          "source": "Aldridge",
+          "target": "Dunlin",
+          "value": 8
+        },
+        {
+          "source": "Brenmoor",
+          "target": "Aldridge",
+          "value": 18
+        },
+        {
+          "source": "Brenmoor",
+          "target": "Easton",
+          "value": 15
+        },
+        {
+          "source": "Carrow",
+          "target": "Fellgate",
+          "value": 20
+        },
+        {
+          "source": "Carrow",
+          "target": "Brenmoor",
+          "value": 9
+        },
+        {
+          "source": "Dunlin",
+          "target": "Easton",
+          "value": 14
+        },
+        {
+          "source": "Dunlin",
+          "target": "Aldridge",
+          "value": 11
+        },
+        {
+          "source": "Easton",
+          "target": "Fellgate",
+          "value": 10
+        },
+        {
+          "source": "Easton",
+          "target": "Carrow",
+          "value": 7
+        },
+        {
+          "source": "Fellgate",
+          "target": "Dunlin",
+          "value": 16
+        },
+        {
+          "source": "Fellgate",
+          "target": "Aldridge",
+          "value": 6
+        }
+      ]
+    }
+  },
+  "layout": {
+    "nodeWidthRatio": 0.06,
+    "nodePaddingRatio": 0.04
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    }
+  },
+  "style": {
+    "labelFontSize": 12,
+    "labelFontWeight": "bold",
+    "linkFillOpacity": 0.45
+  }
+}

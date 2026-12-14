@@ -1,0 +1,966 @@
+{
+  "type": "cell",
+  "title": {
+    "title": "Piano practice, January to June",
+    "subtitle": "Minutes per day"
+  },
+  "data": [
+    {
+      "week": 1,
+      "day": "Mon",
+      "minutes": 36
+    },
+    {
+      "week": 1,
+      "day": "Tue",
+      "minutes": 0
+    },
+    {
+      "week": 1,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 1,
+      "day": "Thu",
+      "minutes": 0
+    },
+    {
+      "week": 1,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 1,
+      "day": "Sat",
+      "minutes": 56
+    },
+    {
+      "week": 1,
+      "day": "Sun",
+      "minutes": 40
+    },
+    {
+      "week": 2,
+      "day": "Mon",
+      "minutes": 0
+    },
+    {
+      "week": 2,
+      "day": "Tue",
+      "minutes": 16
+    },
+    {
+      "week": 2,
+      "day": "Wed",
+      "minutes": 22
+    },
+    {
+      "week": 2,
+      "day": "Thu",
+      "minutes": 17
+    },
+    {
+      "week": 2,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 2,
+      "day": "Sat",
+      "minutes": 57
+    },
+    {
+      "week": 2,
+      "day": "Sun",
+      "minutes": 49
+    },
+    {
+      "week": 3,
+      "day": "Mon",
+      "minutes": 9
+    },
+    {
+      "week": 3,
+      "day": "Tue",
+      "minutes": 21
+    },
+    {
+      "week": 3,
+      "day": "Wed",
+      "minutes": 45
+    },
+    {
+      "week": 3,
+      "day": "Thu",
+      "minutes": 29
+    },
+    {
+      "week": 3,
+      "day": "Fri",
+      "minutes": 30
+    },
+    {
+      "week": 3,
+      "day": "Sat",
+      "minutes": 67
+    },
+    {
+      "week": 3,
+      "day": "Sun",
+      "minutes": 0
+    },
+    {
+      "week": 4,
+      "day": "Mon",
+      "minutes": 33
+    },
+    {
+      "week": 4,
+      "day": "Tue",
+      "minutes": 53
+    },
+    {
+      "week": 4,
+      "day": "Wed",
+      "minutes": 23
+    },
+    {
+      "week": 4,
+      "day": "Thu",
+      "minutes": 0
+    },
+    {
+      "week": 4,
+      "day": "Fri",
+      "minutes": 28
+    },
+    {
+      "week": 4,
+      "day": "Sat",
+      "minutes": 0
+    },
+    {
+      "week": 4,
+      "day": "Sun",
+      "minutes": 70
+    },
+    {
+      "week": 5,
+      "day": "Mon",
+      "minutes": 24
+    },
+    {
+      "week": 5,
+      "day": "Tue",
+      "minutes": 23
+    },
+    {
+      "week": 5,
+      "day": "Wed",
+      "minutes": 2
+    },
+    {
+      "week": 5,
+      "day": "Thu",
+      "minutes": 36
+    },
+    {
+      "week": 5,
+      "day": "Fri",
+      "minutes": 32
+    },
+    {
+      "week": 5,
+      "day": "Sat",
+      "minutes": 34
+    },
+    {
+      "week": 5,
+      "day": "Sun",
+      "minutes": 0
+    },
+    {
+      "week": 6,
+      "day": "Mon",
+      "minutes": 0
+    },
+    {
+      "week": 6,
+      "day": "Tue",
+      "minutes": 34
+    },
+    {
+      "week": 6,
+      "day": "Wed",
+      "minutes": 38
+    },
+    {
+      "week": 6,
+      "day": "Thu",
+      "minutes": 25
+    },
+    {
+      "week": 6,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 6,
+      "day": "Sat",
+      "minutes": 41
+    },
+    {
+      "week": 6,
+      "day": "Sun",
+      "minutes": 0
+    },
+    {
+      "week": 7,
+      "day": "Mon",
+      "minutes": 20
+    },
+    {
+      "week": 7,
+      "day": "Tue",
+      "minutes": 2
+    },
+    {
+      "week": 7,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 7,
+      "day": "Thu",
+      "minutes": 0
+    },
+    {
+      "week": 7,
+      "day": "Fri",
+      "minutes": 34
+    },
+    {
+      "week": 7,
+      "day": "Sat",
+      "minutes": 50
+    },
+    {
+      "week": 7,
+      "day": "Sun",
+      "minutes": 73
+    },
+    {
+      "week": 8,
+      "day": "Mon",
+      "minutes": 48
+    },
+    {
+      "week": 8,
+      "day": "Tue",
+      "minutes": 0
+    },
+    {
+      "week": 8,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 8,
+      "day": "Thu",
+      "minutes": 26
+    },
+    {
+      "week": 8,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 8,
+      "day": "Sat",
+      "minutes": 44
+    },
+    {
+      "week": 8,
+      "day": "Sun",
+      "minutes": 79
+    },
+    {
+      "week": 9,
+      "day": "Mon",
+      "minutes": 53
+    },
+    {
+      "week": 9,
+      "day": "Tue",
+      "minutes": 34
+    },
+    {
+      "week": 9,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 9,
+      "day": "Thu",
+      "minutes": 31
+    },
+    {
+      "week": 9,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 9,
+      "day": "Sat",
+      "minutes": 33
+    },
+    {
+      "week": 9,
+      "day": "Sun",
+      "minutes": 60
+    },
+    {
+      "week": 10,
+      "day": "Mon",
+      "minutes": 24
+    },
+    {
+      "week": 10,
+      "day": "Tue",
+      "minutes": 21
+    },
+    {
+      "week": 10,
+      "day": "Wed",
+      "minutes": 50
+    },
+    {
+      "week": 10,
+      "day": "Thu",
+      "minutes": 28
+    },
+    {
+      "week": 10,
+      "day": "Fri",
+      "minutes": 43
+    },
+    {
+      "week": 10,
+      "day": "Sat",
+      "minutes": 0
+    },
+    {
+      "week": 10,
+      "day": "Sun",
+      "minutes": 63
+    },
+    {
+      "week": 11,
+      "day": "Mon",
+      "minutes": 34
+    },
+    {
+      "week": 11,
+      "day": "Tue",
+      "minutes": 27
+    },
+    {
+      "week": 11,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 11,
+      "day": "Thu",
+      "minutes": 56
+    },
+    {
+      "week": 11,
+      "day": "Fri",
+      "minutes": 23
+    },
+    {
+      "week": 11,
+      "day": "Sat",
+      "minutes": 0
+    },
+    {
+      "week": 11,
+      "day": "Sun",
+      "minutes": 64
+    },
+    {
+      "week": 12,
+      "day": "Mon",
+      "minutes": 0
+    },
+    {
+      "week": 12,
+      "day": "Tue",
+      "minutes": 43
+    },
+    {
+      "week": 12,
+      "day": "Wed",
+      "minutes": 29
+    },
+    {
+      "week": 12,
+      "day": "Thu",
+      "minutes": 35
+    },
+    {
+      "week": 12,
+      "day": "Fri",
+      "minutes": 36
+    },
+    {
+      "week": 12,
+      "day": "Sat",
+      "minutes": 64
+    },
+    {
+      "week": 12,
+      "day": "Sun",
+      "minutes": 60
+    },
+    {
+      "week": 13,
+      "day": "Mon",
+      "minutes": 31
+    },
+    {
+      "week": 13,
+      "day": "Tue",
+      "minutes": 32
+    },
+    {
+      "week": 13,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 13,
+      "day": "Thu",
+      "minutes": 33
+    },
+    {
+      "week": 13,
+      "day": "Fri",
+      "minutes": 39
+    },
+    {
+      "week": 13,
+      "day": "Sat",
+      "minutes": 56
+    },
+    {
+      "week": 13,
+      "day": "Sun",
+      "minutes": 62
+    },
+    {
+      "week": 14,
+      "day": "Mon",
+      "minutes": 49
+    },
+    {
+      "week": 14,
+      "day": "Tue",
+      "minutes": 58
+    },
+    {
+      "week": 14,
+      "day": "Wed",
+      "minutes": 30
+    },
+    {
+      "week": 14,
+      "day": "Thu",
+      "minutes": 0
+    },
+    {
+      "week": 14,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 14,
+      "day": "Sat",
+      "minutes": 60
+    },
+    {
+      "week": 14,
+      "day": "Sun",
+      "minutes": 65
+    },
+    {
+      "week": 15,
+      "day": "Mon",
+      "minutes": 29
+    },
+    {
+      "week": 15,
+      "day": "Tue",
+      "minutes": 0
+    },
+    {
+      "week": 15,
+      "day": "Wed",
+      "minutes": 3
+    },
+    {
+      "week": 15,
+      "day": "Thu",
+      "minutes": 50
+    },
+    {
+      "week": 15,
+      "day": "Fri",
+      "minutes": 30
+    },
+    {
+      "week": 15,
+      "day": "Sat",
+      "minutes": 31
+    },
+    {
+      "week": 15,
+      "day": "Sun",
+      "minutes": 54
+    },
+    {
+      "week": 16,
+      "day": "Mon",
+      "minutes": 48
+    },
+    {
+      "week": 16,
+      "day": "Tue",
+      "minutes": 0
+    },
+    {
+      "week": 16,
+      "day": "Wed",
+      "minutes": 46
+    },
+    {
+      "week": 16,
+      "day": "Thu",
+      "minutes": 18
+    },
+    {
+      "week": 16,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 16,
+      "day": "Sat",
+      "minutes": 0
+    },
+    {
+      "week": 16,
+      "day": "Sun",
+      "minutes": 63
+    },
+    {
+      "week": 17,
+      "day": "Mon",
+      "minutes": 28
+    },
+    {
+      "week": 17,
+      "day": "Tue",
+      "minutes": 41
+    },
+    {
+      "week": 17,
+      "day": "Wed",
+      "minutes": 43
+    },
+    {
+      "week": 17,
+      "day": "Thu",
+      "minutes": 45
+    },
+    {
+      "week": 17,
+      "day": "Fri",
+      "minutes": 18
+    },
+    {
+      "week": 17,
+      "day": "Sat",
+      "minutes": 35
+    },
+    {
+      "week": 17,
+      "day": "Sun",
+      "minutes": 60
+    },
+    {
+      "week": 18,
+      "day": "Mon",
+      "minutes": 0
+    },
+    {
+      "week": 18,
+      "day": "Tue",
+      "minutes": 17
+    },
+    {
+      "week": 18,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 18,
+      "day": "Thu",
+      "minutes": 0
+    },
+    {
+      "week": 18,
+      "day": "Fri",
+      "minutes": 44
+    },
+    {
+      "week": 18,
+      "day": "Sat",
+      "minutes": 43
+    },
+    {
+      "week": 18,
+      "day": "Sun",
+      "minutes": 64
+    },
+    {
+      "week": 19,
+      "day": "Mon",
+      "minutes": 42
+    },
+    {
+      "week": 19,
+      "day": "Tue",
+      "minutes": 55
+    },
+    {
+      "week": 19,
+      "day": "Wed",
+      "minutes": 25
+    },
+    {
+      "week": 19,
+      "day": "Thu",
+      "minutes": 57
+    },
+    {
+      "week": 19,
+      "day": "Fri",
+      "minutes": 33
+    },
+    {
+      "week": 19,
+      "day": "Sat",
+      "minutes": 45
+    },
+    {
+      "week": 19,
+      "day": "Sun",
+      "minutes": 60
+    },
+    {
+      "week": 20,
+      "day": "Mon",
+      "minutes": 32
+    },
+    {
+      "week": 20,
+      "day": "Tue",
+      "minutes": 23
+    },
+    {
+      "week": 20,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 20,
+      "day": "Thu",
+      "minutes": 47
+    },
+    {
+      "week": 20,
+      "day": "Fri",
+      "minutes": 43
+    },
+    {
+      "week": 20,
+      "day": "Sat",
+      "minutes": 57
+    },
+    {
+      "week": 20,
+      "day": "Sun",
+      "minutes": 59
+    },
+    {
+      "week": 21,
+      "day": "Mon",
+      "minutes": 0
+    },
+    {
+      "week": 21,
+      "day": "Tue",
+      "minutes": 47
+    },
+    {
+      "week": 21,
+      "day": "Wed",
+      "minutes": 29
+    },
+    {
+      "week": 21,
+      "day": "Thu",
+      "minutes": 27
+    },
+    {
+      "week": 21,
+      "day": "Fri",
+      "minutes": 37
+    },
+    {
+      "week": 21,
+      "day": "Sat",
+      "minutes": 54
+    },
+    {
+      "week": 21,
+      "day": "Sun",
+      "minutes": 0
+    },
+    {
+      "week": 22,
+      "day": "Mon",
+      "minutes": 0
+    },
+    {
+      "week": 22,
+      "day": "Tue",
+      "minutes": 19
+    },
+    {
+      "week": 22,
+      "day": "Wed",
+      "minutes": 28
+    },
+    {
+      "week": 22,
+      "day": "Thu",
+      "minutes": 49
+    },
+    {
+      "week": 22,
+      "day": "Fri",
+      "minutes": 35
+    },
+    {
+      "week": 22,
+      "day": "Sat",
+      "minutes": 57
+    },
+    {
+      "week": 22,
+      "day": "Sun",
+      "minutes": 69
+    },
+    {
+      "week": 23,
+      "day": "Mon",
+      "minutes": 28
+    },
+    {
+      "week": 23,
+      "day": "Tue",
+      "minutes": 0
+    },
+    {
+      "week": 23,
+      "day": "Wed",
+      "minutes": 57
+    },
+    {
+      "week": 23,
+      "day": "Thu",
+      "minutes": 36
+    },
+    {
+      "week": 23,
+      "day": "Fri",
+      "minutes": 0
+    },
+    {
+      "week": 23,
+      "day": "Sat",
+      "minutes": 50
+    },
+    {
+      "week": 23,
+      "day": "Sun",
+      "minutes": 66
+    },
+    {
+      "week": 24,
+      "day": "Mon",
+      "minutes": 35
+    },
+    {
+      "week": 24,
+      "day": "Tue",
+      "minutes": 31
+    },
+    {
+      "week": 24,
+      "day": "Wed",
+      "minutes": 28
+    },
+    {
+      "week": 24,
+      "day": "Thu",
+      "minutes": 0
+    },
+    {
+      "week": 24,
+      "day": "Fri",
+      "minutes": 49
+    },
+    {
+      "week": 24,
+      "day": "Sat",
+      "minutes": 58
+    },
+    {
+      "week": 24,
+      "day": "Sun",
+      "minutes": 57
+    },
+    {
+      "week": 25,
+      "day": "Mon",
+      "minutes": 0
+    },
+    {
+      "week": 25,
+      "day": "Tue",
+      "minutes": 31
+    },
+    {
+      "week": 25,
+      "day": "Wed",
+      "minutes": 0
+    },
+    {
+      "week": 25,
+      "day": "Thu",
+      "minutes": 58
+    },
+    {
+      "week": 25,
+      "day": "Fri",
+      "minutes": 32
+    },
+    {
+      "week": 25,
+      "day": "Sat",
+      "minutes": 66
+    },
+    {
+      "week": 25,
+      "day": "Sun",
+      "minutes": 0
+    },
+    {
+      "week": 26,
+      "day": "Mon",
+      "minutes": 44
+    },
+    {
+      "week": 26,
+      "day": "Tue",
+      "minutes": 26
+    },
+    {
+      "week": 26,
+      "day": "Wed",
+      "minutes": 52
+    },
+    {
+      "week": 26,
+      "day": "Thu",
+      "minutes": 35
+    },
+    {
+      "week": 26,
+      "day": "Fri",
+      "minutes": 29
+    },
+    {
+      "week": 26,
+      "day": "Sat",
+      "minutes": 56
+    },
+    {
+      "week": 26,
+      "day": "Sun",
+      "minutes": 81
+    }
+  ],
+  "encode": {
+    "x": "week",
+    "y": "day",
+    "color": "minutes"
+  },
+  "scale": {
+    "color": {
+      "type": "linear",
+      "range": [
+        "rgba(79,70,229,0.08)",
+        "rgba(79,70,229,1)"
+      ]
+    },
+    "y": {
+      "domain": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Week",
+      "labelFontSize": 9
+    },
+    "y": {
+      "title": false,
+      "tick": false,
+      "line": false
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "length": 220,
+      "title": false
+    }
+  },
+  "style": {
+    "inset": 1.5,
+    "radius": 2
+  }
+}

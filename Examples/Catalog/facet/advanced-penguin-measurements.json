@@ -1,0 +1,309 @@
+{
+  "type": "repeatMatrix",
+  "title": {
+    "title": "Measurements of penguins at three colonies",
+    "subtitle": "Every pair of measurements, 45 birds"
+  },
+  "data": [
+    {
+      "colony": "North Cape",
+      "bill": 48,
+      "depth": 16.6,
+      "mass": 4.21
+    },
+    {
+      "colony": "North Cape",
+      "bill": 44.1,
+      "depth": 16.5,
+      "mass": 4.02
+    },
+    {
+      "colony": "North Cape",
+      "bill": 46.8,
+      "depth": 16.8,
+      "mass": 4.29
+    },
+    {
+      "colony": "North Cape",
+      "bill": 48,
+      "depth": 18.1,
+      "mass": 4.55
+    },
+    {
+      "colony": "North Cape",
+      "bill": 47.7,
+      "depth": 15.7,
+      "mass": 4.05
+    },
+    {
+      "colony": "North Cape",
+      "bill": 45.2,
+      "depth": 15.9,
+      "mass": 3.69
+    },
+    {
+      "colony": "North Cape",
+      "bill": 47.2,
+      "depth": 16.1,
+      "mass": 3.95
+    },
+    {
+      "colony": "North Cape",
+      "bill": 45.8,
+      "depth": 18.2,
+      "mass": 4.67
+    },
+    {
+      "colony": "North Cape",
+      "bill": 48,
+      "depth": 16.9,
+      "mass": 4.97
+    },
+    {
+      "colony": "North Cape",
+      "bill": 45.6,
+      "depth": 16.9,
+      "mass": 4.54
+    },
+    {
+      "colony": "North Cape",
+      "bill": 45.4,
+      "depth": 18.3,
+      "mass": 3.95
+    },
+    {
+      "colony": "North Cape",
+      "bill": 48.9,
+      "depth": 16.6,
+      "mass": 4.73
+    },
+    {
+      "colony": "North Cape",
+      "bill": 46.4,
+      "depth": 16.6,
+      "mass": 4.19
+    },
+    {
+      "colony": "North Cape",
+      "bill": 44.1,
+      "depth": 17,
+      "mass": 3.95
+    },
+    {
+      "colony": "North Cape",
+      "bill": 44.8,
+      "depth": 16.9,
+      "mass": 3.93
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 42.1,
+      "depth": 18.1,
+      "mass": 3.19
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 36.9,
+      "depth": 19.1,
+      "mass": 3.59
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 38.7,
+      "depth": 17.8,
+      "mass": 3.01
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 41.5,
+      "depth": 18.9,
+      "mass": 3.64
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 38.2,
+      "depth": 18.5,
+      "mass": 3.69
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 39.2,
+      "depth": 19.7,
+      "mass": 4.02
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 43.6,
+      "depth": 18.8,
+      "mass": 3.58
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 37,
+      "depth": 19.4,
+      "mass": 3.97
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 39,
+      "depth": 18.8,
+      "mass": 3.7
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 39.2,
+      "depth": 19.5,
+      "mass": 3.46
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 40.1,
+      "depth": 19.6,
+      "mass": 3.9
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 39.5,
+      "depth": 18.9,
+      "mass": 4
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 40,
+      "depth": 18.5,
+      "mass": 4.12
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 36.1,
+      "depth": 19.3,
+      "mass": 3.35
+    },
+    {
+      "colony": "Ice Shelf",
+      "bill": 43.5,
+      "depth": 18.3,
+      "mass": 3.84
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 47.5,
+      "depth": 15,
+      "mass": 5.32
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 46.1,
+      "depth": 16.6,
+      "mass": 5.13
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 48.7,
+      "depth": 15.5,
+      "mass": 5.35
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 49.1,
+      "depth": 13.4,
+      "mass": 4.66
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 46.8,
+      "depth": 16.7,
+      "mass": 5.07
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 49.2,
+      "depth": 14.4,
+      "mass": 5.65
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 47.2,
+      "depth": 16,
+      "mass": 4.86
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 52.7,
+      "depth": 14.9,
+      "mass": 4.93
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 47.6,
+      "depth": 15.8,
+      "mass": 5.63
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 51.1,
+      "depth": 16.1,
+      "mass": 4.8
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 47.8,
+      "depth": 13.8,
+      "mass": 4.39
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 44,
+      "depth": 14.5,
+      "mass": 5.3
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 49.8,
+      "depth": 14.3,
+      "mass": 5.03
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 45.9,
+      "depth": 16.4,
+      "mass": 4.97
+    },
+    {
+      "colony": "Rock Bay",
+      "bill": 47.3,
+      "depth": 15,
+      "mass": 4.73
+    }
+  ],
+  "encode": {
+    "position": [
+      "bill",
+      "depth",
+      "mass"
+    ]
+  },
+  "paddingLeft": 60,
+  "paddingBottom": 50,
+  "children": [
+    {
+      "type": "point",
+      "encode": {
+        "color": "colony"
+      },
+      "scale": {
+        "color": {
+          "range": [
+            "#4F46E5",
+            "#0D9488",
+            "#F97362"
+          ]
+        }
+      },
+      "style": {
+        "fillOpacity": 0.7,
+        "r": 3
+      }
+    }
+  ]
+}

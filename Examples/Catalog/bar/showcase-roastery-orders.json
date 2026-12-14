@@ -1,0 +1,115 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Orders at a small coffee roastery",
+    "subtitle": "Average bags ordered per weekday, spring season"
+  },
+  "data": [
+    {
+      "day": "Mon",
+      "bags": 38,
+      "peak": "regular"
+    },
+    {
+      "day": "Tue",
+      "bags": 44,
+      "peak": "regular"
+    },
+    {
+      "day": "Wed",
+      "bags": 51,
+      "peak": "regular"
+    },
+    {
+      "day": "Thu",
+      "bags": 47,
+      "peak": "regular"
+    },
+    {
+      "day": "Fri",
+      "bags": 72,
+      "peak": "busiest"
+    },
+    {
+      "day": "Sat",
+      "bags": 63,
+      "peak": "regular"
+    },
+    {
+      "day": "Sun",
+      "bags": 29,
+      "peak": "regular"
+    }
+  ],
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        80
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "line": false,
+      "tick": false
+    },
+    "y": {
+      "title": false,
+      "grid": true,
+      "gridLineDash": [
+        3,
+        4
+      ]
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "day",
+        "y": "bags"
+      },
+      "style": {
+        "radius": 10,
+        "maxWidth": 56,
+        "fill": "{a.peak === 'busiest' ? 'l(90) 0:#FDA4AF 1:#F97362' : 'l(90) 0:#818CF8 1:#4F46E5'}"
+      },
+      "labels": [
+        {
+          "text": "bags",
+          "position": "top",
+          "textBaseline": "bottom",
+          "dy": -4,
+          "fontSize": 12,
+          "fontWeight": "bold"
+        }
+      ]
+    },
+    {
+      "type": "lineY",
+      "data": [
+        49.1
+      ],
+      "style": {
+        "stroke": "#0D9488",
+        "lineWidth": 1.5,
+        "lineDash": [
+          6,
+          4
+        ]
+      },
+      "labels": [
+        {
+          "text": "Average 49",
+          "position": "right",
+          "textAlign": "end",
+          "dy": -8,
+          "fill": "#0D9488",
+          "fontSize": 11
+        }
+      ]
+    }
+  ]
+}

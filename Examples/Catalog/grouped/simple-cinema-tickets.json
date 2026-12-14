@@ -1,0 +1,56 @@
+{
+  "type": "interval",
+  "title": "Tickets sold (thousands)",
+  "data": [
+    {
+      "cinema": "Lumière",
+      "year": "2025",
+      "tickets": 84
+    },
+    {
+      "cinema": "Lumière",
+      "year": "2026",
+      "tickets": 97
+    },
+    {
+      "cinema": "Starlight",
+      "year": "2025",
+      "tickets": 61
+    },
+    {
+      "cinema": "Starlight",
+      "year": "2026",
+      "tickets": 58
+    },
+    {
+      "cinema": "Odeon Park",
+      "year": "2025",
+      "tickets": 72
+    },
+    {
+      "cinema": "Odeon Park",
+      "year": "2026",
+      "tickets": 88
+    },
+    {
+      "cinema": "The Reel",
+      "year": "2025",
+      "tickets": 39
+    },
+    {
+      "cinema": "The Reel",
+      "year": "2026",
+      "tickets": 47
+    }
+  ],
+  "encode": {
+    "x": "cinema",
+    "y": "tickets",
+    "color": "year"
+  },
+  "transform": [
+    {
+      "type": "dodgeX"
+    }
+  ]
+}

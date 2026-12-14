@@ -1,0 +1,451 @@
+{
+  "type": "facetRect",
+  "title": {
+    "title": "Seasons in four imaginary cities",
+    "subtitle": "Average daily high per month (1 = January), °C"
+  },
+  "data": [
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 1,
+      "high": 6
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 2,
+      "high": 7.1
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 3,
+      "high": 10
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 4,
+      "high": 14
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 5,
+      "high": 18
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 6,
+      "high": 20.9
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 7,
+      "high": 22
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 8,
+      "high": 20.9
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 9,
+      "high": 18
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 10,
+      "high": 14
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 11,
+      "high": 10
+    },
+    {
+      "city": "Aurelia",
+      "setting": "Coast",
+      "region": "North",
+      "month": 12,
+      "high": 7.1
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 1,
+      "high": -4
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 2,
+      "high": -2.1
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 3,
+      "high": 3
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 4,
+      "high": 10
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 5,
+      "high": 17
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 6,
+      "high": 22.1
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 7,
+      "high": 24
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 8,
+      "high": 22.1
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 9,
+      "high": 17
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 10,
+      "high": 10
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 11,
+      "high": 3
+    },
+    {
+      "city": "Borealis",
+      "setting": "Inland",
+      "region": "North",
+      "month": 12,
+      "high": -2.1
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 1,
+      "high": 29
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 2,
+      "high": 28.3
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 3,
+      "high": 26.3
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 4,
+      "high": 23.5
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 5,
+      "high": 20.8
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 6,
+      "high": 18.7
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 7,
+      "high": 18
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 8,
+      "high": 18.7
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 9,
+      "high": 20.8
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 10,
+      "high": 23.5
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 11,
+      "high": 26.3
+    },
+    {
+      "city": "Corallis",
+      "setting": "Coast",
+      "region": "South",
+      "month": 12,
+      "high": 28.3
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 1,
+      "high": 38
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 2,
+      "high": 36.4
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 3,
+      "high": 32
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 4,
+      "high": 26
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 5,
+      "high": 20
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 6,
+      "high": 15.6
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 7,
+      "high": 14
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 8,
+      "high": 15.6
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 9,
+      "high": 20
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 10,
+      "high": 26
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 11,
+      "high": 32
+    },
+    {
+      "city": "Dunerra",
+      "setting": "Inland",
+      "region": "South",
+      "month": 12,
+      "high": 36.4
+    }
+  ],
+  "encode": {
+    "x": "setting",
+    "y": "region"
+  },
+  "paddingLeft": 50,
+  "paddingBottom": 36,
+  "axis": {
+    "y": {
+      "title": false
+    },
+    "x": {
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "encode": {
+        "x": "month",
+        "y": "high",
+        "color": "city",
+        "shape": "smooth"
+      },
+      "scale": {
+        "color": {
+          "domain": [
+            "Aurelia",
+            "Borealis",
+            "Corallis",
+            "Dunerra"
+          ],
+          "range": [
+            "#4F46E5",
+            "#0D9488",
+            "#F97362",
+            "#F59E0B"
+          ]
+        },
+        "x": {
+          "domain": [
+            1,
+            12
+          ]
+        }
+      },
+      "style": {
+        "fillOpacity": 0.2
+      },
+      "legend": {
+        "color": {
+          "position": "top",
+          "title": false
+        }
+      },
+      "axis": {
+        "x": {
+          "gridStrokeOpacity": 0.25,
+          "title": false,
+          "tickCount": 6
+        },
+        "y": {
+          "gridStrokeOpacity": 0.25,
+          "title": false
+        }
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "month",
+        "y": "high",
+        "color": "city",
+        "shape": "smooth"
+      },
+      "scale": {
+        "color": {
+          "domain": [
+            "Aurelia",
+            "Borealis",
+            "Corallis",
+            "Dunerra"
+          ],
+          "range": [
+            "#4F46E5",
+            "#0D9488",
+            "#F97362",
+            "#F59E0B"
+          ]
+        }
+      },
+      "axis": {
+        "x": {
+          "gridStrokeOpacity": 0.25,
+          "title": false,
+          "tickCount": 6
+        },
+        "y": {
+          "gridStrokeOpacity": 0.25,
+          "title": false
+        }
+      },
+      "style": {
+        "lineWidth": 2.5
+      }
+    }
+  ]
+}

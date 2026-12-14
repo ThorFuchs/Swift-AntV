@@ -1,0 +1,188 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Hillcrest community garden, 2026 season",
+    "subtitle": "What 64 volunteers grew, shared and learned"
+  },
+  "axis": false,
+  "children": [
+    {
+      "type": "text",
+      "style": {
+        "text": "1,240 kg",
+        "x": "17%",
+        "y": "38%",
+        "fontSize": 44,
+        "fontWeight": "bold",
+        "fill": "#0D9488",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "of vegetables harvested",
+        "x": "17%",
+        "y": "38%",
+        "dy": 10,
+        "fontSize": 13,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "38",
+        "x": "50%",
+        "y": "38%",
+        "fontSize": 44,
+        "fontWeight": "bold",
+        "fill": "#4F46E5",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "workshops for neighbours",
+        "x": "50%",
+        "y": "38%",
+        "dy": 10,
+        "fontSize": 13,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "5,600",
+        "x": "83%",
+        "y": "38%",
+        "fontSize": 44,
+        "fontWeight": "bold",
+        "fill": "#0EA5E9",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "litres of rain collected",
+        "x": "83%",
+        "y": "38%",
+        "dy": 10,
+        "fontSize": 13,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "42%",
+        "x": "17%",
+        "y": "76%",
+        "fontSize": 34,
+        "fontWeight": "bold",
+        "fill": "#F97362",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "went to the food bank",
+        "x": "17%",
+        "y": "76%",
+        "dy": 8,
+        "fontSize": 12,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "9",
+        "x": "50%",
+        "y": "76%",
+        "fontSize": 34,
+        "fontWeight": "bold",
+        "fill": "#F59E0B",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "new beehives",
+        "x": "50%",
+        "y": "76%",
+        "dy": 8,
+        "fontSize": 12,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "120",
+        "x": "83%",
+        "y": "76%",
+        "fontSize": 34,
+        "fontWeight": "bold",
+        "fill": "#8B5CF6",
+        "textAlign": "center",
+        "textBaseline": "bottom"
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "school visits",
+        "x": "83%",
+        "y": "76%",
+        "dy": 8,
+        "fontSize": 12,
+        "fill": "#64748B",
+        "textAlign": "center",
+        "textBaseline": "top"
+      }
+    },
+    {
+      "type": "lineY",
+      "data": [
+        0.42
+      ],
+      "scale": {
+        "y": {
+          "domain": [
+            0,
+            1
+          ]
+        }
+      },
+      "style": {
+        "stroke": "#64748B",
+        "strokeOpacity": 0.35,
+        "lineDash": [
+          2,
+          4
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "type": "view",
+  "theme": {
+    "type": "classicDark",
+    "view": {
+      "viewFill": "#0F172A"
+    }
+  },
+  "title": {
+    "title": "Night-time river temperature",
+    "subtitle": "Hourly readings at the weir, a warm August night, °C"
+  },
+  "data": [
+    {
+      "time": "20:00",
+      "temp": 19.8
+    },
+    {
+      "time": "21:00",
+      "temp": 19.6
+    },
+    {
+      "time": "22:00",
+      "temp": 19.5
+    },
+    {
+      "time": "23:00",
+      "temp": 19.3
+    },
+    {
+      "time": "00:00",
+      "temp": 19.4
+    },
+    {
+      "time": "01:00",
+      "temp": 19.9
+    },
+    {
+      "time": "02:00",
+      "temp": 20.6
+    },
+    {
+      "time": "03:00",
+      "temp": 21.3
+    },
+    {
+      "time": "04:00",
+      "temp": 21.1
+    },
+    {
+      "time": "05:00",
+      "temp": 20.4
+    },
+    {
+      "time": "06:00",
+      "temp": 19.7
+    }
+  ],
+  "scale": {
+    "y": {
+      "domain": [
+        18.5,
+        22
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": false,
+      "labelFormatter": ".1f",
+      "gridLineDash": [
+        2,
+        4
+      ]
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "encode": {
+        "x": "time",
+        "y": "temp",
+        "shape": "smooth"
+      },
+      "style": {
+        "fill": "l(270) 0:rgba(129,140,248,0) 1:rgba(129,140,248,0.35)"
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "time",
+        "y": "temp",
+        "shape": "smooth"
+      },
+      "style": {
+        "stroke": "#818CF8",
+        "lineWidth": 2.5
+      }
+    },
+    {
+      "type": "lineY",
+      "data": [
+        21
+      ],
+      "style": {
+        "stroke": "#FB7185",
+        "lineDash": [
+          5,
+          4
+        ]
+      },
+      "labels": [
+        {
+          "text": "Trout stress threshold 21 °C",
+          "position": "left",
+          "textAlign": "start",
+          "dy": -8,
+          "fill": "#FB7185",
+          "fontSize": 11
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "data": [
+        {
+          "time": "03:00",
+          "temp": 21.3
+        }
+      ],
+      "encode": {
+        "x": "time",
+        "y": "temp"
+      },
+      "style": {
+        "r": 5,
+        "fill": "#FCD34D",
+        "stroke": "#0F172A",
+        "lineWidth": 2
+      }
+    },
+    {
+      "type": "text",
+      "data": [
+        {
+          "time": "03:00",
+          "temp": 21.3,
+          "note": "Peak 21.3 °C: warm inflow from the mill race"
+        }
+      ],
+      "encode": {
+        "x": "time",
+        "y": "temp",
+        "text": "note"
+      },
+      "style": {
+        "dy": -16,
+        "textAlign": "center",
+        "fill": "#FCD34D",
+        "fontSize": 11
+      }
+    }
+  ]
+}

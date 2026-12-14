@@ -1,0 +1,228 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "How engineers rate the new release process",
+    "subtitle": "Share of 214 answers per statement"
+  },
+  "data": [
+    {
+      "question": "Releases feel predictable",
+      "level": "Strongly disagree",
+      "share": 4
+    },
+    {
+      "question": "Releases feel predictable",
+      "level": "Disagree",
+      "share": 9
+    },
+    {
+      "question": "Releases feel predictable",
+      "level": "Neutral",
+      "share": 17
+    },
+    {
+      "question": "Releases feel predictable",
+      "level": "Agree",
+      "share": 46
+    },
+    {
+      "question": "Releases feel predictable",
+      "level": "Strongly agree",
+      "share": 24
+    },
+    {
+      "question": "Reviews are fast enough",
+      "level": "Strongly disagree",
+      "share": 10
+    },
+    {
+      "question": "Reviews are fast enough",
+      "level": "Disagree",
+      "share": 21
+    },
+    {
+      "question": "Reviews are fast enough",
+      "level": "Neutral",
+      "share": 25
+    },
+    {
+      "question": "Reviews are fast enough",
+      "level": "Agree",
+      "share": 32
+    },
+    {
+      "question": "Reviews are fast enough",
+      "level": "Strongly agree",
+      "share": 12
+    },
+    {
+      "question": "Rollbacks are easy",
+      "level": "Strongly disagree",
+      "share": 3
+    },
+    {
+      "question": "Rollbacks are easy",
+      "level": "Disagree",
+      "share": 7
+    },
+    {
+      "question": "Rollbacks are easy",
+      "level": "Neutral",
+      "share": 14
+    },
+    {
+      "question": "Rollbacks are easy",
+      "level": "Agree",
+      "share": 41
+    },
+    {
+      "question": "Rollbacks are easy",
+      "level": "Strongly agree",
+      "share": 35
+    },
+    {
+      "question": "Docs match the process",
+      "level": "Strongly disagree",
+      "share": 14
+    },
+    {
+      "question": "Docs match the process",
+      "level": "Disagree",
+      "share": 26
+    },
+    {
+      "question": "Docs match the process",
+      "level": "Neutral",
+      "share": 22
+    },
+    {
+      "question": "Docs match the process",
+      "level": "Agree",
+      "share": 28
+    },
+    {
+      "question": "Docs match the process",
+      "level": "Strongly agree",
+      "share": 10
+    },
+    {
+      "question": "On-call load is fair",
+      "level": "Strongly disagree",
+      "share": 8
+    },
+    {
+      "question": "On-call load is fair",
+      "level": "Disagree",
+      "share": 18
+    },
+    {
+      "question": "On-call load is fair",
+      "level": "Neutral",
+      "share": 30
+    },
+    {
+      "question": "On-call load is fair",
+      "level": "Agree",
+      "share": 30
+    },
+    {
+      "question": "On-call load is fair",
+      "level": "Strongly agree",
+      "share": 14
+    },
+    {
+      "question": "I would recommend it",
+      "level": "Strongly disagree",
+      "share": 5
+    },
+    {
+      "question": "I would recommend it",
+      "level": "Disagree",
+      "share": 8
+    },
+    {
+      "question": "I would recommend it",
+      "level": "Neutral",
+      "share": 15
+    },
+    {
+      "question": "I would recommend it",
+      "level": "Agree",
+      "share": 44
+    },
+    {
+      "question": "I would recommend it",
+      "level": "Strongly agree",
+      "share": 28
+    }
+  ],
+  "encode": {
+    "x": "question",
+    "y": "share",
+    "color": "level"
+  },
+  "transform": [
+    {
+      "type": "stackY"
+    },
+    {
+      "type": "normalizeY"
+    }
+  ],
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "x": {
+      "padding": 0.35
+    },
+    "color": {
+      "domain": [
+        "Strongly disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly agree"
+      ],
+      "range": [
+        "#E11D48",
+        "#F97362",
+        "#94A3B8",
+        "#2DD4BF",
+        "#0D9488"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": false,
+      "labelFormatter": ".0%"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "labels": [
+    {
+      "text": "{a.share + '%'}",
+      "position": "inside",
+      "fill": "#ffffff",
+      "fontSize": 10,
+      "transform": [
+        {
+          "type": "overflowHide"
+        }
+      ]
+    }
+  ]
+}

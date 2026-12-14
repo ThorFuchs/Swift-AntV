@@ -1,0 +1,50 @@
+{
+  "type": "point",
+  "title": "Coffee tasting: strength vs. bitterness",
+  "data": [
+    {
+      "strength": 7.1,
+      "bitterness": 6.6
+    },
+    {
+      "strength": 6.5,
+      "bitterness": 7.2
+    },
+    {
+      "strength": 7,
+      "bitterness": 8
+    },
+    {
+      "strength": 7.6,
+      "bitterness": 8.1
+    },
+    {
+      "strength": 4.9,
+      "bitterness": 3.9
+    },
+    {
+      "strength": 5.7,
+      "bitterness": 3.5
+    },
+    {
+      "strength": 5.5,
+      "bitterness": 4.7
+    },
+    {
+      "strength": 4.5,
+      "bitterness": 5.1
+    },
+    {
+      "strength": 7.8,
+      "bitterness": 3.9
+    },
+    {
+      "strength": 5.7,
+      "bitterness": 2.6
+    }
+  ],
+  "encode": {
+    "x": "strength",
+    "y": "bitterness"
+  }
+}

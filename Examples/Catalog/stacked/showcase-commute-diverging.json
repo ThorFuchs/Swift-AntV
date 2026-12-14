@@ -1,0 +1,258 @@
+{
+  "type": "view",
+  "title": {
+    "title": "How each district gets to work",
+    "subtitle": "Share of weekday trips; private motor modes to the left, everything else to the right"
+  },
+  "data": [
+    {
+      "district": "Harbour",
+      "mode": "Car",
+      "share": -28
+    },
+    {
+      "district": "Harbour",
+      "mode": "Taxi",
+      "share": -6
+    },
+    {
+      "district": "Harbour",
+      "mode": "Transit",
+      "share": 31
+    },
+    {
+      "district": "Harbour",
+      "mode": "Cycling",
+      "share": 18
+    },
+    {
+      "district": "Harbour",
+      "mode": "Walking",
+      "share": 17
+    },
+    {
+      "district": "Old Town",
+      "mode": "Car",
+      "share": -14
+    },
+    {
+      "district": "Old Town",
+      "mode": "Taxi",
+      "share": -8
+    },
+    {
+      "district": "Old Town",
+      "mode": "Transit",
+      "share": 34
+    },
+    {
+      "district": "Old Town",
+      "mode": "Cycling",
+      "share": 22
+    },
+    {
+      "district": "Old Town",
+      "mode": "Walking",
+      "share": 22
+    },
+    {
+      "district": "Hillside",
+      "mode": "Car",
+      "share": -36
+    },
+    {
+      "district": "Hillside",
+      "mode": "Taxi",
+      "share": -4
+    },
+    {
+      "district": "Hillside",
+      "mode": "Transit",
+      "share": 26
+    },
+    {
+      "district": "Hillside",
+      "mode": "Cycling",
+      "share": 14
+    },
+    {
+      "district": "Hillside",
+      "mode": "Walking",
+      "share": 20
+    },
+    {
+      "district": "Riverside",
+      "mode": "Car",
+      "share": -24
+    },
+    {
+      "district": "Riverside",
+      "mode": "Taxi",
+      "share": -5
+    },
+    {
+      "district": "Riverside",
+      "mode": "Transit",
+      "share": 30
+    },
+    {
+      "district": "Riverside",
+      "mode": "Cycling",
+      "share": 21
+    },
+    {
+      "district": "Riverside",
+      "mode": "Walking",
+      "share": 20
+    },
+    {
+      "district": "Airport Rd",
+      "mode": "Car",
+      "share": -48
+    },
+    {
+      "district": "Airport Rd",
+      "mode": "Taxi",
+      "share": -9
+    },
+    {
+      "district": "Airport Rd",
+      "mode": "Transit",
+      "share": 22
+    },
+    {
+      "district": "Airport Rd",
+      "mode": "Cycling",
+      "share": 9
+    },
+    {
+      "district": "Airport Rd",
+      "mode": "Walking",
+      "share": 12
+    },
+    {
+      "district": "University",
+      "mode": "Car",
+      "share": -12
+    },
+    {
+      "district": "University",
+      "mode": "Taxi",
+      "share": -3
+    },
+    {
+      "district": "University",
+      "mode": "Transit",
+      "share": 28
+    },
+    {
+      "district": "University",
+      "mode": "Cycling",
+      "share": 30
+    },
+    {
+      "district": "University",
+      "mode": "Walking",
+      "share": 27
+    }
+  ],
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "x": {
+      "padding": 0.3
+    },
+    "y": {
+      "domain": [
+        -60,
+        90
+      ]
+    },
+    "color": {
+      "domain": [
+        "Car",
+        "Taxi",
+        "Transit",
+        "Cycling",
+        "Walking"
+      ],
+      "range": [
+        "#F97362",
+        "#F59E0B",
+        "#4F46E5",
+        "#0D9488",
+        "#0EA5E9"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "line": false,
+      "tick": false
+    },
+    "y": {
+      "title": false,
+      "label": false,
+      "tick": false,
+      "grid": true,
+      "gridLineDash": [
+        2,
+        4
+      ]
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "district",
+        "y": "share",
+        "color": "mode"
+      },
+      "transform": [
+        {
+          "type": "stackY"
+        }
+      ],
+      "style": {
+        "radius": 3,
+        "inset": 1
+      },
+      "labels": [
+        {
+          "text": "{a.share < 0 ? 0 - a.share : a.share}",
+          "position": "inside",
+          "fill": "#ffffff",
+          "fontSize": 10,
+          "transform": [
+            {
+              "type": "overflowHide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lineY",
+      "data": [
+        0
+      ],
+      "style": {
+        "stroke": "#64748B",
+        "lineWidth": 1.5
+      }
+    }
+  ]
+}

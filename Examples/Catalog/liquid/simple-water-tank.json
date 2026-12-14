@@ -1,0 +1,8 @@
+{
+  "type": "liquid",
+  "title": "Rain tank level",
+  "data": 0.64,
+  "style": {
+    "contentFill": "#ffffff"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "type": "view",
+  "theme": {
+    "type": "academy"
+  },
+  "title": {
+    "title": "Harvest at Three Brooks Orchard",
+    "subtitle": "Tonnes picked per variety, last three seasons"
+  },
+  "data": [
+    {
+      "variety": "Golden Pippin",
+      "season": "2024",
+      "tonnes": 41
+    },
+    {
+      "variety": "Golden Pippin",
+      "season": "2025",
+      "tonnes": 46
+    },
+    {
+      "variety": "Golden Pippin",
+      "season": "2026",
+      "tonnes": 52
+    },
+    {
+      "variety": "Red Bramble",
+      "season": "2024",
+      "tonnes": 33
+    },
+    {
+      "variety": "Red Bramble",
+      "season": "2025",
+      "tonnes": 29
+    },
+    {
+      "variety": "Red Bramble",
+      "season": "2026",
+      "tonnes": 38
+    },
+    {
+      "variety": "Winter Pearl",
+      "season": "2024",
+      "tonnes": 22
+    },
+    {
+      "variety": "Winter Pearl",
+      "season": "2025",
+      "tonnes": 27
+    },
+    {
+      "variety": "Winter Pearl",
+      "season": "2026",
+      "tonnes": 25
+    },
+    {
+      "variety": "Honey Russet",
+      "season": "2024",
+      "tonnes": 17
+    },
+    {
+      "variety": "Honey Russet",
+      "season": "2025",
+      "tonnes": 21
+    },
+    {
+      "variety": "Honey Russet",
+      "season": "2026",
+      "tonnes": 30
+    },
+    {
+      "variety": "Blue Moor Plum",
+      "season": "2024",
+      "tonnes": 26
+    },
+    {
+      "variety": "Blue Moor Plum",
+      "season": "2025",
+      "tonnes": 24
+    },
+    {
+      "variety": "Blue Moor Plum",
+      "season": "2026",
+      "tonnes": 28
+    }
+  ],
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        60
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Tonnes"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top",
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "variety",
+        "y": "tonnes",
+        "color": "season"
+      },
+      "transform": [
+        {
+          "type": "dodgeX",
+          "padding": 0.1
+        }
+      ],
+      "scale": {
+        "x": {
+          "padding": 0.25
+        },
+        "color": {
+          "range": [
+            "#C4B5FD",
+            "#8B5CF6",
+            "#4F46E5"
+          ]
+        }
+      },
+      "style": {
+        "radiusTopLeft": 6,
+        "radiusTopRight": 6
+      }
+    },
+    {
+      "type": "text",
+      "data": [
+        {
+          "variety": "Golden Pippin",
+          "tonnes": 52,
+          "note": "Record: 52 t"
+        }
+      ],
+      "encode": {
+        "x": "variety",
+        "y": "tonnes",
+        "text": "note"
+      },
+      "style": {
+        "dy": -12,
+        "dx": 18,
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "textAlign": "center",
+        "fill": "#8B5CF6"
+      }
+    }
+  ]
+}

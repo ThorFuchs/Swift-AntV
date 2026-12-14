@@ -1,0 +1,109 @@
+{
+  "type": "vector",
+  "title": "Breeze over a meadow",
+  "data": [
+    {
+      "x": 0,
+      "y": 0,
+      "angle": 30,
+      "speed": 14
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "angle": 15,
+      "speed": 16
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "angle": 0,
+      "speed": 18
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "angle": 40,
+      "speed": 17
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "angle": 25,
+      "speed": 19
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "angle": 10,
+      "speed": 21
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "angle": 50,
+      "speed": 20
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "angle": 35,
+      "speed": 22
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "angle": 20,
+      "speed": 24
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "angle": 60,
+      "speed": 23
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "angle": 45,
+      "speed": 25
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "angle": 30,
+      "speed": 27
+    }
+  ],
+  "encode": {
+    "x": "x",
+    "y": "y",
+    "rotate": "angle",
+    "size": "speed"
+  },
+  "scale": {
+    "x": {
+      "domain": [
+        -0.5,
+        3.5
+      ]
+    },
+    "y": {
+      "domain": [
+        -0.5,
+        2.5
+      ]
+    },
+    "size": {
+      "range": [
+        16,
+        36
+      ]
+    }
+  },
+  "legend": false,
+  "style": {
+    "stroke": "#4F46E5",
+    "lineWidth": 2
+  }
+}

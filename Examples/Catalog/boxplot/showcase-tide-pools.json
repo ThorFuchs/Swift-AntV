@@ -1,0 +1,644 @@
+{
+  "type": "view",
+  "theme": {
+    "type": "academy"
+  },
+  "title": {
+    "title": "Tide pool temperatures at low tide",
+    "subtitle": "Readings from four pools over a summer, °C; each dot is one reading"
+  },
+  "data": [
+    {
+      "pool": "North Ledge",
+      "celsius": 14.3
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 15.1
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 14.3
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 14.1
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.9
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 15.7
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18.2
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 17.3
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.8
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.1
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 15.9
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.3
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.2
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18.2
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18.2
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.8
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 15.4
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 17.5
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 14.8
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 17.8
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.8
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.8
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.3
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 17.7
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18.3
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 15.1
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 19.2
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.1
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 19.6
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 18.8
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.1
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.1
+    },
+    {
+      "pool": "North Ledge",
+      "celsius": 16.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 16.1
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 16
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 21.7
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 17.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.3
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 16.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 23.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 18.8
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 21.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 15.7
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 18
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 18.2
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.7
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.6
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 21.4
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 13.5
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.8
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 19.2
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 19.7
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 21.2
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 22.3
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 18.6
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.7
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 17.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 16.5
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.5
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 18.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 16.7
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 16.9
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 21.8
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 22.1
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.1
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 23
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 22.7
+    },
+    {
+      "pool": "Seal Rock",
+      "celsius": 20.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.1
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 18.4
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.4
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 17.4
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.9
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.2
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.1
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.9
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.1
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 17.2
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.6
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.2
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 17.4
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.8
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.8
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.1
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 17.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 14.9
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.3
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.3
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 14.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 13.5
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 17.2
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.6
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.3
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 15.8
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 17.6
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.3
+    },
+    {
+      "pool": "Kelp Garden",
+      "celsius": 16.1
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 17.4
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 22.8
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 19.2
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 23.4
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 24.2
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 19.3
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 22.5
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 21.5
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 24.4
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 20.2
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 24.8
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 19.5
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 17.2
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 23.1
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 19
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 25.8
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 24.9
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 23
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 23
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 21.6
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 20.2
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 21.1
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 21.1
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 27.5
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 19.2
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 23.6
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 20.3
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 21.9
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 20
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 20.7
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 24.6
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 23.1
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 22
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 24.5
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 21
+    },
+    {
+      "pool": "Sunny Shelf",
+      "celsius": 24.8
+    }
+  ],
+  "scale": {
+    "color": {
+      "range": [
+        "#0EA5E9",
+        "#4F46E5",
+        "#0D9488",
+        "#F97362"
+      ]
+    },
+    "x": {
+      "padding": 0.3
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "°C"
+    }
+  },
+  "legend": false,
+  "children": [
+    {
+      "type": "boxplot",
+      "encode": {
+        "x": "pool",
+        "y": "celsius",
+        "color": "pool"
+      },
+      "style": {
+        "fillOpacity": 0.22,
+        "lineWidth": 1.5,
+        "point": false
+      }
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "pool",
+        "y": "celsius",
+        "color": "pool",
+        "shape": "point"
+      },
+      "transform": [
+        {
+          "type": "jitterX",
+          "padding": 0.3
+        }
+      ],
+      "style": {
+        "r": 2.5,
+        "fillOpacity": 0.65
+      }
+    }
+  ]
+}

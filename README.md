@@ -1,1 +1,64 @@
 # Swift-AntV
+
+[AntV G2](https://g2.antv.antgroup.com) charts for SwiftUI and document
+export on macOS and iOS: rendered on the device into deterministic SVG, vector
+PDF and PNG, without WebKit or a network.
+
+- **The real G2.** G2 5.4.8 with AntV's G engine and its SVG renderer runs in
+  JavaScriptCore: bars, lines, areas, points, pies, radar, rose, box plots,
+  cells, treemaps, sankeys, funnels and G2's transforms and coordinates.
+- **JSON in, nothing else.** A chart is the object you would pass to G2's
+  `chart.options`. G2's string expressions work; JavaScript functions can't
+  be expressed, and external data, images and HTML are rejected.
+- **Vector PDF without WebKit.** [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit)
+  draws the SVG with the bundled font that measured the text.
+- **Deterministic.** Fixed clock, seeded randomness, renumbered IDs.
+
+```swift
+import AntV
+
+G2View(#"""
+{"type": "interval", "data": [{"genre": "Sports", "sold": 275}, {"genre": "Action", "sold": 120}],
+ "encode": {"x": "genre", "y": "sold", "color": "genre"}}
+"""#)
+
+let chart = #"{"type": "line", "data": [{"x": 1, "y": 3}, {"x": 2, "y": 5}], "encode": {"x": "x", "y": "y"}}"#
+let artwork = try await G2Renderer.shared.render(chart, options: G2Options(width: 480, height: 320, theme: .dark))
+let pdf = artwork.pdf               // vector PDF
+let png = try artwork.png(scale: 2) // PNG at 2x
+let svg = try G2Engine.shared.svg(chart).svg // any thread
+```
+
+## Installation
+
+```swift
+.package(url: "https://github.com/ThorFuchs/Swift-AntV.git", from: "0.1.0"),
+```
+
+Add the product `AntV` to your target.
+
+## Requirements
+
+- Swift 6.4 tools and Xcode 27.2 or newer.
+- macOS 15 or iOS 18 (Swift-JSON's minimum). visionOS isn't supported yet: Swift-VectorKit's Rust
+  bridge has no visionOS build.
+
+## How it works
+
+G2 and G expect a browser. A small bundled script gives them the parts they
+use: SVG elements, a serializer, an offscreen canvas whose text measurement
+comes from CoreText with the bundled Liberation Sans, and timers and animation
+frames that the engine runs itself. The bundle is built reproducibly from a
+pinned npm lockfile; see [Documentation/ARCHITECTURE.md](Documentation/ARCHITECTURE.md).
+
+Not supported: interactions and tooltips (the output is static), word clouds
+and heatmap marks (they need a real canvas), images and HTML marks, fetched
+data, and options that need a JavaScript function. G6, Infographic and GPT-Vis
+are candidates for later versions.
+
+## License
+
+Swift-AntV is licensed under [Apache-2.0](LICENSE). It bundles G2, G and their
+dependencies (MIT, ISC, BSD-3-Clause, 0BSD) and Liberation Sans (OFL-1.1); see
+[NOTICE](NOTICE) and [Licenses/THIRD-PARTY.md](Licenses/THIRD-PARTY.md). It
+isn't affiliated with Ant Group or the AntV project.

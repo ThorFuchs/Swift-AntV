@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use Swift-AntV in your work, please cite it as below.
+title: Swift-AntV
+abstract: AntV G2 charts for SwiftUI and document export, rendered offline into deterministic SVG, vector PDF and PNG.
+type: software
+authors:
+  - given-names: Thor
+    family-names: Fuchs
+repository-code: https://github.com/ThorFuchs/Swift-AntV
+url: https://swiftpackageindex.com/ThorFuchs/Swift-AntV
+license: Apache-2.0
+version: 0.1.0
+keywords:
+  - swift
+  - swiftui
+  - antv
+  - g2
+  - charts
+  - svg

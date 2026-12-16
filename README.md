@@ -43,6 +43,21 @@ let svg = try G2Engine.shared.svg(chart).svg // any thread
 
 Add the product `AntV` to your target.
 
+## Performance
+
+Release build on the GitHub Actions `xcode-27` macOS runner (Xcode 27.2), measured
+by `SWIFT_ANTV_BENCHMARK=1 swift test -c release --filter RenderBenchmark`
+(CI run of 2026-12-15 on `866c228`; absolute times vary with hardware and load):
+
+| Step | Time |
+| --- | --- |
+| First SVG (JavaScriptCore context, G2 evaluation, bar chart) | 267 ms |
+| `prewarm()` | 89 ms |
+| Warm SVG of 19 chart types | 1,746 ms in total (30–196 ms each) |
+| PDF of a grouped bar chart (Swift-VectorKit) | 4.8 ms |
+| Warm batch of 19 charts, SVG and PDF | 2,025 ms |
+| Cache hits for 19 charts | 10 ms |
+
 ## Requirements
 
 - Swift 6.4 tools and Xcode 27.2 or newer.

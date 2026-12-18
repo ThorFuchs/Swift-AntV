@@ -22,12 +22,12 @@ later engines share its runtime, bundle and fonts:
 G2 specification (JSON)
   └─ Swift: G2Spec — strict JSON, rejected keys, types and external strings, with positions
   └─ JSContext (any thread, behind a lock)
-       ├─ dom.js (Swift-DiagramKit, DiagramKitWeb): the shared DOM and canvas, text measured
-       │              with the bundled fonts through CoreText
-       ├─ prelude.js: dom.js installed as the global document, G's canvas ink metrics, timers and
-       │              animation frames run by the host, fixed clock, seeded Math.random,
-       │              no fetch/XMLHttpRequest/WebSocket, an Image that can't be created
-       │              (for instanceof checks), unhandled rejections and timer errors collected
+       ├─ runtime.js, dom.js, canvas.js (Swift-DiagramKit, DiagramKitWeb): timers and animation
+       │              frames run by the host, fixed clock, seeded Math.random, no fetch/
+       │              XMLHttpRequest/WebSocket, an Image that can't be created (for instanceof
+       │              checks), unhandled rejections and timer errors collected; the DOM; an
+       │              offscreen canvas that paints text ink boxes, measured with the bundled fonts
+       ├─ prelude.js: installs those for G
        ├─ antv/antv.js: esbuild bundle of @antv/g2, @antv/g, @antv/g-svg (html2canvas stubbed)
        └─ host.js: Chart on a G Canvas with the SVG renderer, animations off, theme
                    passed to composite children and dark text defaults, a settling

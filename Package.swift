@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "AntV", targets: ["AntV"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", from: "0.1.0"),
+        .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", from: "0.2.0"),
         .package(url: "https://github.com/ThorFuchs/Swift-JSON.git", from: "1.11.0"),
         .package(url: "https://github.com/ThorFuchs/Swift-VectorKit.git", from: "0.1.0"),
     ],
@@ -21,7 +21,6 @@ let package = Package(
                 .product(name: "JSON", package: "Swift-JSON"),
                 .product(name: "VectorKit", package: "Swift-VectorKit"),
                 .product(name: "DiagramKitWeb", package: "Swift-DiagramKit"),
-                .product(name: "DiagramKitVector", package: "Swift-DiagramKit"),
             ],
             resources: [.copy("Resources/prelude.js"), .copy("Resources/host.js"), .copy("Resources/antv"), .copy("Resources/fonts")]
         ),

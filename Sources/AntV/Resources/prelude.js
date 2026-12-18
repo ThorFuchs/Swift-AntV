@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
-// The browser surface AntV G2 and its SVG renderer use, for a bare JavaScriptCore context. Loaded before the bundle.
+// The browser surface AntV G2 and its SVG renderer use, for a bare JavaScriptCore context. Loaded after
+// DiagramKitWeb's dom.js, which provides the DOM, and before the bundle.
 // Host functions defined before this script runs:
 //   __measureText(cssFont, text) -> [width, inkAscent, inkDescent, fontAscent, fontDescent] in points
 // Nothing here reads files, the network, the clock or the environment. Timers and animation frames queue
@@ -155,230 +156,29 @@
     constructor() { throw new Error('images are not available'); }
   };
 
-  // --- A minimal DOM ---------------------------------------------------------------------------------------
-  class Node {
-    constructor(document, type) {
-      this.ownerDocument = document;
-      this.nodeType = type;
-      this.childNodes = [];
-      this.parentNode = null;
-    }
-    get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
-    get firstChild() { return this.childNodes[0] || null; }
-    get lastChild() { return this.childNodes[this.childNodes.length - 1] || null; }
-    get nextSibling() {
-      if (!this.parentNode) return null;
-      const siblings = this.parentNode.childNodes;
-      return siblings[siblings.indexOf(this) + 1] || null;
-    }
-    get previousSibling() {
-      if (!this.parentNode) return null;
-      const siblings = this.parentNode.childNodes;
-      return siblings[siblings.indexOf(this) - 1] || null;
-    }
-    appendChild(child) { return this.insertBefore(child, null); }
-    insertBefore(child, reference) {
-      if (child.nodeType === 11) {
-        for (const node of child.childNodes.slice()) this.insertBefore(node, reference);
-        return child;
-      }
-      if (child.parentNode) child.parentNode.removeChild(child);
-      const index = reference ? this.childNodes.indexOf(reference) : -1;
-      child.parentNode = this;
-      if (index < 0) this.childNodes.push(child); else this.childNodes.splice(index, 0, child);
-      return child;
-    }
-    removeChild(child) {
-      const index = this.childNodes.indexOf(child);
-      if (index >= 0) this.childNodes.splice(index, 1);
-      child.parentNode = null;
-      return child;
-    }
-    replaceChild(child, old) { this.insertBefore(child, old); return this.removeChild(old); }
-    remove() { if (this.parentNode) this.parentNode.removeChild(this); }
-    contains(node) { for (let n = node; n; n = n.parentNode) if (n === this) return true; return false; }
-    hasChildNodes() { return this.childNodes.length > 0; }
-    get textContent() { return this.childNodes.map((child) => child.textContent).join(''); }
-    set textContent(value) {
-      for (const child of this.childNodes) child.parentNode = null;
-      this.childNodes = [];
-      if (value !== '' && value != null) this.appendChild(new Text(this.ownerDocument, String(value)));
-    }
-    addEventListener() {}
-    removeEventListener() {}
-    dispatchEvent() { return true; }
-  }
+  // --- The DOM: DiagramKitWeb's dom.js, loaded before this script ------------------------------------------
+  const dom = g.DiagramKitDOM;
+  if (!dom || dom.version !== 1) throw new Error("DiagramKitWeb's dom.js (DiagramKitDOM version 1) must load first");
+  dom.install();
 
-  class Text extends Node {
-    constructor(document, data) { super(document, 3); this.data = data; }
-    get textContent() { return this.data; }
-    set textContent(value) { this.data = String(value); }
-  }
-
-  // Markup set through innerHTML; the SVG renderer writes escaped text, gradient stops and the
-  // <tspan>s of wrapped labels this way. It writes some attribute values without quotes
-  // (`<tspan x=0 dy="11">`), which HTML allows and XML doesn't, so they are quoted here.
-  const quoteAttributes = (markup) => markup.replace(/<[A-Za-z][^<>]*>/g,
-    (tag) => tag.replace(/(\s[A-Za-z_:][\w:.-]*)=([^\s"'=<>`]+)/g, '$1="$2"'));
-
-  class Raw extends Node {
-    constructor(document, markup) { super(document, -1); this.markup = quoteAttributes(markup); }
-    get textContent() { return this.markup.replace(/<[^>]*>/g, ''); }
-  }
-
-  class Fragment extends Node { constructor(document) { super(document, 11); } }
-
-  class Style {
-    setProperty(name, value) { this[name] = String(value); }
-    removeProperty(name) { delete this[name]; }
-    getPropertyValue(name) { return this[name] || ''; }
-  }
-
-  class Element extends Node {
-    constructor(document, namespace, name) {
-      super(document, 1);
-      this.namespaceURI = namespace;
-      this.tagName = name;
-      this.nodeName = name;
-      this.localName = name;
-      this.attributes = new Map();
-      this.style = new Style();
+  // G finds a font's ascent and descent by drawing text over a red rectangle and scanning the pixels, and
+  // dom.js draws no text. So, in this context only, getImageData returns that picture from the metrics of
+  // the last text drawn: white rows, with the rows the ink covers marked in the first column.
+  const context2D = dom.Context2D.prototype;
+  context2D.fillText = function (text, x, y) { this._text = { text: String(text), y: Number(y), font: String(this.font) }; };
+  context2D.fillRect = function () { this._text = null; };
+  context2D.clearRect = function () { this._text = null; };
+  context2D.getImageData = function (x, y, width, height) {
+    width = Math.max(1, width | 0);
+    height = Math.max(1, height | 0);
+    const data = new Uint8ClampedArray(width * height * 4);
+    for (let i = 0; i < data.length; i += 4) { data[i] = 255; data[i + 3] = 255; }
+    if (this._text) {
+      const m = dom.metrics(this._text.font, this._text.text);
+      const top = Math.max(0, Math.round(this._text.y - Math.ceil(m.inkAscent)));
+      const bottom = Math.min(height - 1, Math.round(this._text.y + Math.ceil(m.inkDescent) - 1));
+      for (let row = top; row <= bottom; row++) data[row * width * 4] = 0;
     }
-    setAttribute(name, value) { this.attributes.set(String(name), String(value)); }
-    setAttributeNS(namespace, name, value) { this.attributes.set(String(name), String(value)); }
-    getAttribute(name) { return this.attributes.has(name) ? this.attributes.get(name) : null; }
-    getAttributeNS(namespace, name) { return this.getAttribute(name); }
-    hasAttribute(name) { return this.attributes.has(name); }
-    removeAttribute(name) { this.attributes.delete(name); }
-    removeAttributeNS(namespace, name) { this.attributes.delete(name); }
-    get id() { return this.getAttribute('id') || ''; }
-    set id(value) { this.setAttribute('id', value); }
-    get children() { return this.childNodes.filter((child) => child.nodeType === 1); }
-    get childElementCount() { return this.children.length; }
-    get firstElementChild() { return this.children[0] || null; }
-    set innerHTML(markup) {
-      for (const child of this.childNodes) child.parentNode = null;
-      this.childNodes = [];
-      if (markup !== '' && markup != null) this.appendChild(new Raw(this.ownerDocument, String(markup)));
-    }
-    get innerHTML() { return this.childNodes.map((child) => serialize(child, this.namespaceURI)).join(''); }
-    get clientWidth() { return Number(this.getAttribute('width')) || 0; }
-    get clientHeight() { return Number(this.getAttribute('height')) || 0; }
-    getBoundingClientRect() {
-      return { x: 0, y: 0, left: 0, top: 0, right: this.clientWidth, bottom: this.clientHeight, width: this.clientWidth, height: this.clientHeight };
-    }
-    // Supports the selectors G's SVG renderer uses: `#id`, `[name=value]` and a tag name.
-    querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
-    querySelectorAll(selector) { return collect(this, matcher(String(selector))); }
-    getElementsByTagName(name) { return collect(this, (node) => node.nodeType === 1 && node.tagName === name); }
-    getContext(kind) { return this.tagName === 'canvas' && kind === '2d' ? (this.context = this.context || new Context2D(this)) : null; }
-    toDataURL() { throw new Error('canvas images are not available'); }
-    focus() {}
-    blur() {}
-  }
-
-  // A 2D context that measures text with CoreText. G finds a font's ascent and descent by drawing text
-  // over a red rectangle and scanning the pixels, so getImageData returns that picture from the metrics.
-  class Context2D {
-    constructor(canvas) {
-      this.canvas = canvas;
-      this.font = '10px sans-serif';
-      this.textBaseline = 'alphabetic';
-      this.fillStyle = '#000';
-      this.text = null;
-    }
-    measureText(text) {
-      const m = g.__measureText(String(this.font), String(text));
-      return {
-        width: m[0],
-        actualBoundingBoxAscent: m[1],
-        actualBoundingBoxDescent: m[2],
-        fontBoundingBoxAscent: m[3],
-        fontBoundingBoxDescent: m[4],
-        actualBoundingBoxLeft: 0,
-        actualBoundingBoxRight: m[0],
-      };
-    }
-    fillRect() { this.text = null; }
-    fillText(text, x, y) { this.text = { text: String(text), y: Number(y), font: String(this.font) }; }
-    clearRect() { this.text = null; }
-    getImageData(x, y, width, height) {
-      width = Math.max(1, width | 0);
-      height = Math.max(1, height | 0);
-      const data = new Uint8ClampedArray(width * height * 4);
-      for (let i = 0; i < data.length; i += 4) { data[i] = 255; data[i + 3] = 255; }
-      if (this.text) {
-        const m = g.__measureText(this.text.font, this.text.text);
-        const top = Math.max(0, Math.round(this.text.y - Math.ceil(m[1])));
-        const bottom = Math.min(height - 1, Math.round(this.text.y + Math.ceil(m[2]) - 1));
-        for (let row = top; row <= bottom; row++) data[row * width * 4] = 0;
-      }
-      return { width, height, data };
-    }
-    save() {} restore() {} scale() {} translate() {} rotate() {} setTransform() {} resetTransform() {} transform() {}
-    beginPath() {} closePath() {} moveTo() {} lineTo() {} arc() {} rect() {} fill() {} stroke() {} clip() {}
-    strokeText() {} drawImage() {} setLineDash() {}
-    createLinearGradient() { return { addColorStop() {} }; }
-    createRadialGradient() { return { addColorStop() {} }; }
-    createPattern() { return null; }
-  }
-
-  class Document extends Node {
-    constructor() {
-      super(null, 9);
-      this.ownerDocument = this;
-      this.documentElement = new Element(this, null, 'html');
-      this.head = new Element(this, null, 'head');
-      this.body = new Element(this, null, 'body');
-      this.documentElement.appendChild(this.head);
-      this.documentElement.appendChild(this.body);
-      this.appendChild(this.documentElement);
-      this.defaultView = g;
-    }
-    createElementNS(namespace, name) { return new Element(this, namespace, String(name)); }
-    createElement(name) { return new Element(this, null, String(name).toLowerCase()); }
-    createTextNode(text) { return new Text(this, String(text)); }
-    createDocumentFragment() { return new Fragment(this); }
-    getElementById(id) { return collect(this, (node) => node.nodeType === 1 && node.getAttribute('id') === id)[0] || null; }
-    querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
-    querySelectorAll(selector) { return collect(this, matcher(String(selector))); }
-  }
-
-  function matcher(selector) {
-    let match;
-    if ((match = /^#([^\s.#[\]]+)$/.exec(selector))) return (node) => node.nodeType === 1 && node.getAttribute('id') === match[1];
-    if ((match = /^\[([\w-]+)=["']?([^"'\]]*)["']?\]$/.exec(selector))) return (node) => node.nodeType === 1 && node.getAttribute(match[1]) === match[2];
-    if (/^[a-zA-Z][\w-]*$/.test(selector)) return (node) => node.nodeType === 1 && node.tagName === selector;
-    throw new Error('unsupported selector: ' + selector);
-  }
-
-  function collect(node, predicate, out = []) {
-    for (const child of node.childNodes) {
-      if (predicate(child)) out.push(child);
-      collect(child, predicate, out);
-    }
-    return out;
-  }
-
-  // XML serialization. Text and attribute values escape &, <, > (and " in attributes).
-  const escapeText = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const escapeAttribute = (s) => escapeText(s).replace(/"/g, '&quot;');
-  function serialize(node, parentNamespace) {
-    if (node.nodeType === 3) return escapeText(node.data);
-    if (node.nodeType === -1) return node.markup;
-    if (node.nodeType === 9 || node.nodeType === 11) return node.childNodes.map((child) => serialize(child, null)).join('');
-    let out = '<' + node.tagName;
-    if (node.namespaceURI && node.namespaceURI !== parentNamespace && !node.attributes.has('xmlns')) {
-      out += ` xmlns="${node.namespaceURI}"`;
-    }
-    node.attributes.forEach((value, key) => { out += ` ${key}="${escapeAttribute(value)}"`; });
-    if (!node.childNodes.length) return out + '/>';
-    return out + '>' + node.childNodes.map((child) => serialize(child, node.namespaceURI)).join('') + `</${node.tagName}>`;
-  }
-  g.XMLSerializer = class XMLSerializer { serializeToString(node) { return serialize(node, null); } };
-  g.document = new Document();
-  g.Element = Element;
-  g.HTMLElement = Element;
-  g.SVGElement = Element;
-  g.Node = Node;
+    return { width, height, data };
+  };
 })();

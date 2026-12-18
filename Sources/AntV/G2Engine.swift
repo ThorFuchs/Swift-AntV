@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreGraphics
 import Foundation
+import DiagramKitWeb
 import JavaScriptCore
 
 /// Renders AntV G2 charts to SVG in JavaScriptCore, from any thread.
@@ -128,6 +129,12 @@ public final class G2Engine: @unchecked Sendable {
             TextMeasurer.metrics(of: text, font: font)
         }
         context.setObject(measure, forKeyedSubscript: "__measureText" as NSString)
+        // DiagramKitWeb's shared DOM, measured with the bundled fonts through `__measureText` above.
+        do {
+            try WebDOM.install(in: context)
+        } catch {
+            throw AntVError.engine("Loading dom.js: \(error)")
+        }
         for path in Self.scripts {
             guard let url = Self.resource(path), let script = try? String(contentsOf: url, encoding: .utf8) else {
                 throw AntVError.engine("A bundled script is missing: \(path)")

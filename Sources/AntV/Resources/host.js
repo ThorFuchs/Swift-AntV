@@ -53,15 +53,15 @@
   const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
   // Normalizes the serialized SVG: CSS translations become SVG transforms (G never sets both on one element),
-  // G's invalid `style="normal"` goes, and IDs are renumbered in document order under the prefix. G numbers
+  // the root's transparent CSS background goes (the SVG has none of its own), and IDs are renumbered in document order under the prefix. G numbers
   // its elements with process-wide counters, so without renumbering the output would depend on earlier renders.
   // G also writes one ID on several elements (the backgrounds of a mark's labels, for example); each repeat gets
   // an ID of its own, and references (`url(#…)`, `href="#…"`) keep pointing to the first element, the one a
   // browser resolves them to.
   function finish(svg, prefix) {
     let out = svg
-      .replace(/ style="transform:translate\((-?[\d.e+-]+)px, (-?[\d.e+-]+)px\);"/g, ' transform="translate($1,$2)"')
-      .replace(/ style="normal"/g, '');
+      .replace(/ style="transform:translate\((-?[\d.e+-]+)px, (-?[\d.e+-]+)px\)"/g, ' transform="translate($1,$2)"')
+      .replace(/ style="background:transparent"/g, '');
     const ids = new Map();
     for (const match of out.matchAll(/\sid="([^"]*)"/g)) if (!ids.has(match[1])) ids.set(match[1], prefix + ids.size);
     if (ids.size) {

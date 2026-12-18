@@ -22,7 +22,9 @@ later engines share its runtime, bundle and fonts:
 G2 specification (JSON)
   └─ Swift: G2Spec — strict JSON, rejected keys, types and external strings, with positions
   └─ JSContext (any thread, behind a lock)
-       ├─ prelude.js: minimal DOM, offscreen canvas backed by CoreText, timers and
+       ├─ dom.js (Swift-DiagramKit, DiagramKitWeb): the shared DOM and canvas, text measured
+       │              with the bundled fonts through CoreText
+       ├─ prelude.js: dom.js installed as the global document, G's canvas ink metrics, timers and
        │              animation frames run by the host, fixed clock, seeded Math.random,
        │              no fetch/XMLHttpRequest/WebSocket, an Image that can't be created
        │              (for instanceof checks), unhandled rejections and timer errors collected

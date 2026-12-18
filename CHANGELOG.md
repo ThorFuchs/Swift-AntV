@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+- The DOM and the offscreen canvas come from `dom.js` in
+  [Swift-DiagramKit](https://github.com/ThorFuchs/Swift-DiagramKit) 0.3.0
+  (`DiagramKitWeb`), shared with the other JavaScriptCore engines, instead of
+  this package's own copy in `prelude.js`. The prelude keeps the fixed clock,
+  seeded randomness, timers, late-error tracking and G's canvas ink metrics.
+- The SVG keeps its drawing: the only change is that CSS translations turned
+  into `transform` attributes now come after an element's other attributes.
+  `ArtworkKey.currentRevision` is 2, so stored artwork is drawn again.
+- The Node engine test loads `dom.js` from the Swift-DiagramKit checkout, or
+  from the file `DIAGRAMKIT_DOM` names.
+
 ## 0.1.1 (2026-12-14)
 
 - Errors G2 raises after its render promise resolves (a rejected promise

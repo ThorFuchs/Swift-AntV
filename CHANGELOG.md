@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-19)
 
 - The runtime, the DOM and the offscreen canvas come from `runtime.js`,
   `dom.js` and `canvas.js` in

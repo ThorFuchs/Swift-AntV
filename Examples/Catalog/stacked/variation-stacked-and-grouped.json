@@ -1,0 +1,194 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Each pair: 2025 left, 2026 right"
+  },
+  "data": [
+    {
+      "q": "Spring",
+      "y": "2025",
+      "s": "Wind",
+      "v": 22
+    },
+    {
+      "q": "Spring",
+      "y": "2025",
+      "s": "Sun",
+      "v": 16
+    },
+    {
+      "q": "Spring",
+      "y": "2025",
+      "s": "Hydro",
+      "v": 9
+    },
+    {
+      "q": "Spring",
+      "y": "2026",
+      "s": "Wind",
+      "v": 24.6
+    },
+    {
+      "q": "Spring",
+      "y": "2026",
+      "s": "Sun",
+      "v": 17.9
+    },
+    {
+      "q": "Spring",
+      "y": "2026",
+      "s": "Hydro",
+      "v": 10.1
+    },
+    {
+      "q": "Summer",
+      "y": "2025",
+      "s": "Wind",
+      "v": 17.6
+    },
+    {
+      "q": "Summer",
+      "y": "2025",
+      "s": "Sun",
+      "v": 12.8
+    },
+    {
+      "q": "Summer",
+      "y": "2025",
+      "s": "Hydro",
+      "v": 7.2
+    },
+    {
+      "q": "Summer",
+      "y": "2026",
+      "s": "Wind",
+      "v": 19.7
+    },
+    {
+      "q": "Summer",
+      "y": "2026",
+      "s": "Sun",
+      "v": 14.3
+    },
+    {
+      "q": "Summer",
+      "y": "2026",
+      "s": "Hydro",
+      "v": 8.1
+    },
+    {
+      "q": "Autumn",
+      "y": "2025",
+      "s": "Wind",
+      "v": 24.2
+    },
+    {
+      "q": "Autumn",
+      "y": "2025",
+      "s": "Sun",
+      "v": 17.6
+    },
+    {
+      "q": "Autumn",
+      "y": "2025",
+      "s": "Hydro",
+      "v": 9.9
+    },
+    {
+      "q": "Autumn",
+      "y": "2026",
+      "s": "Wind",
+      "v": 27.1
+    },
+    {
+      "q": "Autumn",
+      "y": "2026",
+      "s": "Sun",
+      "v": 19.7
+    },
+    {
+      "q": "Autumn",
+      "y": "2026",
+      "s": "Hydro",
+      "v": 11.1
+    },
+    {
+      "q": "Winter",
+      "y": "2025",
+      "s": "Wind",
+      "v": 30.8
+    },
+    {
+      "q": "Winter",
+      "y": "2025",
+      "s": "Sun",
+      "v": 22.4
+    },
+    {
+      "q": "Winter",
+      "y": "2025",
+      "s": "Hydro",
+      "v": 12.6
+    },
+    {
+      "q": "Winter",
+      "y": "2026",
+      "s": "Wind",
+      "v": 34.5
+    },
+    {
+      "q": "Winter",
+      "y": "2026",
+      "s": "Sun",
+      "v": 25.1
+    },
+    {
+      "q": "Winter",
+      "y": "2026",
+      "s": "Hydro",
+      "v": 14.1
+    }
+  ],
+  "encode": {
+    "x": "q",
+    "y": "v",
+    "color": "s",
+    "series": "y"
+  },
+  "transform": [
+    {
+      "type": "stackY",
+      "groupBy": [
+        "x",
+        "series"
+      ],
+      "orderBy": "color"
+    }
+  ],
+  "scale": {
+    "color": {
+      "range": [
+        "#0D9488",
+        "#F59E0B",
+        "#0EA5E9"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "GWh"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  },
+  "style": {
+    "inset": 1,
+    "radius": 3
+  }
+}

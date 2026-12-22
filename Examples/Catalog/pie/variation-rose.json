@@ -1,0 +1,106 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Millimetres in 2026"
+  },
+  "data": [
+    {
+      "m": "Jan",
+      "mm": 88
+    },
+    {
+      "m": "Feb",
+      "mm": 71
+    },
+    {
+      "m": "Mar",
+      "mm": 64
+    },
+    {
+      "m": "Apr",
+      "mm": 48
+    },
+    {
+      "m": "May",
+      "mm": 41
+    },
+    {
+      "m": "Jun",
+      "mm": 36
+    },
+    {
+      "m": "Jul",
+      "mm": 30
+    },
+    {
+      "m": "Aug",
+      "mm": 44
+    },
+    {
+      "m": "Sep",
+      "mm": 62
+    },
+    {
+      "m": "Oct",
+      "mm": 85
+    },
+    {
+      "m": "Nov",
+      "mm": 97
+    },
+    {
+      "m": "Dec",
+      "mm": 92
+    }
+  ],
+  "encode": {
+    "x": "m",
+    "y": "mm",
+    "color": "m"
+  },
+  "coordinate": {
+    "type": "polar",
+    "innerRadius": 0.15
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#6366F1",
+        "#0EA5E9",
+        "#38BDF8",
+        "#0D9488",
+        "#2DD4BF",
+        "#F59E0B",
+        "#FBBF24",
+        "#F97362",
+        "#E11D48",
+        "#8B5CF6",
+        "#A78BFA"
+      ]
+    },
+    "x": {
+      "padding": 0
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "grid": false
+    },
+    "y": false
+  },
+  "legend": false,
+  "style": {
+    "stroke": "#fff",
+    "lineWidth": 1,
+    "radius": 4
+  },
+  "labels": [
+    {
+      "text": "mm",
+      "position": "inside",
+      "fill": "#fff"
+    }
+  ]
+}

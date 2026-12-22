@@ -1,0 +1,124 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Trips per hundred, by district"
+  },
+  "data": [
+    {
+      "d": "Harbour",
+      "m": "On foot",
+      "n": 19.8
+    },
+    {
+      "d": "Harbour",
+      "m": "Tram",
+      "n": 11.4
+    },
+    {
+      "d": "Harbour",
+      "m": "Car",
+      "n": 6.8
+    },
+    {
+      "d": "Old Town",
+      "m": "On foot",
+      "n": 9.2
+    },
+    {
+      "d": "Old Town",
+      "m": "Tram",
+      "n": 11.1
+    },
+    {
+      "d": "Old Town",
+      "m": "Car",
+      "n": 6.8
+    },
+    {
+      "d": "Hillside",
+      "m": "On foot",
+      "n": 4.6
+    },
+    {
+      "d": "Hillside",
+      "m": "Tram",
+      "n": 7.3
+    },
+    {
+      "d": "Hillside",
+      "m": "Car",
+      "n": 9
+    },
+    {
+      "d": "Meadow",
+      "m": "On foot",
+      "n": 1.7
+    },
+    {
+      "d": "Meadow",
+      "m": "Tram",
+      "n": 3.9
+    },
+    {
+      "d": "Meadow",
+      "m": "Car",
+      "n": 8.4
+    }
+  ],
+  "encode": {
+    "x": "d",
+    "y": "n",
+    "color": "m"
+  },
+  "transform": [
+    {
+      "type": "flexX",
+      "field": "n",
+      "reducer": "sum"
+    },
+    {
+      "type": "stackY"
+    },
+    {
+      "type": "normalizeY"
+    }
+  ],
+  "scale": {
+    "color": {
+      "range": [
+        "#0D9488",
+        "#4F46E5",
+        "#F97362"
+      ]
+    },
+    "x": {
+      "paddingInner": 0,
+      "paddingOuter": 0
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": false,
+      "labelFormatter": ".0%"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  },
+  "style": {
+    "stroke": "#fff",
+    "lineWidth": 2
+  },
+  "labels": [
+    {
+      "text": "n",
+      "position": "inside",
+      "fill": "#fff"
+    }
+  ]
+}

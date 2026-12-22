@@ -1,0 +1,121 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Dry months bring guests"
+  },
+  "data": [
+    {
+      "m": "Jan",
+      "rain": 88,
+      "g": 9
+    },
+    {
+      "m": "Feb",
+      "rain": 71,
+      "g": 11
+    },
+    {
+      "m": "Mar",
+      "rain": 64,
+      "g": 18
+    },
+    {
+      "m": "Apr",
+      "rain": 48,
+      "g": 27
+    },
+    {
+      "m": "May",
+      "rain": 41,
+      "g": 38
+    },
+    {
+      "m": "Jun",
+      "rain": 36,
+      "g": 52
+    },
+    {
+      "m": "Jul",
+      "rain": 30,
+      "g": 64
+    },
+    {
+      "m": "Aug",
+      "rain": 44,
+      "g": 61
+    },
+    {
+      "m": "Sep",
+      "rain": 62,
+      "g": 40
+    },
+    {
+      "m": "Oct",
+      "rain": 85,
+      "g": 24
+    },
+    {
+      "m": "Nov",
+      "rain": 97,
+      "g": 13
+    },
+    {
+      "m": "Dec",
+      "rain": 92,
+      "g": 15
+    }
+  ],
+  "axis": {
+    "x": {
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "m",
+        "y": "rain"
+      },
+      "style": {
+        "fill": "#0EA5E9",
+        "fillOpacity": 0.8,
+        "radiusTopLeft": 4,
+        "radiusTopRight": 4
+      },
+      "axis": {
+        "y": {
+          "title": "Rain (mm)",
+          "titleFill": "#0EA5E9"
+        }
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "m",
+        "y": "g",
+        "shape": "smooth"
+      },
+      "scale": {
+        "y": {
+          "independent": true,
+          "domainMin": 0,
+          "domainMax": 70
+        }
+      },
+      "style": {
+        "stroke": "#F97362",
+        "lineWidth": 4
+      },
+      "axis": {
+        "y": {
+          "position": "right",
+          "title": "Guests (thousand)",
+          "titleFill": "#F97362",
+          "grid": false
+        }
+      }
+    }
+  ]
+}

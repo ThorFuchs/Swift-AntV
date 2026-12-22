@@ -1,0 +1,285 @@
+{
+  "type": "view",
+  "scale": {
+    "color": {
+      "domain": [
+        "up",
+        "down"
+      ],
+      "range": [
+        "#0D9488",
+        "#E11D48"
+      ]
+    },
+    "x": {
+      "type": "band",
+      "padding": 0.35
+    },
+    "y": {
+      "nice": true,
+      "domainMin": 29,
+      "domainMax": 37
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Day"
+    },
+    "y": {
+      "title": false
+    }
+  },
+  "legend": false,
+  "children": [
+    {
+      "type": "link",
+      "data": [
+        {
+          "d": 1,
+          "open": 31,
+          "close": 32.05,
+          "high": 32.22,
+          "low": 30.37,
+          "dir": "up",
+          "vol": 40
+        },
+        {
+          "d": 2,
+          "open": 32.12,
+          "close": 31.1,
+          "high": 32.2,
+          "low": 31.09,
+          "dir": "down",
+          "vol": 50
+        },
+        {
+          "d": 3,
+          "open": 31.14,
+          "close": 32.9,
+          "high": 33.19,
+          "low": 30.9,
+          "dir": "up",
+          "vol": 33
+        },
+        {
+          "d": 4,
+          "open": 32.8,
+          "close": 34.58,
+          "high": 34.64,
+          "low": 32.56,
+          "dir": "up",
+          "vol": 24
+        },
+        {
+          "d": 5,
+          "open": 34.63,
+          "close": 34.38,
+          "high": 35.29,
+          "low": 33.75,
+          "dir": "down",
+          "vol": 28
+        },
+        {
+          "d": 6,
+          "open": 34.69,
+          "close": 34.07,
+          "high": 34.79,
+          "low": 33.22,
+          "dir": "down",
+          "vol": 26
+        },
+        {
+          "d": 7,
+          "open": 34.31,
+          "close": 31.96,
+          "high": 34.78,
+          "low": 31.83,
+          "dir": "down",
+          "vol": 20
+        },
+        {
+          "d": 8,
+          "open": 32.04,
+          "close": 32.22,
+          "high": 32.57,
+          "low": 31.25,
+          "dir": "up",
+          "vol": 21
+        },
+        {
+          "d": 9,
+          "open": 31.86,
+          "close": 32.96,
+          "high": 33.26,
+          "low": 31.4,
+          "dir": "up",
+          "vol": 27
+        },
+        {
+          "d": 10,
+          "open": 32.94,
+          "close": 33.71,
+          "high": 33.86,
+          "low": 32.71,
+          "dir": "up",
+          "vol": 42
+        },
+        {
+          "d": 11,
+          "open": 33.71,
+          "close": 34.18,
+          "high": 34.24,
+          "low": 33.04,
+          "dir": "up",
+          "vol": 33
+        },
+        {
+          "d": 12,
+          "open": 34.38,
+          "close": 34.31,
+          "high": 34.61,
+          "low": 33.75,
+          "dir": "down",
+          "vol": 29
+        }
+      ],
+      "encode": {
+        "x": "d",
+        "y": [
+          "low",
+          "high"
+        ],
+        "color": "dir"
+      },
+      "style": {
+        "lineWidth": 1.5
+      }
+    },
+    {
+      "type": "interval",
+      "data": [
+        {
+          "d": 1,
+          "open": 31,
+          "close": 32.05,
+          "high": 32.22,
+          "low": 30.37,
+          "dir": "up",
+          "vol": 40
+        },
+        {
+          "d": 2,
+          "open": 32.12,
+          "close": 31.1,
+          "high": 32.2,
+          "low": 31.09,
+          "dir": "down",
+          "vol": 50
+        },
+        {
+          "d": 3,
+          "open": 31.14,
+          "close": 32.9,
+          "high": 33.19,
+          "low": 30.9,
+          "dir": "up",
+          "vol": 33
+        },
+        {
+          "d": 4,
+          "open": 32.8,
+          "close": 34.58,
+          "high": 34.64,
+          "low": 32.56,
+          "dir": "up",
+          "vol": 24
+        },
+        {
+          "d": 5,
+          "open": 34.63,
+          "close": 34.38,
+          "high": 35.29,
+          "low": 33.75,
+          "dir": "down",
+          "vol": 28
+        },
+        {
+          "d": 6,
+          "open": 34.69,
+          "close": 34.07,
+          "high": 34.79,
+          "low": 33.22,
+          "dir": "down",
+          "vol": 26
+        },
+        {
+          "d": 7,
+          "open": 34.31,
+          "close": 31.96,
+          "high": 34.78,
+          "low": 31.83,
+          "dir": "down",
+          "vol": 20
+        },
+        {
+          "d": 8,
+          "open": 32.04,
+          "close": 32.22,
+          "high": 32.57,
+          "low": 31.25,
+          "dir": "up",
+          "vol": 21
+        },
+        {
+          "d": 9,
+          "open": 31.86,
+          "close": 32.96,
+          "high": 33.26,
+          "low": 31.4,
+          "dir": "up",
+          "vol": 27
+        },
+        {
+          "d": 10,
+          "open": 32.94,
+          "close": 33.71,
+          "high": 33.86,
+          "low": 32.71,
+          "dir": "up",
+          "vol": 42
+        },
+        {
+          "d": 11,
+          "open": 33.71,
+          "close": 34.18,
+          "high": 34.24,
+          "low": 33.04,
+          "dir": "up",
+          "vol": 33
+        },
+        {
+          "d": 12,
+          "open": 34.38,
+          "close": 34.31,
+          "high": 34.61,
+          "low": 33.75,
+          "dir": "down",
+          "vol": 29
+        }
+      ],
+      "encode": {
+        "x": "d",
+        "y": [
+          "open",
+          "close"
+        ],
+        "color": "dir"
+      },
+      "style": {
+        "radius": 1,
+        "maxWidth": 26,
+        "minHeight": 1
+      }
+    }
+  ]
+}

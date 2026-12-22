@@ -66,10 +66,11 @@ by `SWIFT_ANTV_BENCHMARK=1 swift test -c release --filter RenderBenchmark`
 
 ## Examples
 
-[Examples/Catalog](Examples/Catalog) holds 90 original chart specifications:
-a simple, an advanced and a showcase example for each of 30 mark and chart
+[Examples/Catalog](Examples/Catalog) holds 142 original chart specifications:
+a simple, an advanced and a showcase example for each of 32 mark and chart
 families, from bars, lines and pies to violins, connectors, vector fields, sankeys, chords,
-force graphs, gauges, facets and dashboards. They show G2's themes, the
+force graphs, funnels, candlesticks, gauges, facets and dashboards, and 46 variations such as
+waterfall, marimekko, bump and pareto charts. They show G2's themes, the
 expression syntax and how to keep a chart readable in the dark theme, and the
 tests render all of them.
 

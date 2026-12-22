@@ -1,0 +1,158 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Per cent of all residents"
+  },
+  "data": [
+    {
+      "age": "80+",
+      "sex": "Men",
+      "v": -1.8,
+      "label": "1.8"
+    },
+    {
+      "age": "80+",
+      "sex": "Women",
+      "v": 2.9,
+      "label": "2.9"
+    },
+    {
+      "age": "70–79",
+      "sex": "Men",
+      "v": -3.6,
+      "label": "3.6"
+    },
+    {
+      "age": "70–79",
+      "sex": "Women",
+      "v": 4.4,
+      "label": "4.4"
+    },
+    {
+      "age": "60–69",
+      "sex": "Men",
+      "v": -5.6,
+      "label": "5.6"
+    },
+    {
+      "age": "60–69",
+      "sex": "Women",
+      "v": 6.1,
+      "label": "6.1"
+    },
+    {
+      "age": "50–59",
+      "sex": "Men",
+      "v": -7.0,
+      "label": "7.0"
+    },
+    {
+      "age": "50–59",
+      "sex": "Women",
+      "v": 7.3,
+      "label": "7.3"
+    },
+    {
+      "age": "40–49",
+      "sex": "Men",
+      "v": -6.5,
+      "label": "6.5"
+    },
+    {
+      "age": "40–49",
+      "sex": "Women",
+      "v": 6.8,
+      "label": "6.8"
+    },
+    {
+      "age": "30–39",
+      "sex": "Men",
+      "v": -6.8,
+      "label": "6.8"
+    },
+    {
+      "age": "30–39",
+      "sex": "Women",
+      "v": 7.0,
+      "label": "7.0"
+    },
+    {
+      "age": "20–29",
+      "sex": "Men",
+      "v": -6.9,
+      "label": "6.9"
+    },
+    {
+      "age": "20–29",
+      "sex": "Women",
+      "v": 6.6,
+      "label": "6.6"
+    },
+    {
+      "age": "10–19",
+      "sex": "Men",
+      "v": -5.7,
+      "label": "5.7"
+    },
+    {
+      "age": "10–19",
+      "sex": "Women",
+      "v": 5.4,
+      "label": "5.4"
+    },
+    {
+      "age": "0–9",
+      "sex": "Men",
+      "v": -5.4,
+      "label": "5.4"
+    },
+    {
+      "age": "0–9",
+      "sex": "Women",
+      "v": 5.1,
+      "label": "5.1"
+    }
+  ],
+  "encode": {
+    "x": "age",
+    "y": "v",
+    "color": "sex"
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        "Men",
+        "Women"
+      ],
+      "range": [
+        "#0EA5E9",
+        "#8B5CF6"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": false
+  },
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  },
+  "labels": [
+    {
+      "text": "label",
+      "position": "inside",
+      "fill": "#fff"
+    }
+  ]
+}

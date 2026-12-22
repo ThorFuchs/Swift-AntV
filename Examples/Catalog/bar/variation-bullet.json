@@ -1,0 +1,123 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Garden goals for 2026"
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        100
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Per cent of plan"
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "g": "Compost",
+          "v": 100
+        },
+        {
+          "g": "Rain barrels",
+          "v": 100
+        },
+        {
+          "g": "Volunteers",
+          "v": 100
+        },
+        {
+          "g": "New beds",
+          "v": 100
+        }
+      ],
+      "encode": {
+        "x": "g",
+        "y": "v"
+      },
+      "style": {
+        "fill": "#94A3B8",
+        "fillOpacity": 0.25,
+        "maxWidth": 44
+      },
+      "tooltip": false
+    },
+    {
+      "type": "interval",
+      "data": [
+        {
+          "g": "Compost",
+          "v": 62
+        },
+        {
+          "g": "Rain barrels",
+          "v": 88
+        },
+        {
+          "g": "Volunteers",
+          "v": 54
+        },
+        {
+          "g": "New beds",
+          "v": 36
+        }
+      ],
+      "encode": {
+        "x": "g",
+        "y": "v"
+      },
+      "style": {
+        "fill": "#4F46E5",
+        "maxWidth": 18,
+        "radius": 3
+      }
+    },
+    {
+      "type": "point",
+      "data": [
+        {
+          "g": "Compost",
+          "v": 80
+        },
+        {
+          "g": "Rain barrels",
+          "v": 75
+        },
+        {
+          "g": "Volunteers",
+          "v": 60
+        },
+        {
+          "g": "New beds",
+          "v": 65
+        }
+      ],
+      "encode": {
+        "x": "g",
+        "y": "v",
+        "shape": "line",
+        "size": 18
+      },
+      "style": {
+        "stroke": "#F97362",
+        "lineWidth": 4
+      }
+    }
+  ]
+}

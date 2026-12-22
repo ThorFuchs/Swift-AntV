@@ -29,7 +29,7 @@ import Testing
 
     struct Example: Decodable, Sendable, CustomTestStringConvertible {
         let file: String
-        let tier: String
+        let tier: String?
         let title: String
         let summary: String
         let features: [String]
@@ -54,10 +54,11 @@ import Testing
         var listed = Set<String>()
         for kind in manifest.types {
             #expect(!kind.title.isEmpty && !kind.symbol.isEmpty && !kind.summary.isEmpty, "\(kind.id)")
-            #expect(kind.examples.map(\.tier) == Self.tiers, "\(kind.id) has one simple, advanced and showcase example")
+            #expect(kind.examples.prefix(Self.tiers.count).map(\.tier) == Self.tiers.map(Optional.some), "\(kind.id) has one simple, advanced and showcase example")
+            #expect(kind.examples.dropFirst(Self.tiers.count).allSatisfy { $0.tier == nil }, "\(kind.id) lists its variations after the tiers")
             for example in kind.examples {
                 #expect(listed.insert(example.file).inserted, "\(example.file) is listed once")
-                #expect(example.file.hasPrefix("\(kind.id)/\(example.tier)-") && example.file.hasSuffix(".json"), "\(example.file)")
+                #expect(example.file.hasPrefix("\(kind.id)/\(example.tier ?? "variation")-") && example.file.hasSuffix(".json"), "\(example.file)")
                 #expect((2...6).contains(example.features.count), "\(example.file)")
                 #expect(!example.title.isEmpty && !example.summary.isEmpty, "\(example.file)")
                 #expect(example.size.map { $0.count == 2 && $0.allSatisfy { $0 > 0 } } ?? true, "\(example.file)")

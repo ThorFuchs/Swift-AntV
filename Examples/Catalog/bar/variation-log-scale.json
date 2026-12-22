@@ -1,0 +1,86 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "From twelve people to forty thousand"
+  },
+  "data": [
+    {
+      "i": "Amber",
+      "one": 1,
+      "p": 41200
+    },
+    {
+      "i": "Skerry",
+      "one": 1,
+      "p": 9600
+    },
+    {
+      "i": "Osk",
+      "one": 1,
+      "p": 2300
+    },
+    {
+      "i": "Mirrin",
+      "one": 1,
+      "p": 640
+    },
+    {
+      "i": "Tasse",
+      "one": 1,
+      "p": 180
+    },
+    {
+      "i": "Ruvel",
+      "one": 1,
+      "p": 45
+    },
+    {
+      "i": "Aske",
+      "one": 1,
+      "p": 12
+    }
+  ],
+  "encode": {
+    "x": "i",
+    "y": [
+      "one",
+      "p"
+    ],
+    "color": "p"
+  },
+  "scale": {
+    "y": {
+      "type": "log",
+      "base": 10,
+      "domainMin": 1,
+      "nice": true
+    },
+    "color": {
+      "type": "log",
+      "domain": [
+        10,
+        50000
+      ],
+      "range": [
+        "#0EA5E9",
+        "#4F46E5"
+      ]
+    }
+  },
+  "legend": false,
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "People (log scale)"
+    }
+  },
+  "labels": [
+    {
+      "text": "p",
+      "position": "inside",
+      "fill": "#fff"
+    }
+  ]
+}

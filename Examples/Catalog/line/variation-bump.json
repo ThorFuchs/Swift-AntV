@@ -1,0 +1,256 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Toy shop ranking"
+  },
+  "data": [
+    {
+      "y": "2020",
+      "toy": "Kites",
+      "rank": 1
+    },
+    {
+      "y": "2021",
+      "toy": "Kites",
+      "rank": 1
+    },
+    {
+      "y": "2022",
+      "toy": "Kites",
+      "rank": 2
+    },
+    {
+      "y": "2023",
+      "toy": "Kites",
+      "rank": 3
+    },
+    {
+      "y": "2024",
+      "toy": "Kites",
+      "rank": 3
+    },
+    {
+      "y": "2025",
+      "toy": "Kites",
+      "rank": 2
+    },
+    {
+      "y": "2026",
+      "toy": "Kites",
+      "rank": 1
+    },
+    {
+      "y": "2020",
+      "toy": "Puzzles",
+      "rank": 2
+    },
+    {
+      "y": "2021",
+      "toy": "Puzzles",
+      "rank": 3
+    },
+    {
+      "y": "2022",
+      "toy": "Puzzles",
+      "rank": 1
+    },
+    {
+      "y": "2023",
+      "toy": "Puzzles",
+      "rank": 1
+    },
+    {
+      "y": "2024",
+      "toy": "Puzzles",
+      "rank": 2
+    },
+    {
+      "y": "2025",
+      "toy": "Puzzles",
+      "rank": 1
+    },
+    {
+      "y": "2026",
+      "toy": "Puzzles",
+      "rank": 2
+    },
+    {
+      "y": "2020",
+      "toy": "Marbles",
+      "rank": 4
+    },
+    {
+      "y": "2021",
+      "toy": "Marbles",
+      "rank": 5
+    },
+    {
+      "y": "2022",
+      "toy": "Marbles",
+      "rank": 5
+    },
+    {
+      "y": "2023",
+      "toy": "Marbles",
+      "rank": 4
+    },
+    {
+      "y": "2024",
+      "toy": "Marbles",
+      "rank": 4
+    },
+    {
+      "y": "2025",
+      "toy": "Marbles",
+      "rank": 4
+    },
+    {
+      "y": "2026",
+      "toy": "Marbles",
+      "rank": 3
+    },
+    {
+      "y": "2020",
+      "toy": "Yo-yos",
+      "rank": 3
+    },
+    {
+      "y": "2021",
+      "toy": "Yo-yos",
+      "rank": 2
+    },
+    {
+      "y": "2022",
+      "toy": "Yo-yos",
+      "rank": 3
+    },
+    {
+      "y": "2023",
+      "toy": "Yo-yos",
+      "rank": 2
+    },
+    {
+      "y": "2024",
+      "toy": "Yo-yos",
+      "rank": 1
+    },
+    {
+      "y": "2025",
+      "toy": "Yo-yos",
+      "rank": 3
+    },
+    {
+      "y": "2026",
+      "toy": "Yo-yos",
+      "rank": 4
+    },
+    {
+      "y": "2020",
+      "toy": "Robots",
+      "rank": 5
+    },
+    {
+      "y": "2021",
+      "toy": "Robots",
+      "rank": 4
+    },
+    {
+      "y": "2022",
+      "toy": "Robots",
+      "rank": 4
+    },
+    {
+      "y": "2023",
+      "toy": "Robots",
+      "rank": 5
+    },
+    {
+      "y": "2024",
+      "toy": "Robots",
+      "rank": 5
+    },
+    {
+      "y": "2025",
+      "toy": "Robots",
+      "rank": 5
+    },
+    {
+      "y": "2026",
+      "toy": "Robots",
+      "rank": 5
+    }
+  ],
+  "insetRight": 70,
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6"
+      ]
+    },
+    "y": {
+      "domain": [
+        5.4,
+        0.6
+      ],
+      "nice": false
+    },
+    "x": {
+      "range": [
+        0.05,
+        0.98
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": false
+  },
+  "legend": false,
+  "children": [
+    {
+      "type": "line",
+      "encode": {
+        "x": "y",
+        "y": "rank",
+        "color": "toy",
+        "shape": "smooth"
+      },
+      "style": {
+        "lineWidth": 6
+      },
+      "labels": [
+        {
+          "text": "toy",
+          "selector": "last",
+          "dx": 18,
+          "textAlign": "start",
+          "fontWeight": "bold"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "y",
+        "y": "rank",
+        "color": "toy",
+        "shape": "point",
+        "size": 14
+      },
+      "labels": [
+        {
+          "text": "rank",
+          "position": "inside",
+          "fill": "#fff",
+          "fontWeight": "bold"
+        }
+      ]
+    }
+  ]
+}

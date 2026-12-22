@@ -1,0 +1,89 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "What becomes of a hundred seeds",
+    "subtitle": "A season on a small vegetable farm"
+  },
+  "data": [
+    {
+      "s": "Seeds sown",
+      "n": 100,
+      "l": "100 %"
+    },
+    {
+      "s": "Sprouted",
+      "n": 82,
+      "l": "82 %"
+    },
+    {
+      "s": "Planted out",
+      "n": 63,
+      "l": "63 %"
+    },
+    {
+      "s": "Harvested",
+      "n": 51,
+      "l": "51 %"
+    },
+    {
+      "s": "Sold",
+      "n": 38,
+      "l": "38 %"
+    }
+  ],
+  "encode": {
+    "x": "s",
+    "y": "n",
+    "color": "s",
+    "shape": "pyramid"
+  },
+  "transform": [
+    {
+      "type": "symmetryY"
+    }
+  ],
+  "scale": {
+    "x": {
+      "padding": 0
+    },
+    "color": {
+      "range": [
+        "#0D9488",
+        "#14B8A6",
+        "#F59E0B",
+        "#F97362",
+        "#E11D48"
+      ]
+    }
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "axis": false,
+  "legend": false,
+  "style": {
+    "stroke": "#fff",
+    "lineWidth": 3
+  },
+  "labels": [
+    {
+      "text": "l",
+      "position": "inside",
+      "fill": "#fff",
+      "fontSize": 18,
+      "fontWeight": "bold"
+    },
+    {
+      "text": "s",
+      "position": "right",
+      "textAlign": "start",
+      "dx": 30,
+      "fontSize": 14
+    }
+  ],
+  "paddingRight": 150
+}

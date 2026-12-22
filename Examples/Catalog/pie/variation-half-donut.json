@@ -1,0 +1,85 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Elected in May"
+  },
+  "coordinate": {
+    "type": "theta",
+    "innerRadius": 0.55,
+    "startAngle": -3.1416,
+    "endAngle": 0
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#0D9488",
+        "#4F46E5",
+        "#F59E0B",
+        "#F97362",
+        "#64748B"
+      ]
+    }
+  },
+  "legend": false,
+  "paddingBottom": -150,
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "p": "Green",
+          "n": 13
+        },
+        {
+          "p": "Centre",
+          "n": 11
+        },
+        {
+          "p": "Citizens",
+          "n": 8
+        },
+        {
+          "p": "Harbour",
+          "n": 6
+        },
+        {
+          "p": "Free",
+          "n": 3
+        }
+      ],
+      "encode": {
+        "y": "n",
+        "color": "p"
+      },
+      "transform": [
+        {
+          "type": "stackY"
+        }
+      ],
+      "style": {
+        "stroke": "#fff",
+        "lineWidth": 2
+      },
+      "labels": [
+        {
+          "text": "p",
+          "position": "inside",
+          "fill": "#fff",
+          "fontWeight": "bold"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "41 seats",
+        "x": "50%",
+        "y": "46%",
+        "textAlign": "center",
+        "fontSize": 32,
+        "fontWeight": "bold",
+        "fill": "#64748B"
+      }
+    }
+  ]
+}

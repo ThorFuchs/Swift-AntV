@@ -1,0 +1,114 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Two reasons make up most complaints"
+  },
+  "data": [
+    {
+      "why": "Late tram",
+      "n": 46,
+      "cum": 46
+    },
+    {
+      "why": "Wrong stop",
+      "n": 24,
+      "cum": 70
+    },
+    {
+      "why": "Heat",
+      "n": 14,
+      "cum": 84
+    },
+    {
+      "why": "Noise",
+      "n": 9,
+      "cum": 93
+    },
+    {
+      "why": "Lost item",
+      "n": 5,
+      "cum": 98
+    },
+    {
+      "why": "Other",
+      "n": 2,
+      "cum": 100
+    }
+  ],
+  "axis": {
+    "x": {
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "why",
+        "y": "n"
+      },
+      "style": {
+        "fill": "#0EA5E9",
+        "radiusTopLeft": 4,
+        "radiusTopRight": 4
+      },
+      "scale": {
+        "y": {
+          "domainMax": 50
+        }
+      },
+      "axis": {
+        "y": {
+          "title": "Complaints"
+        }
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "why",
+        "y": "cum"
+      },
+      "scale": {
+        "y": {
+          "independent": true,
+          "domainMin": 0,
+          "domainMax": 105
+        }
+      },
+      "axis": {
+        "y": {
+          "position": "right",
+          "title": "Running share (%)",
+          "grid": false
+        }
+      },
+      "style": {
+        "stroke": "#F97362",
+        "lineWidth": 3
+      }
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "why",
+        "y": "cum",
+        "shape": "point",
+        "size": 5
+      },
+      "scale": {
+        "y": {
+          "independent": true,
+          "domainMin": 0,
+          "domainMax": 105
+        }
+      },
+      "axis": {
+        "y": false
+      },
+      "style": {
+        "fill": "#F97362"
+      }
+    }
+  ]
+}

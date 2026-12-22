@@ -1,0 +1,182 @@
+{
+  "type": "line",
+  "title": {
+    "title": "Water prices since 2018"
+  },
+  "data": [
+    {
+      "y": "2018",
+      "place": "Harbour",
+      "price": 1.4
+    },
+    {
+      "y": "2019",
+      "place": "Harbour",
+      "price": 1.4
+    },
+    {
+      "y": "2020",
+      "place": "Harbour",
+      "price": 1.5
+    },
+    {
+      "y": "2021",
+      "place": "Harbour",
+      "price": 1.5
+    },
+    {
+      "y": "2022",
+      "place": "Harbour",
+      "price": 1.7
+    },
+    {
+      "y": "2023",
+      "place": "Harbour",
+      "price": 1.7
+    },
+    {
+      "y": "2024",
+      "place": "Harbour",
+      "price": 1.8
+    },
+    {
+      "y": "2025",
+      "place": "Harbour",
+      "price": 2.0
+    },
+    {
+      "y": "2026",
+      "place": "Harbour",
+      "price": 2.0
+    },
+    {
+      "y": "2018",
+      "place": "Hillside",
+      "price": 1.8
+    },
+    {
+      "y": "2019",
+      "place": "Hillside",
+      "price": 1.8
+    },
+    {
+      "y": "2020",
+      "place": "Hillside",
+      "price": 1.9
+    },
+    {
+      "y": "2021",
+      "place": "Hillside",
+      "price": 2.1
+    },
+    {
+      "y": "2022",
+      "place": "Hillside",
+      "price": 2.1
+    },
+    {
+      "y": "2023",
+      "place": "Hillside",
+      "price": 2.2
+    },
+    {
+      "y": "2024",
+      "place": "Hillside",
+      "price": 2.4
+    },
+    {
+      "y": "2025",
+      "place": "Hillside",
+      "price": 2.4
+    },
+    {
+      "y": "2026",
+      "place": "Hillside",
+      "price": 2.6
+    },
+    {
+      "y": "2018",
+      "place": "Old Town",
+      "price": 2.3
+    },
+    {
+      "y": "2019",
+      "place": "Old Town",
+      "price": 2.4
+    },
+    {
+      "y": "2020",
+      "place": "Old Town",
+      "price": 2.4
+    },
+    {
+      "y": "2021",
+      "place": "Old Town",
+      "price": 2.6
+    },
+    {
+      "y": "2022",
+      "place": "Old Town",
+      "price": 2.7
+    },
+    {
+      "y": "2023",
+      "place": "Old Town",
+      "price": 2.7
+    },
+    {
+      "y": "2024",
+      "place": "Old Town",
+      "price": 3.0
+    },
+    {
+      "y": "2025",
+      "place": "Old Town",
+      "price": 3.0
+    },
+    {
+      "y": "2026",
+      "place": "Old Town",
+      "price": 3.1
+    }
+  ],
+  "encode": {
+    "x": "y",
+    "y": "price",
+    "color": "place",
+    "shape": "hv"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362"
+      ]
+    },
+    "y": {
+      "domainMin": 1.2
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "€ per m³"
+    }
+  },
+  "legend": false,
+  "insetRight": 80,
+  "style": {
+    "lineWidth": 3
+  },
+  "labels": [
+    {
+      "text": "place",
+      "selector": "last",
+      "dx": 8,
+      "textAlign": "start"
+    }
+  ]
+}

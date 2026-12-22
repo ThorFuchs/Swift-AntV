@@ -1,0 +1,110 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "From 42 to 39 in one year"
+  },
+  "data": [
+    {
+      "step": "Opening",
+      "a": 0,
+      "b": 42,
+      "kind": "Balance",
+      "label": "42"
+    },
+    {
+      "step": "Plant sale",
+      "a": 42,
+      "b": 60,
+      "kind": "Income",
+      "label": "+18"
+    },
+    {
+      "step": "Seed swap",
+      "a": 60,
+      "b": 67,
+      "kind": "Income",
+      "label": "+7"
+    },
+    {
+      "step": "Tools",
+      "a": 67,
+      "b": 54,
+      "kind": "Costs",
+      "label": "−13"
+    },
+    {
+      "step": "Water",
+      "a": 54,
+      "b": 45,
+      "kind": "Costs",
+      "label": "−9"
+    },
+    {
+      "step": "Grant",
+      "a": 45,
+      "b": 60,
+      "kind": "Income",
+      "label": "+15"
+    },
+    {
+      "step": "Shed roof",
+      "a": 60,
+      "b": 39,
+      "kind": "Costs",
+      "label": "−21"
+    },
+    {
+      "step": "Closing",
+      "a": 0,
+      "b": 39,
+      "kind": "Balance",
+      "label": "39"
+    }
+  ],
+  "encode": {
+    "x": "step",
+    "y": [
+      "a",
+      "b"
+    ],
+    "color": "kind"
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        "Balance",
+        "Income",
+        "Costs"
+      ],
+      "range": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Hundred €"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  },
+  "style": {
+    "radius": 3
+  },
+  "labels": [
+    {
+      "text": "label",
+      "position": "inside",
+      "fill": "#fff",
+      "fontWeight": "bold"
+    }
+  ]
+}

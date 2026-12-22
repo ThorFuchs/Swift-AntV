@@ -94,7 +94,8 @@ const catalogue = path.join(here, '../../Examples/Catalog');
 const manifest = JSON.parse(fs.readFileSync(path.join(catalogue, 'catalog.json'), 'utf8'));
 let examples = 0;
 for (const kind of manifest.types) {
-  assert.deepEqual(kind.examples.map((example) => example.tier), manifest.tiers, `${kind.id}: one example per tier`);
+  assert.deepEqual(kind.examples.slice(0, 3).map((example) => example.tier), manifest.tiers, `${kind.id}: one example per tier`);
+  assert.ok(kind.examples.slice(3).every((example) => example.tier === undefined), `${kind.id}: variations follow the tiers`);
   for (const example of kind.examples) {
     const [width, height] = example.size ?? [760, 480];
     const spec = JSON.parse(fs.readFileSync(path.join(catalogue, example.file), 'utf8'));

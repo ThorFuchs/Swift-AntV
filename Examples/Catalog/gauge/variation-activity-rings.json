@@ -1,0 +1,99 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Per cent of the daily goal"
+  },
+  "coordinate": {
+    "type": "radial",
+    "innerRadius": 0.3
+  },
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        100
+      ],
+      "nice": false
+    },
+    "color": {
+      "domain": [
+        "Stand",
+        "Exercise",
+        "Move"
+      ],
+      "range": [
+        "#0EA5E9",
+        "#0D9488",
+        "#E11D48"
+      ]
+    }
+  },
+  "axis": false,
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "g": "Stand",
+          "v": 100
+        },
+        {
+          "g": "Exercise",
+          "v": 100
+        },
+        {
+          "g": "Move",
+          "v": 100
+        }
+      ],
+      "encode": {
+        "x": "g",
+        "y": "v"
+      },
+      "style": {
+        "fill": "#94A3B8",
+        "fillOpacity": 0.22,
+        "maxWidth": 46
+      }
+    },
+    {
+      "type": "interval",
+      "data": [
+        {
+          "g": "Stand",
+          "v": 40
+        },
+        {
+          "g": "Exercise",
+          "v": 61
+        },
+        {
+          "g": "Move",
+          "v": 82
+        }
+      ],
+      "encode": {
+        "x": "g",
+        "y": "v",
+        "color": "g"
+      },
+      "style": {
+        "radius": 30,
+        "maxWidth": 46
+      },
+      "labels": [
+        {
+          "text": "v",
+          "position": "inside",
+          "fill": "#fff",
+          "fontWeight": "bold"
+        }
+      ]
+    }
+  ]
+}

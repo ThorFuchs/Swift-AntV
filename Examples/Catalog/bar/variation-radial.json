@@ -1,0 +1,75 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "Books borrowed in October"
+  },
+  "data": [
+    {
+      "s": "Poetry",
+      "n": 38
+    },
+    {
+      "s": "Travel",
+      "n": 52
+    },
+    {
+      "s": "Science",
+      "n": 61
+    },
+    {
+      "s": "Fantasy",
+      "n": 84
+    },
+    {
+      "s": "Mystery",
+      "n": 97
+    }
+  ],
+  "encode": {
+    "x": "s",
+    "y": "n",
+    "color": "s"
+  },
+  "coordinate": {
+    "type": "radial",
+    "innerRadius": 0.25,
+    "endAngle": 4.71
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#8B5CF6",
+        "#0EA5E9",
+        "#0D9488",
+        "#F59E0B",
+        "#F97362"
+      ]
+    },
+    "y": {
+      "domain": [
+        0,
+        116
+      ],
+      "nice": false
+    }
+  },
+  "legend": false,
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": false
+  },
+  "style": {
+    "radius": 20,
+    "maxWidth": 26
+  },
+  "labels": [
+    {
+      "text": "n",
+      "position": "inside",
+      "fill": "#fff",
+      "fontWeight": "bold"
+    }
+  ]
+}

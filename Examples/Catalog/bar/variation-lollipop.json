@@ -1,0 +1,85 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Assam it is"
+  },
+  "data": [
+    {
+      "tea": "Assam",
+      "votes": 42
+    },
+    {
+      "tea": "Mint",
+      "votes": 34
+    },
+    {
+      "tea": "Sencha",
+      "votes": 31
+    },
+    {
+      "tea": "Fennel",
+      "votes": 26
+    },
+    {
+      "tea": "Chamomile",
+      "votes": 21
+    },
+    {
+      "tea": "Rooibos",
+      "votes": 17
+    },
+    {
+      "tea": "Oolong",
+      "votes": 12
+    },
+    {
+      "tea": "Verbena",
+      "votes": 9
+    }
+  ],
+  "scale": {
+    "y": {
+      "domainMax": 48
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "tea",
+        "y": "votes"
+      },
+      "style": {
+        "maxWidth": 3,
+        "fill": "{d.tea === 'Assam' ? '#F97362' : '#64748B'}"
+      }
+    },
+    {
+      "type": "point",
+      "encode": {
+        "x": "tea",
+        "y": "votes",
+        "shape": "point",
+        "size": 9
+      },
+      "style": {
+        "fill": "#64748B"
+      },
+      "labels": [
+        {
+          "text": "votes",
+          "dy": -20,
+          "textAlign": "center"
+        }
+      ]
+    }
+  ]
+}

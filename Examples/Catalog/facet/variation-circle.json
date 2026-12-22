@@ -1,0 +1,154 @@
+{
+  "type": "facetCircle",
+  "title": {
+    "title": "Hours of sun and days of rain"
+  },
+  "data": [
+    {
+      "m": "Jan",
+      "k": "Sun",
+      "v": 2
+    },
+    {
+      "m": "Jan",
+      "k": "Rain",
+      "v": 9
+    },
+    {
+      "m": "Feb",
+      "k": "Sun",
+      "v": 3
+    },
+    {
+      "m": "Feb",
+      "k": "Rain",
+      "v": 7
+    },
+    {
+      "m": "Mar",
+      "k": "Sun",
+      "v": 4
+    },
+    {
+      "m": "Mar",
+      "k": "Rain",
+      "v": 6
+    },
+    {
+      "m": "Apr",
+      "k": "Sun",
+      "v": 6
+    },
+    {
+      "m": "Apr",
+      "k": "Rain",
+      "v": 5
+    },
+    {
+      "m": "May",
+      "k": "Sun",
+      "v": 7
+    },
+    {
+      "m": "May",
+      "k": "Rain",
+      "v": 4
+    },
+    {
+      "m": "Jun",
+      "k": "Sun",
+      "v": 8
+    },
+    {
+      "m": "Jun",
+      "k": "Rain",
+      "v": 4
+    },
+    {
+      "m": "Jul",
+      "k": "Sun",
+      "v": 8
+    },
+    {
+      "m": "Jul",
+      "k": "Rain",
+      "v": 3
+    },
+    {
+      "m": "Aug",
+      "k": "Sun",
+      "v": 7
+    },
+    {
+      "m": "Aug",
+      "k": "Rain",
+      "v": 4
+    },
+    {
+      "m": "Sep",
+      "k": "Sun",
+      "v": 5
+    },
+    {
+      "m": "Sep",
+      "k": "Rain",
+      "v": 6
+    },
+    {
+      "m": "Oct",
+      "k": "Sun",
+      "v": 4
+    },
+    {
+      "m": "Oct",
+      "k": "Rain",
+      "v": 8
+    },
+    {
+      "m": "Nov",
+      "k": "Sun",
+      "v": 2
+    },
+    {
+      "m": "Nov",
+      "k": "Rain",
+      "v": 10
+    },
+    {
+      "m": "Dec",
+      "k": "Sun",
+      "v": 2
+    },
+    {
+      "m": "Dec",
+      "k": "Rain",
+      "v": 9
+    }
+  ],
+  "encode": {
+    "position": "m"
+  },
+  "children": [
+    {
+      "type": "interval",
+      "encode": {
+        "x": "k",
+        "y": "v",
+        "color": "k"
+      },
+      "scale": {
+        "color": {
+          "range": [
+            "#F59E0B",
+            "#0EA5E9"
+          ]
+        }
+      },
+      "axis": false,
+      "legend": false,
+      "style": {
+        "radius": 2
+      }
+    }
+  ]
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The example catalogue grows from 90 to 142 specifications: funnels and
+  candlesticks are new types, and after its three tiers a type can list
+  variations, entries without a `tier` key. 46 of them cover further forms of
+  the G2 gallery, all original.
+
 ## 0.2.0 (2026-12-19)
 
 - The runtime, the DOM and the offscreen canvas come from `runtime.js`,

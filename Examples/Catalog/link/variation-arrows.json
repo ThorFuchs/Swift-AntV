@@ -1,0 +1,72 @@
+{
+  "type": "link",
+  "title": {
+    "title": "Only one district got cheaper"
+  },
+  "data": [
+    {
+      "d": "Harbour",
+      "a": 11,
+      "b": 15.2,
+      "k": "up"
+    },
+    {
+      "d": "Old Town",
+      "a": 12.4,
+      "b": 14.1,
+      "k": "up"
+    },
+    {
+      "d": "Hillside",
+      "a": 9.1,
+      "b": 12.6,
+      "k": "up"
+    },
+    {
+      "d": "Meadow",
+      "a": 8.2,
+      "b": 8.9,
+      "k": "up"
+    },
+    {
+      "d": "Station",
+      "a": 10.3,
+      "b": 9.1,
+      "k": "down"
+    }
+  ],
+  "encode": {
+    "x": [
+      "a",
+      "b"
+    ],
+    "y": "d",
+    "color": "k"
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        "up",
+        "down"
+      ],
+      "range": [
+        "#F97362",
+        "#0D9488"
+      ]
+    }
+  },
+  "style": {
+    "arrow": true,
+    "arrowSize": 10,
+    "lineWidth": 3
+  },
+  "axis": {
+    "x": {
+      "title": "Rent per m²"
+    },
+    "y": {
+      "title": false
+    }
+  },
+  "legend": false
+}

@@ -1,0 +1,323 @@
+{
+  "type": "point",
+  "title": {
+    "title": "Richer countries live longer"
+  },
+  "data": [
+    {
+      "region": "Coast",
+      "income": 25009,
+      "years": 79.7,
+      "people": 5.9
+    },
+    {
+      "region": "Coast",
+      "income": 8376,
+      "years": 69.6,
+      "people": 46.3
+    },
+    {
+      "region": "Coast",
+      "income": 17607,
+      "years": 77,
+      "people": 6.7
+    },
+    {
+      "region": "Coast",
+      "income": 16274,
+      "years": 76,
+      "people": 60.1
+    },
+    {
+      "region": "Coast",
+      "income": 5867,
+      "years": 69.9,
+      "people": 62
+    },
+    {
+      "region": "Coast",
+      "income": 14981,
+      "years": 73.8,
+      "people": 34.5
+    },
+    {
+      "region": "Coast",
+      "income": 6683,
+      "years": 73,
+      "people": 39.7
+    },
+    {
+      "region": "Coast",
+      "income": 19769,
+      "years": 77.4,
+      "people": 18.2
+    },
+    {
+      "region": "Coast",
+      "income": 4098,
+      "years": 63.6,
+      "people": 5.8
+    },
+    {
+      "region": "Coast",
+      "income": 13756,
+      "years": 73.2,
+      "people": 66.9
+    },
+    {
+      "region": "Coast",
+      "income": 5573,
+      "years": 65,
+      "people": 2.4
+    },
+    {
+      "region": "Highlands",
+      "income": 1518,
+      "years": 55.7,
+      "people": 24.7
+    },
+    {
+      "region": "Highlands",
+      "income": 1720,
+      "years": 55.5,
+      "people": 16.2
+    },
+    {
+      "region": "Highlands",
+      "income": 3261,
+      "years": 64.3,
+      "people": 34.6
+    },
+    {
+      "region": "Highlands",
+      "income": 1430,
+      "years": 54.7,
+      "people": 3.4
+    },
+    {
+      "region": "Highlands",
+      "income": 4514,
+      "years": 66.9,
+      "people": 5.1
+    },
+    {
+      "region": "Highlands",
+      "income": 5265,
+      "years": 65,
+      "people": 20
+    },
+    {
+      "region": "Highlands",
+      "income": 1065,
+      "years": 55.1,
+      "people": 70.8
+    },
+    {
+      "region": "Highlands",
+      "income": 1148,
+      "years": 53.6,
+      "people": 24.4
+    },
+    {
+      "region": "Highlands",
+      "income": 3885,
+      "years": 64.9,
+      "people": 15.8
+    },
+    {
+      "region": "Highlands",
+      "income": 1421,
+      "years": 56.2,
+      "people": 4.3
+    },
+    {
+      "region": "Highlands",
+      "income": 2352,
+      "years": 62.5,
+      "people": 34.7
+    },
+    {
+      "region": "Islands",
+      "income": 15360,
+      "years": 74.4,
+      "people": 31.4
+    },
+    {
+      "region": "Islands",
+      "income": 21098,
+      "years": 78.6,
+      "people": 16.7
+    },
+    {
+      "region": "Islands",
+      "income": 35686,
+      "years": 82.4,
+      "people": 87.7
+    },
+    {
+      "region": "Islands",
+      "income": 40073,
+      "years": 79.1,
+      "people": 35.9
+    },
+    {
+      "region": "Islands",
+      "income": 19474,
+      "years": 82.3,
+      "people": 54.5
+    },
+    {
+      "region": "Islands",
+      "income": 34484,
+      "years": 81.9,
+      "people": 57.4
+    },
+    {
+      "region": "Islands",
+      "income": 43951,
+      "years": 82.6,
+      "people": 57.4
+    },
+    {
+      "region": "Islands",
+      "income": 42579,
+      "years": 82.4,
+      "people": 4.6
+    },
+    {
+      "region": "Islands",
+      "income": 25081,
+      "years": 77.9,
+      "people": 56.1
+    },
+    {
+      "region": "Islands",
+      "income": 18432,
+      "years": 76,
+      "people": 44.3
+    },
+    {
+      "region": "Islands",
+      "income": 62140,
+      "years": 83.9,
+      "people": 33.1
+    },
+    {
+      "region": "Plains",
+      "income": 3208,
+      "years": 64.9,
+      "people": 63.2
+    },
+    {
+      "region": "Plains",
+      "income": 10286,
+      "years": 72.1,
+      "people": 43.8
+    },
+    {
+      "region": "Plains",
+      "income": 9305,
+      "years": 73.8,
+      "people": 32.2
+    },
+    {
+      "region": "Plains",
+      "income": 8283,
+      "years": 76.8,
+      "people": 43.9
+    },
+    {
+      "region": "Plains",
+      "income": 9504,
+      "years": 74.1,
+      "people": 51.5
+    },
+    {
+      "region": "Plains",
+      "income": 3296,
+      "years": 62,
+      "people": 74.3
+    },
+    {
+      "region": "Plains",
+      "income": 5859,
+      "years": 63.7,
+      "people": 40.4
+    },
+    {
+      "region": "Plains",
+      "income": 10768,
+      "years": 71.3,
+      "people": 74.8
+    },
+    {
+      "region": "Plains",
+      "income": 13796,
+      "years": 73.9,
+      "people": 27.8
+    },
+    {
+      "region": "Plains",
+      "income": 6263,
+      "years": 66.4,
+      "people": 14.1
+    },
+    {
+      "region": "Plains",
+      "income": 9002,
+      "years": 71.8,
+      "people": 18.5
+    }
+  ],
+  "encode": {
+    "x": "income",
+    "y": "years",
+    "size": "people",
+    "color": "region",
+    "shape": "point"
+  },
+  "scale": {
+    "x": {
+      "type": "log",
+      "base": 10,
+      "nice": true
+    },
+    "y": {
+      "domainMin": 50
+    },
+    "size": {
+      "range": [
+        4,
+        30
+      ]
+    },
+    "color": {
+      "range": [
+        "#F59E0B",
+        "#0EA5E9",
+        "#8B5CF6",
+        "#0D9488"
+      ]
+    }
+  },
+  "style": {
+    "fillOpacity": 0.65,
+    "stroke": "#fff",
+    "lineWidth": 1
+  },
+  "legend": {
+    "size": false,
+    "color": {
+      "position": "top"
+    }
+  },
+  "axis": {
+    "x": {
+      "title": "Income per person",
+      "labelFormatter": "~s"
+    },
+    "y": {
+      "title": "Life span (years)"
+    }
+  }
+}

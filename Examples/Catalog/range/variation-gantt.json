@@ -1,0 +1,108 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Halfway to opening day",
+    "subtitle": "The red line marks this week"
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "color": {
+      "domain": [
+        "done",
+        "now",
+        "next"
+      ],
+      "range": [
+        "#64748B",
+        "#4F46E5",
+        "#0EA5E9"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Week"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "t": "Plan",
+          "a": 0,
+          "b": 3,
+          "s": "done"
+        },
+        {
+          "t": "Soil and beds",
+          "a": 2,
+          "b": 8,
+          "s": "done"
+        },
+        {
+          "t": "Sowing",
+          "a": 7,
+          "b": 18,
+          "s": "now"
+        },
+        {
+          "t": "Paths",
+          "a": 11,
+          "b": 16,
+          "s": "now"
+        },
+        {
+          "t": "Greenhouse",
+          "a": 15,
+          "b": 27,
+          "s": "next"
+        },
+        {
+          "t": "Opening",
+          "a": 26,
+          "b": 29,
+          "s": "next"
+        }
+      ],
+      "encode": {
+        "x": "t",
+        "y": [
+          "a",
+          "b"
+        ],
+        "color": "s"
+      },
+      "style": {
+        "radius": 8,
+        "maxWidth": 28
+      },
+      "labels": []
+    },
+    {
+      "type": "lineY",
+      "data": [
+        14
+      ],
+      "style": {
+        "stroke": "#E11D48",
+        "lineWidth": 2
+      },
+      "labels": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "interval",
+  "title": {
+    "title": "How long inventions last"
+  },
+  "data": [
+    {
+      "n": "Reed boats",
+      "a": -3200,
+      "b": -900,
+      "k": "Travel"
+    },
+    {
+      "n": "Clay tablets",
+      "a": -3100,
+      "b": -100,
+      "k": "Writing"
+    },
+    {
+      "n": "Bronze tools",
+      "a": -2700,
+      "b": -600,
+      "k": "Craft"
+    },
+    {
+      "n": "Water clocks",
+      "a": -1400,
+      "b": 900,
+      "k": "Craft"
+    },
+    {
+      "n": "Sailing ships",
+      "a": -500,
+      "b": 1900,
+      "k": "Travel"
+    },
+    {
+      "n": "Parchment",
+      "a": -200,
+      "b": 1450,
+      "k": "Writing"
+    },
+    {
+      "n": "Windmills",
+      "a": 650,
+      "b": 1900,
+      "k": "Craft"
+    },
+    {
+      "n": "Printing press",
+      "a": 1450,
+      "b": 1990,
+      "k": "Writing"
+    },
+    {
+      "n": "Railways",
+      "a": 1830,
+      "b": 2026,
+      "k": "Travel"
+    }
+  ],
+  "encode": {
+    "x": "n",
+    "y": [
+      "a",
+      "b"
+    ],
+    "color": "k"
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#0EA5E9",
+        "#8B5CF6",
+        "#F59E0B"
+      ]
+    }
+  },
+  "style": {
+    "radius": 9,
+    "maxWidth": 20
+  },
+  "axis": {
+    "x": {
+      "title": false
+    },
+    "y": {
+      "title": "Year",
+      "labelFormatter": "d"
+    }
+  },
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  }
+}

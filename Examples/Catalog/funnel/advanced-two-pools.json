@@ -1,0 +1,139 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Out of a hundred visitors"
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "scale": {
+    "x": {
+      "padding": 0
+    },
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#0D9488"
+      ]
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "grid": false
+    },
+    "y": false
+  },
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  },
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "s": "Visitors",
+          "n": 100,
+          "pool": "Harbour pool"
+        },
+        {
+          "s": "Tried a class",
+          "n": 68,
+          "pool": "Harbour pool"
+        },
+        {
+          "s": "Bought a card",
+          "n": 41,
+          "pool": "Harbour pool"
+        },
+        {
+          "s": "Joined",
+          "n": 24,
+          "pool": "Harbour pool"
+        },
+        {
+          "s": "Volunteer",
+          "n": 9,
+          "pool": "Harbour pool"
+        }
+      ],
+      "encode": {
+        "x": "s",
+        "y": "n",
+        "color": "pool",
+        "shape": "funnel"
+      },
+      "labels": [
+        {
+          "text": "n",
+          "position": "inside",
+          "fill": "#fff",
+          "fontWeight": "bold"
+        }
+      ],
+      "style": {
+        "stroke": "#fff",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "interval",
+      "data": [
+        {
+          "s": "Visitors",
+          "n": -92,
+          "l": 92,
+          "pool": "Hill pool"
+        },
+        {
+          "s": "Tried a class",
+          "n": -74,
+          "l": 74,
+          "pool": "Hill pool"
+        },
+        {
+          "s": "Bought a card",
+          "n": -55,
+          "l": 55,
+          "pool": "Hill pool"
+        },
+        {
+          "s": "Joined",
+          "n": -38,
+          "l": 38,
+          "pool": "Hill pool"
+        },
+        {
+          "s": "Volunteer",
+          "n": -17,
+          "l": 17,
+          "pool": "Hill pool"
+        }
+      ],
+      "encode": {
+        "x": "s",
+        "y": "n",
+        "color": "pool",
+        "shape": "funnel"
+      },
+      "labels": [
+        {
+          "text": "l",
+          "position": "inside",
+          "fill": "#fff",
+          "fontWeight": "bold"
+        }
+      ],
+      "style": {
+        "stroke": "#fff",
+        "lineWidth": 1
+      }
+    }
+  ]
+}

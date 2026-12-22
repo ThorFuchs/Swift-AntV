@@ -1,22 +1,34 @@
 # Example catalogue
 
-The official examples of Swift-AntV: 90 original G2 chart specifications, one
-**simple**, one **advanced** and one **showcase** example for each of the 30
-mark and chart families that the package renders. They are the starting point
+The official examples of Swift-AntV: 142 original G2 chart specifications, one
+**simple**, one **advanced** and one **showcase** example for each of the 32
+mark and chart families that the package renders, plus 46 variations. They are the starting point
 for people new to G2 and a test bed for the package: the Swift tests and the
 Node engine test render every one of them.
 
-[Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery)
-copies this folder at build time and shows it in its AntV section, so a change
+The gallery app of
+[Swift-Diagram-Engine](https://github.com/ThorFuchs/Swift-Diagram-Engine)
+(`Apps/DiagramGallery`) copies this folder, so a change
 here reaches the gallery app with its next build.
 
-## Tiers
+## Tiers and variations
 
 | Tier | What it shows |
 | --- | --- |
 | `simple` | The smallest chart that shows what the type is for, in G2's default theme, with 3 to 10 elements. Copy it as a starting point. |
 | `advanced` | A realistic, medium-sized chart that uses the type's important options: grouping, labels, scales, several series, layout settings. |
 | `showcase` | A polished chart with the shared palette, a G2 theme (`classic`, `classicDark`, `academy`), gradients, rounded corners and annotations. |
+
+After the tiers a type can list any number of **variations**: further forms of
+the type that the upstream gallery is known for, such as a waterfall under `bar`
+or a bump chart under `line`. A variation has
+no `tier` key, its file is named `variation-<slug>.json`, and its title names the form first.
+The upstream gallery only served as a list of forms; specifications and data are
+our own.
+
+G2's `heatmap` mark is missing on purpose: it paints pixels on a canvas, and
+the package's offscreen canvas only measures text, so the mark comes out
+empty. A fine `cell` grid shows the same data.
 
 Showcase and advanced examples draw from one palette so the catalogue reads as
 one product: indigo `#4F46E5`, teal `#0D9488`, coral `#F97362`, amber
@@ -26,7 +38,7 @@ one product: indigo `#4F46E5`, teal `#0D9488`, coral `#F97362`, amber
 ## Layout and manifest
 
 Each type has a folder named after its `id`, with files named
-`<tier>-<slug>.json`. Every file is a complete G2 specification, the object
+`<tier>-<slug>.json` or `variation-<slug>.json`. Every file is a complete G2 specification, the object
 you would pass to G2's `chart.options`, pretty-printed with two spaces.
 
 `catalog.json` lists the types from the most common to the most exotic:
@@ -72,12 +84,12 @@ you would pass to G2's `chart.options`, pretty-printed with two spaces.
 
 ## Adding an example
 
-1. Write the specification in the type's folder as `<tier>-<slug>.json`, with
+1. Write the specification in the type's folder as `variation-<slug>.json`, with
    invented data and no URLs, images or HTML (the package rejects them; see
    `SecurityAndLimits.md`). Use expressions such as `"{a.value * 2}"` where G2
    would take a function.
-2. Add it to `catalog.json` in tier order. Each type keeps exactly one example
-   per tier, so a new example replaces one or comes with a new type.
+2. Add it to `catalog.json` after the tiers. Each type keeps exactly one example
+   per tier, so a new tiered example replaces one or comes with a new type.
 3. Render it: `node Tests/Engine/engine-test.mjs /tmp/svg` writes every
    example, light and dark, to `/tmp/svg/catalog/`, and `swift test --filter Catalog`
    renders it with `G2Renderer` and VectorKit on macOS. Look at both themes.

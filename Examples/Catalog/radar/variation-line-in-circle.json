@@ -1,0 +1,107 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Degrees in the river, by month"
+  },
+  "data": [
+    {
+      "w": "Jan",
+      "t": 4
+    },
+    {
+      "w": "Feb",
+      "t": 4
+    },
+    {
+      "w": "Mar",
+      "t": 6
+    },
+    {
+      "w": "Apr",
+      "t": 9
+    },
+    {
+      "w": "May",
+      "t": 13
+    },
+    {
+      "w": "Jun",
+      "t": 17
+    },
+    {
+      "w": "Jul",
+      "t": 20
+    },
+    {
+      "w": "Aug",
+      "t": 20
+    },
+    {
+      "w": "Sep",
+      "t": 17
+    },
+    {
+      "w": "Oct",
+      "t": 12
+    },
+    {
+      "w": "Nov",
+      "t": 8
+    },
+    {
+      "w": "Dec",
+      "t": 5
+    }
+  ],
+  "coordinate": {
+    "type": "polar",
+    "innerRadius": 0.1
+  },
+  "scale": {
+    "y": {
+      "domain": [
+        0,
+        22
+      ]
+    },
+    "x": {
+      "padding": 0.5,
+      "align": 0
+    }
+  },
+  "axis": {
+    "x": {
+      "title": false,
+      "grid": true
+    },
+    "y": {
+      "title": false
+    }
+  },
+  "children": [
+    {
+      "type": "area",
+      "encode": {
+        "x": "w",
+        "y": "t",
+        "shape": "smooth"
+      },
+      "style": {
+        "fill": "#0EA5E9",
+        "fillOpacity": 0.3
+      }
+    },
+    {
+      "type": "line",
+      "encode": {
+        "x": "w",
+        "y": "t",
+        "shape": "smooth"
+      },
+      "style": {
+        "stroke": "#4F46E5",
+        "lineWidth": 3
+      }
+    }
+  ]
+}

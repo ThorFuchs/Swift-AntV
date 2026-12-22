@@ -1,0 +1,258 @@
+{
+  "type": "view",
+  "title": {
+    "title": "Ready in twenty minutes"
+  },
+  "coordinate": {
+    "type": "polar",
+    "innerRadius": 0.72,
+    "startAngle": -3.93,
+    "endAngle": 0.785
+  },
+  "scale": {
+    "x": {
+      "padding": 0
+    },
+    "color": {
+      "domain": [
+        "full",
+        "empty"
+      ],
+      "range": [
+        "#0D9488",
+        "rgba(148, 163, 184, 0.3)"
+      ]
+    }
+  },
+  "axis": false,
+  "legend": false,
+  "children": [
+    {
+      "type": "interval",
+      "data": [
+        {
+          "i": "0",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "1",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "2",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "3",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "4",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "5",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "6",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "7",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "8",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "9",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "10",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "11",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "12",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "13",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "14",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "15",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "16",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "17",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "18",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "19",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "20",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "21",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "22",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "23",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "24",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "25",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "26",
+          "v": 1,
+          "on": "full"
+        },
+        {
+          "i": "27",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "28",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "29",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "30",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "31",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "32",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "33",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "34",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "35",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "36",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "37",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "38",
+          "v": 1,
+          "on": "empty"
+        },
+        {
+          "i": "39",
+          "v": 1,
+          "on": "empty"
+        }
+      ],
+      "encode": {
+        "x": "i",
+        "y": "v",
+        "color": "on"
+      },
+      "style": {
+        "inset": 2,
+        "radius": 3
+      }
+    },
+    {
+      "type": "text",
+      "style": {
+        "text": "68 %",
+        "x": "50%",
+        "y": "52%",
+        "textAlign": "center",
+        "textBaseline": "middle",
+        "fontSize": 48,
+        "fontWeight": "bold",
+        "fill": "#0D9488"
+      }
+    }
+  ]
+}

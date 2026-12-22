@@ -1,0 +1,18 @@
+{
+  "type": "liquid",
+  "title": {
+    "title": "Rain barrel by the shed"
+  },
+  "data": 0.72,
+  "style": {
+    "shape": "diamond",
+    "contentText": "72 %",
+    "contentFontSize": 40,
+    "contentFill": "#fff",
+    "outlineBorder": 4,
+    "outlineDistance": 6,
+    "waveLength": 90,
+    "fill": "#0EA5E9",
+    "outlineStroke": "#0EA5E9"
+  }
+}

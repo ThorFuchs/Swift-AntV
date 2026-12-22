@@ -1,0 +1,66 @@
+{
+  "type": "interval",
+  "data": [
+    {
+      "s": "Visitors",
+      "n": 100
+    },
+    {
+      "s": "Tried a class",
+      "n": 68
+    },
+    {
+      "s": "Bought a card",
+      "n": 41
+    },
+    {
+      "s": "Joined",
+      "n": 24
+    },
+    {
+      "s": "Volunteer",
+      "n": 9
+    }
+  ],
+  "encode": {
+    "x": "s",
+    "y": "n",
+    "color": "s",
+    "shape": "funnel"
+  },
+  "transform": [
+    {
+      "type": "symmetryY"
+    }
+  ],
+  "scale": {
+    "x": {
+      "padding": 0
+    },
+    "color": {
+      "range": [
+        "#4F46E5",
+        "#6366F1",
+        "#0EA5E9",
+        "#0D9488",
+        "#F59E0B"
+      ]
+    }
+  },
+  "coordinate": {
+    "transform": [
+      {
+        "type": "transpose"
+      }
+    ]
+  },
+  "axis": false,
+  "legend": false,
+  "labels": [
+    {
+      "text": "s",
+      "position": "inside",
+      "fill": "#fff"
+    }
+  ]
+}

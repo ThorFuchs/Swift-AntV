@@ -1,0 +1,532 @@
+{
+  "type": "cell",
+  "title": {
+    "title": "Of every hundred trips"
+  },
+  "data": [
+    {
+      "x": "0",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "1",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "2",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "3",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "4",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "5",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "6",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "7",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "8",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "9",
+      "y": "9",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "0",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "1",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "2",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "3",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "4",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "5",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "6",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "7",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "8",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "9",
+      "y": "8",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "0",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "1",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "2",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "3",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "4",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "5",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "6",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "7",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "8",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "9",
+      "y": "7",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "0",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "1",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "2",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "3",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "4",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "5",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "6",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "7",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "8",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "9",
+      "y": "6",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "0",
+      "y": "5",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "1",
+      "y": "5",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "2",
+      "y": "5",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "3",
+      "y": "5",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "4",
+      "y": "5",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "5",
+      "y": "5",
+      "k": "On foot or by bike"
+    },
+    {
+      "x": "6",
+      "y": "5",
+      "k": "Tram"
+    },
+    {
+      "x": "7",
+      "y": "5",
+      "k": "Tram"
+    },
+    {
+      "x": "8",
+      "y": "5",
+      "k": "Tram"
+    },
+    {
+      "x": "9",
+      "y": "5",
+      "k": "Tram"
+    },
+    {
+      "x": "0",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "1",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "2",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "3",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "4",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "5",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "6",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "7",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "8",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "9",
+      "y": "4",
+      "k": "Tram"
+    },
+    {
+      "x": "0",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "1",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "2",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "3",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "4",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "5",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "6",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "7",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "8",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "9",
+      "y": "3",
+      "k": "Tram"
+    },
+    {
+      "x": "0",
+      "y": "2",
+      "k": "Tram"
+    },
+    {
+      "x": "1",
+      "y": "2",
+      "k": "Tram"
+    },
+    {
+      "x": "2",
+      "y": "2",
+      "k": "Tram"
+    },
+    {
+      "x": "3",
+      "y": "2",
+      "k": "Tram"
+    },
+    {
+      "x": "4",
+      "y": "2",
+      "k": "Tram"
+    },
+    {
+      "x": "5",
+      "y": "2",
+      "k": "Tram"
+    },
+    {
+      "x": "6",
+      "y": "2",
+      "k": "Tram"
+    },
+    {
+      "x": "7",
+      "y": "2",
+      "k": "Car"
+    },
+    {
+      "x": "8",
+      "y": "2",
+      "k": "Car"
+    },
+    {
+      "x": "9",
+      "y": "2",
+      "k": "Car"
+    },
+    {
+      "x": "0",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "1",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "2",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "3",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "4",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "5",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "6",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "7",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "8",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "9",
+      "y": "1",
+      "k": "Car"
+    },
+    {
+      "x": "0",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "1",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "2",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "3",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "4",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "5",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "6",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "7",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "8",
+      "y": "0",
+      "k": "Car"
+    },
+    {
+      "x": "9",
+      "y": "0",
+      "k": "Car"
+    }
+  ],
+  "encode": {
+    "x": "x",
+    "y": "y",
+    "color": "k"
+  },
+  "scale": {
+    "color": {
+      "range": [
+        "#0D9488",
+        "#4F46E5",
+        "#F97362"
+      ]
+    }
+  },
+  "style": {
+    "inset": 2,
+    "radius": 4
+  },
+  "axis": false,
+  "legend": {
+    "color": {
+      "position": "top"
+    }
+  }
+}

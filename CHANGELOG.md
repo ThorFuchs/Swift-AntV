@@ -1,11 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 (2026-12-23)
 
 - The example catalogue grows from 90 to 142 specifications: funnels and
   candlesticks are new types, and after its three tiers a type can list
   variations, entries without a `tier` key. 46 of them cover further forms of
   the G2 gallery, all original.
+- Requires Swift-JSON 2 (`from: "2.0.0"`, before 1.11 or later). The API of this package
+  and its drawings do not change. An app that also uses Swift-JSON directly
+  moves to 2.x with this update.
 
 ## 0.2.0 (2026-12-19)
 

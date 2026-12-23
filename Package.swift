@@ -11,7 +11,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", from: "0.3.0"),
-        .package(url: "https://github.com/ThorFuchs/Swift-JSON.git", from: "1.11.0"),
+        .package(url: "https://github.com/ThorFuchs/Swift-JSON.git", from: "2.0.0"),
         .package(url: "https://github.com/ThorFuchs/Swift-VectorKit.git", from: "0.1.0"),
     ],
     targets: [

@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- `G2Options.look = .notebook` draws charts as in a notebook: wavering lines
+  and hatched areas on the same layout, with text in the system's handwriting
+  font, Noteworthy instead of Liberation Sans. The lines come from
+  rough.js in Swift-DiagramKit (`WebNotebook`). The default, `.normal`, draws
+  as before, with the same SVG, IDs and cache keys.
+
 ## 0.2.1 (2026-12-23)
 
 - The example catalogue grows from 90 to 142 specifications: funnels and

@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import CryptoKit
+import DiagramKitWeb
 import Foundation
 
 /// A G2 theme that overrides the chart's own `theme.type`.
@@ -42,6 +43,23 @@ public struct G2Options: Hashable, Sendable, Codable {
     /// starts with a letter; see ``isValidIDPrefix(_:)``. The derived prefix is
     /// `g2-` followed by 16 hexadecimal digits and `-`.
     public var idPrefix: String?
+    /// Whether lines and areas are exact or drawn as in a notebook. Defaults to `.normal`.
+    ///
+    /// The notebook look draws wavering lines and hatched areas on the same
+    /// layout, in the system's handwriting font, Noteworthy, instead of the
+    /// bundled one. Areas stay plain where hatching would harm reading, such as
+    /// under light text and in heat maps.
+    public var look: DiagramLook {
+        get { storedLook ?? .normal }
+        set { storedLook = newValue == .normal ? nil : newValue }
+    }
+    /// Nil for the normal look, so options encoded without a look still decode.
+    private var storedLook: DiagramLook?
+
+    private enum CodingKeys: String, CodingKey {
+        case width, height, theme, idPrefix
+        case storedLook = "look"
+    }
 
     /// The largest width or height of a chart, in points.
     public static let maximumDimension: Double = 8_192
@@ -82,7 +100,10 @@ public struct G2Options: Hashable, Sendable, Codable {
     }
 
     /// The options without the ID prefix, in a stable textual form.
-    var digest: String { "v1|w=\(width)|h=\(height)|theme=\(theme?.rawValue ?? "-")" }
+    var digest: String {
+        "v1|w=\(width)|h=\(height)|theme=\(theme?.rawValue ?? "-")"
+            + (look == .notebook ? "|look=notebook.\(WebNotebook.version)" : "")
+    }
 
     /// The ID prefix for a render of `source`: the explicit one, or one derived from the source and options.
     func resolvedIDPrefix(for source: Data) throws -> String {

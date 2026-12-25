@@ -28,11 +28,19 @@ enum SVGInspection {
         return .success(CGSize(width: width, height: height))
     }
 
-    /// Rewrites every `font-family` to the bundled family, so measurement and drawing use the same font.
-    static func normalizeFonts(_ svg: String) -> String {
+    /// Rewrites every `font-family` to `family`, so measurement and drawing use the same font.
+    static func normalizeFonts(_ svg: String, family: String = AntVFonts.family) -> String {
         let pattern = try! NSRegularExpression(pattern: #"font-family="[^"]*""#)
         let range = NSRange(svg.startIndex..., in: svg)
-        return pattern.stringByReplacingMatches(in: svg, range: range, withTemplate: #"font-family="\#(AntVFonts.family)""#)
+        return pattern.stringByReplacingMatches(in: svg, range: range, withTemplate: #"font-family="\#(family)""#)
+    }
+
+    /// Sets every text in `family`, also titles and labels, on which G writes no
+    /// `font-family`: those inherit it from the root element.
+    static func withDefaultFont(_ svg: String, family: String) -> String {
+        let named = normalizeFonts(svg, family: family)
+        guard let root = named.range(of: "<svg ") else { return named }
+        return named.replacingCharacters(in: root, with: #"<svg font-family="\#(family)" "#)
     }
 
     private final class Reader: NSObject, XMLParserDelegate {

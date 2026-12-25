@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreText
+import DiagramKitWeb
 import Foundation
 import VectorKit
 
@@ -42,6 +43,21 @@ enum AntVFonts {
             return .failure(.engine("The bundled fonts can't be loaded: \(error)"))
         }
     }()
+
+    /// The bundled fonts and the system's handwriting font, for the notebook
+    /// look; nil where the system has no such font or doesn't let the app read
+    /// it. The look then keeps the bundled fonts, for measuring and drawing.
+    static let notebookVectorFonts: VectorFontSet? = WebNotebook.fontData.flatMap { handwriting in
+        guard data.count == Face.allCases.count else { return nil }
+        return try? VectorFontSet(fonts: data + [handwriting], sansSerif: Face.regular.rawValue, serif: Face.regular.rawValue,
+                                  monospace: Face.regular.rawValue)
+    }
+
+    /// The font set that measured the text of `svg`.
+    static func vectorFonts(for svg: String) throws -> VectorFontSet {
+        if svg.contains(#"font-family="\#(WebNotebook.fontFamily)""#), let fonts = notebookVectorFonts { return fonts }
+        return try vectorFonts.get()
+    }
 
     /// The face for a weight and style.
     static func face(bold: Bool, italic: Bool) -> Face {

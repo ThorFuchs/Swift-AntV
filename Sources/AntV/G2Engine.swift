@@ -27,6 +27,11 @@ public final class G2Engine: @unchecked Sendable {
     private let lock = NSLock()
     /// Guarded by `lock`.
     private var context: JSContext?
+    /// Whether text is measured and drawn in the system's handwriting font.
+    private let handwriting: Bool
+    /// Lays out charts with the notebook look. G2 keeps what it measured, so
+    /// another font needs another context. Guarded by `lock`.
+    private var notebookEngine: G2Engine?
 
     /// The scripts evaluated in order when the context is created.
     static let scripts = ["prelude.js", "antv/antv.js", "host.js"]
@@ -34,7 +39,20 @@ public final class G2Engine: @unchecked Sendable {
     static let maximumSteps = 1_000_000
 
     /// Creates an engine with its own JavaScript context, created on first use.
-    public init() {}
+    public convenience init() { self.init(handwriting: false) }
+
+    private init(handwriting: Bool) { self.handwriting = handwriting }
+
+    /// The engine that lays out charts with `look`, created on first use.
+    private func engine(for look: DiagramLook) -> G2Engine {
+        guard look == .notebook, !handwriting, AntVFonts.notebookVectorFonts != nil else { return self }
+        lock.lock()
+        defer { lock.unlock() }
+        if let notebookEngine { return notebookEngine }
+        let engine = G2Engine(handwriting: true)
+        notebookEngine = engine
+        return engine
+    }
 
     /// Renders a chart as SVG.
     ///
@@ -58,12 +76,23 @@ public final class G2Engine: @unchecked Sendable {
 
     /// Renders a validated job.
     func render(_ job: G2Renderer.Job) throws -> G2SVG {
+        let drawing = try engine(for: job.options.look).layout(job)
+        guard job.options.look == .notebook else { return drawing }
+        do {
+            return G2SVG(svg: try WebNotebook.shared.svg(drawing.svg), size: drawing.size)
+        } catch {
+            throw AntVError.engine(String(describing: error))
+        }
+    }
+
+    /// Renders a validated job with exact lines, in this engine's font.
+    private func layout(_ job: G2Renderer.Job) throws -> G2SVG {
         let value = try run(job)
         if let failure = value["failure"] as? String {
             throw AntVError.parse(AntVDiagnostic(message: failure))
         }
         guard let raw = value["svg"] as? String, !raw.isEmpty else { throw AntVError.engine("No SVG in the result") }
-        let svg = SVGInspection.normalizeFonts(raw)
+        let svg = handwriting ? SVGInspection.withDefaultFont(raw, family: WebNotebook.fontFamily) : SVGInspection.normalizeFonts(raw)
         let size = try SVGInspection.inspect(svg).get()
         guard size.width <= G2Options.maximumDimension, size.height <= G2Options.maximumDimension else {
             throw AntVError.parse(AntVDiagnostic(message: "The chart is larger than \(Int(G2Options.maximumDimension)) points"))
@@ -125,8 +154,9 @@ public final class G2Engine: @unchecked Sendable {
         if let context { return context }
         let created: JSContext? = JSContext()
         guard let context = created else { throw AntVError.engine("Unable to create a JavaScript context") }
+        let handwriting = handwriting
         let measure: @convention(block) (String, String) -> [Double] = { font, text in
-            TextMeasurer.metrics(of: text, font: font)
+            handwriting ? WebNotebook.measurer.metrics(of: text, font: font) : TextMeasurer.metrics(of: text, font: font)
         }
         context.setObject(measure, forKeyedSubscript: "__measureText" as NSString)
         // DiagramKitWeb's shared DOM, measured with the bundled fonts through `__measureText` above.
@@ -157,7 +187,8 @@ public final class G2Engine: @unchecked Sendable {
 /// A chart drawn as SVG, with its size.
 public struct G2SVG: Equatable, Sendable {
     /// A standalone `svg` element without scripts, links or external
-    /// references; its text uses Liberation Sans.
+    /// references; its text uses Liberation Sans, or Noteworthy with the
+    /// notebook look.
     public let svg: String
     /// The chart's size in points.
     public let size: CGSize

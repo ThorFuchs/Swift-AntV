@@ -31,6 +31,21 @@ a child's own `theme` takes precedence. In the `dark` and `classicDark`
 themes, text marks and the titles of continuous legends get the theme's light
 text colour, unless the chart sets one.
 
+## The notebook look
+
+Set ``G2Options/look`` to `.notebook` for wavering lines and hatched areas on the
+same layout:
+
+```swift
+var options = G2Options()
+options.look = .notebook
+```
+
+Text is measured and drawn in Noteworthy, the handwriting font of the system,
+instead of the bundled one. Where the system doesn't have the font, the
+bundled font stays. Areas stay plain where hatching would harm reading, such as
+under light text. The lines come from rough.js in Swift-DiagramKit.
+
 ## PDF and PNG
 
 ``G2SVG/pdf(renderer:)`` and ``G2SVG/png(scale:renderer:)`` draw the SVG with

@@ -35,6 +35,14 @@ enum SVGInspection {
         return pattern.stringByReplacingMatches(in: svg, range: range, withTemplate: #"font-family="\#(family)""#)
     }
 
+    /// Sets every text in `family`, also titles and labels, on which G writes no
+    /// `font-family`: those inherit it from the root element.
+    static func withDefaultFont(_ svg: String, family: String) -> String {
+        let named = normalizeFonts(svg, family: family)
+        guard let root = named.range(of: "<svg ") else { return named }
+        return named.replacingCharacters(in: root, with: #"<svg font-family="\#(family)" "#)
+    }
+
     private final class Reader: NSObject, XMLParserDelegate {
         var failure: String?
         var width: Double?

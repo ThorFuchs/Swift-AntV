@@ -92,7 +92,7 @@ public final class G2Engine: @unchecked Sendable {
             throw AntVError.parse(AntVDiagnostic(message: failure))
         }
         guard let raw = value["svg"] as? String, !raw.isEmpty else { throw AntVError.engine("No SVG in the result") }
-        let svg = SVGInspection.normalizeFonts(raw, family: handwriting ? WebNotebook.fontFamily : AntVFonts.family)
+        let svg = handwriting ? SVGInspection.withDefaultFont(raw, family: WebNotebook.fontFamily) : SVGInspection.normalizeFonts(raw)
         let size = try SVGInspection.inspect(svg).get()
         guard size.width <= G2Options.maximumDimension, size.height <= G2Options.maximumDimension else {
             throw AntVError.parse(AntVDiagnostic(message: "The chart is larger than \(Int(G2Options.maximumDimension)) points"))

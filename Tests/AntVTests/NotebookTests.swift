@@ -39,6 +39,11 @@ import VectorKit
         #expect(artwork.svg == drawn.svg)
     }
 
+    @Test func textWithoutAFamilyInheritsTheHandwritingFont() {
+        #expect(SVGInspection.withDefaultFont(#"<svg width="1"><text>a</text><text font-family="X">b</text></svg>"#, family: "H")
+            == #"<svg font-family="H" width="1"><text>a</text><text font-family="H">b</text></svg>"#)
+    }
+
     @Test func theHandwritingFontIsDrawn() throws {
         let text = { (family: String) in
             #"<svg xmlns="http://www.w3.org/2000/svg" width="200" height="40"><text x="5" y="25" font-size="20" font-family="\#(family)">Handwriting</text></svg>"#

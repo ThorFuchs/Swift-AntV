@@ -38,7 +38,7 @@ let svg = try G2Engine.shared.svg(chart).svg // any thread
 ## Installation
 
 ```swift
-.package(url: "https://github.com/ThorFuchs/Swift-AntV.git", from: "0.2.0"),
+.package(url: "https://github.com/ThorFuchs/Swift-AntV.git", from: "0.3.0"),
 ```
 
 Add the product `AntV` to your target.

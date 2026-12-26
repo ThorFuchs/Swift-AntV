@@ -7,7 +7,7 @@ Add the package, show a chart, and export it.
 In `Package.swift`:
 
 ```
-.package(url: "https://github.com/ThorFuchs/Swift-AntV.git", from: "0.2.0"),
+.package(url: "https://github.com/ThorFuchs/Swift-AntV.git", from: "0.3.0"),
 ```
 
 Then add the product `AntV` to your target. Swift Package Manager also
